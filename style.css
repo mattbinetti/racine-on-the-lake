@@ -50,7 +50,7 @@ section[id], #harbor { scroll-margin-top: 1rem; }
 
 .masthead { position: absolute; inset: 0 0 auto; z-index: 5; color: #fff; }
 .masthead nav { height: clamp(4.9rem, 6.2vw, 6.6rem); display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #ffffff57; }
-.wordmark { display: inline-flex; align-items: center; gap: .62rem; color: inherit; font-size: clamp(1.2rem, 1.48vw, 1.62rem); font-weight: 800; letter-spacing: -.035em; text-decoration: none; }
+.wordmark { display: inline-flex; align-items: center; gap: .62rem; color: inherit; white-space: nowrap; font-size: clamp(1.2rem, 1.48vw, 1.62rem); font-weight: 800; letter-spacing: -.035em; text-decoration: none; }
 .brand-mark { width: 1.8em; height: 1.45em; flex: none; }
 .navigation, .nav-chapters { display: flex; align-items: center; gap: clamp(1.2rem, 2.5vw, 3.2rem); }
 .navigation a, .nav-menu summary { text-decoration: none; font-size: .89rem; font-weight: 700; }
@@ -113,7 +113,15 @@ footer { background: var(--ink); color: #fbfaf6; padding: clamp(2.4rem, 4.5vw, 4
   .section-head { flex-wrap: wrap; }
   .map-heading { align-items: start; }
 }
+@media (max-width: 400px) {
+  .masthead .wordmark { font-size: 1.08rem; gap: .42rem; }
+  .masthead .brand-mark { width: 1.6em; }
+  .hero-map { white-space: nowrap; }
+}
 @media (max-width: 365px) {
+  .nav-map .pin-icon { display: none; }
+  .hero h1 { font-size: clamp(2.27rem, 11.2vw, 2.55rem); }
+  .hero-bottom { gap: .5rem; }
   .wordmark { gap: .42rem; font-size: 1.08rem; }
   .hero-map { font-size: .79rem; gap: .55rem; padding-inline: .8rem; }
   .navigation { gap: 0; }
