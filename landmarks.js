@@ -21,95 +21,104 @@ const icons = {
   paw:'M8 12c-2 2-4 4-3 6s4 2 7 0c3 2 6 2 7 0s-1-4-3-6c-2-2-6-2-8 0ZM5 8h.01M9 5h.01m6 0h.01M19 8h.01',
   bed:'M3 18V7m0 7h18v4m0-4v-3a2 2 0 0 0-2-2h-7v5M7 12h1'
 };
-const icon = type => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="${icons[type]}"/></svg>`;
-const directions = landmark => 'https://www.google.com/maps/search/?api=1&query=' +
-  encodeURIComponent((landmark.query || landmark.name) + ', Racine, Wisconsin');
-
-const mapElement = document.getElementById('landmarks-map');
+const icon = type => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="${icons[type]}"/></svg>`;
+const queryFor = landmark => encodeURIComponent((landmark.query || landmark.name) + ', Racine, Wisconsin');
 const list = document.getElementById('map-stops');
-const directionsLink = document.getElementById('map-directions');
-const bounds = [[-87.824,42.708],[-87.751,42.787]];
-const library = 'https://cdn.jsdelivr.net/npm/maplibre-gl@5.12.0/dist/maplibre-gl';
-let map;
-const markers = [];
-
-landmarks.forEach((landmark, index) => {
-  const link = document.createElement('a');
-  link.href = directions(landmark);
-  link.innerHTML = icon(landmark.icon);
-  link.append(landmark.name);
-  link.addEventListener('click', event => {
-    if (!map?.isStyleLoaded() || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    select(index);
-  });
-  const item = document.createElement('li');
-  item.append(link);
-  list.append(item);
-});
+const directions = document.getElementById('map-directions');
+const frame = document.getElementById('google-map-frame');
+const canvas = document.getElementById('landmarks-map');
+let active = 0;
+let styledMap;
 
 function select(index) {
+  if (index === active) return;
+  active = index;
   const landmark = landmarks[index];
-  list.querySelectorAll('a').forEach((link, i) => {
-    if (i === index) link.setAttribute('aria-current','location');
-    else link.removeAttribute('aria-current');
-  });
-  markers.forEach((marker, i) => marker.getElement().classList.toggle('selected', i === index));
-  directionsLink.href = directions(landmark);
-  directionsLink.textContent = `Google Maps · ${landmark.name} ↗`;
-  map.easeTo({center:landmark.location, zoom:Math.max(map.getZoom(),14.6),
-    duration:matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 500});
+  list.querySelectorAll('button').forEach((button, i) =>
+    button.setAttribute('aria-pressed', String(index === i)));
+  const query = queryFor(landmark);
+  directions.href = 'https://www.google.com/maps/search/?api=1&query=' + query;
+  if (styledMap) {
+    styledMap.panTo(gPosition(landmark));
+    styledMap.setZoom(15);
+  } else {
+    frame.title = 'Google Maps · ' + landmark.name;
+    frame.src = 'https://maps.google.com/maps?q=' + query + '&z=15&output=embed';
+  }
 }
 
-function layer(id, type, sourceLayer, paint, filter) {
-  return {id, type, source:'streets', 'source-layer':sourceLayer, paint, ...(filter ? {filter} : {})};
-}
+landmarks.forEach((landmark, index) => {
+  const row = document.createElement('li');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.setAttribute('aria-pressed', String(index === active));
+  button.innerHTML = icon(landmark.icon);
+  button.append(landmark.name);
+  button.addEventListener('click', () => select(index));
+  row.append(button);
+  list.append(row);
+});
 
-function startMap() {
-  const style = {
-    version:8,
-    sources:{streets:{type:'vector',url:'https://tiles.openfreemap.org/backup_planet'}},
-    layers:[
-      {id:'land',type:'background',paint:{'background-color':'#f2efe5'}},
-      layer('parks','fill','park',{'fill-color':'#dce8d4'}),
-      layer('water','fill','water',{'fill-color':['match',['get','class'],'river','#80afbb','#a8ccd9']}),
-      layer('river','line','waterway',{'line-color':'#80afbb','line-width':['interpolate',['linear'],['zoom'],10,1,15,3]}),
-      layer('streets','line','transportation',{'line-color':'#fffdf5','line-width':['interpolate',['linear'],['zoom'],10,.4,15,2]},
-        ['match',['get','class'],['minor','primary','secondary','tertiary','trunk','motorway'],true,false]),
-      layer('main-roads','line','transportation',{'line-color':'#d8ba91','line-width':['interpolate',['linear'],['zoom'],10,.55,15,2]},
-        ['match',['get','class'],['trunk','motorway'],true,false])
-    ]
-  };
-  try {
-    map = new maplibregl.Map({container:mapElement,style,bounds,fitBoundsOptions:{padding:36},
-      maxZoom:17,minZoom:10,scrollZoom:false,dragRotate:false,touchPitch:false,
-      attributionControl:{compact:true,customAttribution:'<a href="https://openfreemap.org/">OpenFreeMap</a>'}});
-  } catch { return; }
-  map.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-right');
-  map.on('load', () => {
-    mapElement.querySelector('.map-fallback')?.remove();
-    landmarks.forEach((landmark, index) => {
-      const marker = document.createElement('button');
-      marker.className = 'landmark-marker';
-      marker.innerHTML = icon(landmark.icon);
-      marker.setAttribute('aria-label',landmark.name);
-      marker.title = landmark.name;
-      marker.addEventListener('click', () => select(index));
-      markers.push(new maplibregl.Marker({element:marker}).setLngLat(landmark.location).addTo(map));
-    });
-  });
-}
+const mapStyles = [
+  {elementType:'geometry',stylers:[{color:'#ece9db'}]},
+  {elementType:'labels.text.fill',stylers:[{color:'#304d4d'}]},
+  {elementType:'labels.text.stroke',stylers:[{color:'#f6f4ea'}]},
+  {featureType:'water',elementType:'geometry',stylers:[{color:'#8dbbc8'}]},
+  {featureType:'water',elementType:'labels.text.fill',stylers:[{color:'#204c61'}]},
+  {featureType:'landscape.natural',elementType:'geometry',stylers:[{color:'#e0e8d7'}]},
+  {featureType:'poi.park',elementType:'geometry',stylers:[{color:'#cbdcc1'}]},
+  {featureType:'poi',elementType:'labels',stylers:[{visibility:'off'}]},
+  {featureType:'transit',stylers:[{visibility:'off'}]},
+  {featureType:'road',elementType:'geometry',stylers:[{color:'#fffdf4'}]},
+  {featureType:'road.highway',elementType:'geometry',stylers:[{color:'#d7b58a'}]}
+];
 
-const observer = new IntersectionObserver(entries => {
-  if (!entries.some(entry => entry.isIntersecting)) return;
-  observer.disconnect();
-  const css = document.createElement('link');
-  css.rel = 'stylesheet';
-  css.href = library + '.css';
-  document.head.append(css);
-  const script = document.createElement('script');
-  script.src = library + '.js';
-  script.addEventListener('load', startMap, {once:true});
-  document.head.append(script);
-}, {rootMargin:'400px'});
-observer.observe(mapElement);
+const gPosition = ({location:[lng,lat]}) => ({lat,lng});
+const key = document.querySelector('meta[name="google-maps-key"]').content.trim();
+if (key) {
+  const observer = new IntersectionObserver(entries => {
+    if (!entries.some(entry => entry.isIntersecting)) return;
+    observer.disconnect();
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(key)}&loading=async&callback=initRacineMap`;
+    const layer = document.createElement('div');
+    layer.className = 'styled-google-map';
+    layer.setAttribute('aria-label','Google Maps with Racine’s landmark icons');
+    layer.hidden = true;
+    canvas.append(layer);
+    window.gm_authFailure = () => {
+      layer.remove();
+      styledMap = null;
+      frame.hidden = false;
+    };
+    window.initRacineMap = () => {
+      if (!layer.isConnected) return;
+      try {
+        layer.hidden = false;
+        styledMap = new google.maps.Map(layer, {
+          center:gPosition(landmarks[active]), zoom:active === 0 ? 13 : 15,
+          styles:mapStyles, mapTypeControl:false, streetViewControl:false, clickableIcons:false,
+          gestureHandling:'cooperative'
+        });
+        landmarks.forEach((landmark, index) => {
+          const marker = new google.maps.Marker({
+            position:gPosition(landmark),map:styledMap,title:landmark.name,
+            icon:{
+              url:'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(
+                `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#17383c" stroke="#f6f4ea"/>${icon(landmark.icon).replace('<svg ', '<svg x="6" y="6" width="20" height="20" ').replace('currentColor','#f6f4ea')}</svg>`
+              ),
+              scaledSize:new google.maps.Size(32,32)
+            }
+          });
+          marker.addListener('click', () => select(index));
+        });
+        frame.hidden = true;
+      } catch {
+        window.gm_authFailure();
+      }
+    };
+    document.head.append(script);
+  }, {rootMargin:'200px'});
+  observer.observe(canvas);
+}
