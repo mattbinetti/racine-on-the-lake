@@ -4,96 +4,155 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="An independent guide to Racine, Wisconsin, and nearby communities east of I-94. Explore the Lake Michigan shore, local culture, events and places to stay.">
-<meta name="theme-color" content="#f6f4ea">
+<meta name="theme-color" content="#162e39">
+<meta name="color-scheme" content="only light">
 <meta name="google-maps-key" content="">
 <title>Racine on the Lake</title>
-<link rel="preload" href="assets/instrument.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=6559712fe6fd">
-<script defer src="site.js?v=2dddfc5c7042"></script>
-<script type="module" src="landmarks.js?v=d6893a185c44"></script>
+<link rel="preload" href="assets/body.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=254cac8a00e2">
+<link rel="stylesheet" href="guide.css?v=d44170054211">
+<link rel="stylesheet" href="shore-map.css?v=b84088fd2475">
+<script defer src="shoreline.js?v=b4959c419939"></script>
+<script defer src="site.js?v=333a3ba6d1d8"></script>
+<script type="module" src="landmarks.js?v=ca0bd9af0073"></script>
 </head>
 <body>
 <a class="skip" href="#explore">Skip to explore</a>
 <header class="masthead" id="top">
   <nav class="shell" aria-label="Main navigation">
-    <a class="wordmark" href="#top" aria-label="Racine on the Lake home">Racine on the Lake</a>
+    <a class="wordmark" href="#top" aria-label="Racine on the Lake home"><svg class="brand-mark" viewBox="0 0 40 34" width="40" height="34" fill="none" stroke="currentColor" stroke-width="3.3" aria-hidden="true"><path d="M1 12c6 0 9-9 17-9s11 7 20 7M1 20c6 0 9-9 17-9s11 7 20 7M1 28c6 0 9-9 17-9s11 7 20 7"/></svg><span>Racine on the Lake</span></a>
     <div class="navigation">
-      <a href="#map">Map</a>
-      <details class="nav-menu"><summary>Menu <span class="menu-icon" aria-hidden="true"></span></summary>
-        <div><a href="#explore">Explore</a><a href="#harbor">Harbor</a><a href="#events">Events</a><a href="#stories">Stories</a><a href="#stay">Stay</a></div>
+      <div class="nav-chapters"><a href="#explore">Places</a><a href="#stories">Stories</a><a href="#events">Events</a><a href="#stay">Stay</a></div>
+      <a class="nav-map" href="#map"><span class="pin-icon" aria-hidden="true"></span>Map</a>
+      <details class="nav-menu"><summary aria-label="Site menu"><span class="menu-icon" aria-hidden="true"></span></summary>
+        <div><a href="#explore">Places</a><a href="#harbor">Harbor</a><a href="#map">Landmarks map</a><a href="#stories">Stories</a><a href="#events">Events</a><a href="#stay">Stay</a></div>
       </details>
     </div>
   </nav>
 </header>
 <main>
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-intro">
-      <p class="eyebrow">Wisconsin · Lake Michigan</p>
-      <h1 id="hero-title">Where the city meets the lake</h1>
-      <a class="hero-link" href="#explore">Browse the guide</a>
-    </div>
-    <figure class="hero-figure"><img src="assets/hero.jpg" alt="Aerial view of Racine’s North Breakwater Light on Lake Michigan" width="2400" height="1538" fetchpriority="high"><figcaption>North Breakwater Light, Racine Harbor</figcaption></figure>
-  </section>
-
-  <section class="shell section discovery" id="explore">
-    <div class="section-head"><h2>Explore Racine</h2>
-      <div class="filters" role="group" aria-label="Filter experiences">
-        <button aria-pressed="true" data-filter="all">All</button><button aria-pressed="false" data-filter="landmarks">Landmarks</button><button aria-pressed="false" data-filter="shops">Shops</button><button aria-pressed="false" data-filter="food">Food</button>
+  <section class="hero" aria-label="Featured places along the lake">
+    <img class="hero-image" id="hero-photo" src="assets/hero.jpg" alt="The red North Breakwater Light stands on a stone pier in Lake Michigan" width="2400" height="1538" fetchpriority="high">
+    <div class="shell hero-content">
+      <div class="hero-caption" aria-live="polite" aria-atomic="true">
+        <p class="hero-location" id="hero-location">Racine Harbor, Wisconsin</p>
+        <h1 id="hero-title">North<br>Breakwater Light</h1>
+      </div>
+      <div class="hero-bottom">
+        <a class="hero-map" id="hero-map" data-map-stop="Racine Harbor" href="#map">Find on the map <span class="right-arrow" aria-hidden="true"></span></a>
+        <div class="views" hidden role="group" aria-label="Choose a featured view">
+          <button type="button" data-view="harbor" aria-label="Show North Breakwater Light" aria-pressed="true"><img src="assets/hero.jpg" alt=""></button>
+          <button type="button" data-view="wind" aria-label="Show Wind Point Lighthouse" aria-pressed="false"><img src="assets/light.jpg" alt=""></button>
+          <button type="button" data-view="wright" aria-label="Show the Johnson Wax Headquarters" aria-pressed="false"><img src="assets/wright.jpg" alt=""></button>
+        </div>
       </div>
     </div>
-    <div id="experiences" class="experience-layout">
-      <article class="spotlight" id="spotlight" aria-live="polite"></article>
-      <div id="experience-index" class="experience-index" aria-label="Choose a place"></div>
-    </div>
   </section>
 
-  <section class="harbor" id="harbor">
-    <div class="shell harbor-inner"><h2>At the harbor</h2><div><p>Follow the marina paths to Festival Park, where downtown meets Lake Michigan.</p>
-    <a class="arrow-link" href="https://www.google.com/maps/search/?api=1&amp;query=Racine+Harbor+Wisconsin">Find the harbor <span aria-hidden="true">↗</span></a></div></div>
+  <section class="shell section discovery" id="explore" aria-labelledby="discovery-title">
+    <div class="section-head discovery-head">
+      <h2 id="discovery-title">Places to explore</h2>
+      <div class="rail-controls" id="rail-controls" hidden>
+        <button type="button" data-step="-1" aria-label="Previous places" aria-controls="place-rail"><span class="rail-arrow previous" aria-hidden="true"></span></button>
+        <button type="button" data-step="1" aria-label="Next places" aria-controls="place-rail"><span class="rail-arrow" aria-hidden="true"></span></button>
+      </div>
+    </div>
+    <div class="filters" role="group" aria-label="Filter places" hidden>
+      <button type="button" aria-pressed="true" data-filter="all">All</button>
+      <button type="button" aria-pressed="false" data-filter="landmarks">Landmarks</button>
+      <button type="button" aria-pressed="false" data-filter="shops">Shops</button>
+      <button type="button" aria-pressed="false" data-filter="food">Food</button>
+    </div>
+    <div class="place-rail" id="place-rail" role="region" aria-label="Featured places" tabindex="0">
+      <article class="place-card" data-category="shops" data-place="town">
+        <img src="assets/town.jpg" alt="Historic storefronts along Main Street in downtown Racine" loading="lazy" width="1320" height="1320">
+        <p class="place-type">Downtown</p><h3>Downtown Racine</h3>
+        <p class="place-description">Browse the shops on Main and Sixth streets, including Plumb Gold for jewelry. The downtown directory lists storefronts and hours.</p>
+        <div class="place-links"><a class="arrow-link external" href="https://racinedowntown.com/shops/">Shop directory</a><a class="guide-direction" href="https://www.google.com/maps/dir/?api=1&amp;destination=Main%20Street%2C%20Downtown%20Racine%2C%20Racine%2C%20WI">Directions</a></div>
+      </article>
+      <article class="place-card" data-category="landmarks" data-place="wright">
+        <img src="assets/wright.jpg" alt="Brick curves of Frank Lloyd Wright’s Johnson Wax Headquarters" loading="lazy" width="1320" height="881">
+        <p class="place-type">Architecture</p><h3>Frank Lloyd Wright</h3>
+        <p class="place-description">The brick curves of the Administration Building and the glass-banded Research Tower mark Wright’s work at SC Johnson.</p>
+        <div class="place-links"><a class="arrow-link external" href="https://www.scjohnson.com/en/a-family-company/architecture-and-tours">Architecture tours</a><a class="guide-direction" href="https://www.google.com/maps/dir/?api=1&amp;destination=SC%20Johnson%20Administration%20Building%2C%20Racine%2C%20WI">Directions</a></div>
+      </article>
+      <article class="place-card" data-category="landmarks" data-place="beach">
+        <img src="assets/beach.jpg" alt="A stroll on North Beach beside Lake Michigan" loading="lazy" width="1024" height="768">
+        <p class="place-type">Lakefront</p><h3>North Beach</h3>
+        <p class="place-description">Spend the morning on the sand or follow the lakefront path along Lake Michigan.</p>
+        <div class="place-links"><a class="arrow-link external" href="https://cityofracinewi.gov/parksrec/beaches/northbeach/">Beach information</a><a class="guide-direction" href="https://www.google.com/maps/dir/?api=1&amp;destination=North%20Beach%2C%20Racine%2C%20WI">Directions</a></div>
+      </article>
+      <article class="place-card" data-category="landmarks" data-place="deko">
+        <img src="assets/deko.jpg" alt="Historic buildings on the grounds of the DeKoven Center" loading="lazy" width="1320" height="990">
+        <p class="place-type">Architecture</p><h3>DeKoven Center</h3>
+        <p class="place-description">Gothic Revival buildings line the grounds of the former Racine College. Check with the center for campus visiting details.</p>
+        <div class="place-links"><a class="arrow-link external" href="https://www.dekovencenter.org/history">Campus history</a><a class="guide-direction" href="https://www.google.com/maps/dir/?api=1&amp;destination=The%20DeKoven%20Center%2C%20Racine%2C%20WI">Directions</a></div>
+      </article>
+      <article class="place-card" data-category="food" data-place="food">
+        <img src="assets/food.jpg" alt="Iced oval Racine-style Danish kringle" loading="lazy" width="1320" height="1021">
+        <p class="place-type">Food &amp; drink</p><h3>Kringle culture</h3>
+        <p class="place-description">Choose a filling at a local Danish bakery. This flaky pastry comes by the slice or as a whole ring to take home.</p>
+        <div class="place-links"><a class="arrow-link external" href="https://www.ohdanishbakery.com/">Visit the bakery</a><a class="guide-direction" href="https://www.google.com/maps/dir/?api=1&amp;destination=O%26H%20Danish%20Bakery%2C%20Racine%2C%20WI">Directions</a></div>
+      </article>
+      <article class="place-card" data-category="landmarks" data-place="light">
+        <img src="assets/light.jpg" alt="Aerial view of Wind Point Lighthouse and the Lake Michigan shoreline" loading="lazy" width="1320" height="962">
+        <p class="place-type">Lakefront</p><h3>Wind Point Lighthouse</h3>
+        <p class="place-description">Walk the lakeside grounds at Wind Point. The lighthouse lists visiting hours and dates for climbing the tower.</p>
+        <div class="place-links"><a class="arrow-link external" href="https://windpointlighthouse.org/">Visiting hours</a><a class="guide-direction" href="https://www.google.com/maps/dir/?api=1&amp;destination=Wind%20Point%20Lighthouse%2C%20Racine%2C%20WI">Directions</a></div>
+      </article>
+    </div>
   </section>
 
   <section id="map" class="shell section map-section">
-    <div class="section-head"><h2>Landmarks map</h2><a class="arrow-link" id="map-directions" href="https://www.google.com/maps/search/?api=1&amp;query=Racine+Harbor+Wisconsin">Open in Google Maps <span aria-hidden="true">↗</span></a></div>
+    <div class="section-head map-heading"><div id="harbor"><h2>The shore map</h2><p>From the marina paths at Festival Park to the lighthouse at Wind Point.</p></div><a class="arrow-link external" id="map-directions" href="https://www.google.com/maps/search/?api=1&amp;query=Racine+Harbor+Wisconsin">Open in Google Maps</a></div>
     <div class="map-layout">
       <div id="landmarks-map" class="map-canvas" aria-label="Interactive Google map of Racine landmarks">
-        <iframe id="google-map-frame" title="Google Maps · Racine Harbor" src="https://maps.google.com/maps?q=Racine%20Harbor%2C%20Racine%2C%20Wisconsin&amp;z=13&amp;output=embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe id="google-map-frame" title="Google Maps · Racine Harbor" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <noscript><iframe class="basic-street-map" title="Google Maps, Racine Harbor" src="https://maps.google.com/maps?q=Racine%20Harbor%2C%20Racine%2C%20Wisconsin&amp;z=13&amp;output=embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></noscript>
       </div>
       <ol id="map-stops" class="map-stops" aria-label="Choose a map landmark"></ol>
     </div>
   </section>
 
-  <section class="stories section" id="stories">
+  <section class="stories section" id="stories" aria-labelledby="stories-title">
     <div class="shell">
-      <div class="section-head"><h2>Local stories</h2></div>
-      <article class="lead-story"><img src="assets/light.jpg" alt="Wind Point Lighthouse from above" width="1320" height="962" loading="lazy">
-        <div><h3>A light at Wind Point</h3><p>Wind Point’s light has guided boats along the Lake Michigan shore since 1880.</p><a class="arrow-link" href="https://windpointlighthouse.org/about/">Lighthouse history <span aria-hidden="true">↗</span></a></div>
-      </article>
-      <article class="second-story"><div><h3>Why Racine makes kringle</h3><p>Danish baking traditions took a local shape in Racine: a flaky oval made to be sliced and shared.</p><a class="arrow-link" href="https://www.wgpfoundation.org/historic-markers/danish-kringle/">Kringle history <span aria-hidden="true">↗</span></a></div>
-        <img src="assets/food.jpg" alt="Iced oval Racine-style kringle" width="1320" height="1021" loading="lazy"></article>
+      <div class="section-head"><h2 id="stories-title">Local stories</h2></div>
+      <div class="story-pair">
+        <article class="lead-story">
+          <img src="assets/light.jpg" alt="The white tower and red-roofed buildings of Wind Point Lighthouse from above" width="1320" height="962" loading="lazy">
+          <div class="story-text"><h3>A light at Wind Point</h3><p>Early keepers carried lamp fuel up 144 iron steps. The light has marked this stretch of Lake Michigan since November 1880.</p><a class="arrow-link external" href="https://windpointlighthouse.org/about/">Lighthouse history</a></div>
+        </article>
+        <article class="second-story">
+          <img src="assets/food.jpg" alt="An iced oval of Danish kringle" width="1320" height="1021" loading="lazy">
+          <div class="story-text"><h3>Why Racine makes kringle</h3><p>Racine bakeries sold kringle by 1922. The Danish pastry took its oval shape when bakers wanted more room for the filling.</p><a class="arrow-link external" href="https://www.wgpfoundation.org/historic-markers/danish-kringle/">Kringle history</a></div>
+        </article>
+      </div>
     </div>
   </section>
 
   <div class="shell section practical">
-    <section id="events"><h2>Events</h2>
-    <ul class="event-list" id="event-list">
-      <li data-event-date="2026-12-05"><time datetime="2026-12-05">Dec 5, 2026</time><div><h3>mid(we)st art + lit fest</h3><p>Workshops, open studios and a book and art fair across Racine.</p></div></li>
-      <li data-event-date="2026-12-12"><time datetime="2026-12-12">Dec 12, 2026</time><div><h3>Kris Kringle Tour</h3><p>Sample kringle at participating downtown businesses, 11 a.m. to 2 p.m.</p></div></li>
-    </ul>
-    <div class="venue"><h3>Festival Hall &amp; Festival Park</h3><p>Racine Civic Centre · 5 Fifth Street</p><a href="https://cityofracinewi.gov/parksrec/host-an-event/civic-centers/">Venue details ↗</a> <a href="https://www.google.com/maps/search/?api=1&amp;query=Festival+Hall+5+Fifth+Street+Racine+Wisconsin">Map ↗</a></div>
-    <p class="guide-links"><a href="https://racinedowntown.com/racine-events/">Downtown events calendar ↗</a></p>
+    <section id="events" aria-labelledby="events-title"><h2 id="events-title">On the calendar</h2>
+      <ul class="event-list" id="event-list">
+        <li data-event-date="2026-12-05"><time datetime="2026-12-05" aria-label="December 5, 2026"><span>Dec</span><b>05</b></time><div><h3><a class="external" href="https://visitdowntownracine.com/explore/events/mid-we-st-art-lit-fest">mid(we)st art + lit fest</a></h3><p>Writing workshops, open studios and a book and art fair across Racine.</p></div></li>
+        <li data-event-date="2026-12-12"><time datetime="2026-12-12" aria-label="December 12, 2026"><span>Dec</span><b>12</b></time><div><h3><a class="external" href="https://racinedowntown.com/event/kris-kringle-tour-3/">Kris Kringle Tour</a></h3><p>Sample kringle at downtown shops from 11 a.m. to 2 p.m.</p></div></li>
+      </ul>
+      <p class="calendar-link"><a class="arrow-link external" href="https://racinedowntown.com/racine-events/">Downtown events calendar</a></p>
+      <div class="venue"><h3>Festival Hall &amp; Festival Park</h3><p>Racine Civic Centre · 5 Fifth Street</p><div class="place-links"><a class="arrow-link external" href="https://cityofracinewi.gov/parksrec/host-an-event/civic-centers/">Venue details</a><a class="guide-direction" href="https://www.google.com/maps/dir/?api=1&amp;destination=Festival+Hall+5+Fifth+Street+Racine+Wisconsin">Directions</a></div></div>
     </section>
-    <section id="stay"><h2>Stay near the lake</h2>
+    <section id="stay" aria-labelledby="stay-title"><h2 id="stay-title">Stay near the lake</h2>
       <div class="stay-grid">
-        <article><p class="label">Harbor hotel</p><h3>DoubleTree Racine Harbourwalk</h3><p>On the marina · 223 Gaslight Circle</p><a href="https://www.hilton.com/en/hotels/racgldt-doubletree-racine-harbourwalk/">Hotel website ↗</a></article>
-        <article><p class="label">Downtown hotel</p><h3>Hotel Verdant</h3><p>Monument Square · 500 Main Street</p><a href="https://www.hotelverdant.com/">Hotel website ↗</a></article>
-        <article><p class="label">Vacation rentals</p><h3>Airbnbs near the water</h3><p>Waterfront rentals around Racine.</p><a href="https://www.airbnb.com/racine-wi/stays/waterfront">Browse Racine waterfront stays ↗</a></article>
+        <article><p class="place-type">Marina hotel</p><h3><a class="external" href="https://www.hilton.com/en/hotels/racgldt-doubletree-racine-harbourwalk/">DoubleTree Racine Harbourwalk</a></h3><p>223 Gaslight Circle, on the marina</p></article>
+        <article><p class="place-type">Downtown hotel</p><h3><a class="external" href="https://www.hotelverdant.com/">Hotel Verdant</a></h3><p>500 Main Street, on Monument Square</p></article>
+        <article><p class="place-type">Vacation rentals</p><h3><a class="external" href="https://www.airbnb.com/racine-wi/stays/waterfront">Waterfront Airbnbs</a></h3><p>Homes and apartments near the water in Racine.</p></article>
       </div>
     </section>
   </div>
 </main>
 <footer><div class="shell footer-inner">
-  <div><a class="wordmark" href="#top">Racine on the Lake</a><p>Site design and original content © Reservoir Video.</p></div>
-  <div><p>An independent guide to Racine and nearby communities east of I‑94.</p><a href="credits.html">Photography credits</a></div>
+  <a class="wordmark" href="#top" aria-label="Racine on the Lake, back to top"><svg class="brand-mark" viewBox="0 0 40 34" width="40" height="34" fill="none" stroke="currentColor" stroke-width="3.3" aria-hidden="true"><path d="M1 12c6 0 9-9 17-9s11 7 20 7M1 20c6 0 9-9 17-9s11 7 20 7M1 28c6 0 9-9 17-9s11 7 20 7"/></svg><span>Racine on the Lake</span></a>
+  <div class="footer-info"><p>An independent guide to Racine and the communities east of I‑94.</p>
+  <p>An unofficial concept. Site design and original content © Reservoir Video.</p></div>
+  <a class="credits-link" href="credits.html">Photography credits</a>
 </div></footer>
 </body>
 </html>
