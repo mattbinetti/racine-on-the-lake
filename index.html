@@ -17,7 +17,7 @@
   <div class="shell hero-inner">
     <nav aria-label="Main navigation">
       <a class="wordmark" href="#top">RACINE<span>WISCONSIN</span></a>
-      <div class="nav-links"><a href="#explore">Explore</a><a href="#weekend">Plan a weekend <span aria-hidden="true">↗</span></a></div>
+      <div class="nav-links"><a href="#explore">Explore</a><a href="#events">Events</a><a href="#map">Map</a><a href="#stories">Stories</a></div>
     </nav>
     <div class="hero-copy">
       <p class="label"><span class="dot"></span> Wisconsin’s Lake Michigan coast</p>
@@ -32,7 +32,7 @@
   <section class="shell discovery" id="explore">
     <div class="section-head"><div><p class="label"><span class="dot"></span> Find your Racine</p><h2>See where<br>the day takes you.</h2></div><p>Explore the city of Racine and nearby communities east of I‑94, from downtown and North Beach to the lighthouse in Wind Point.</p></div>
     <div class="filters" role="group" aria-label="Filter experiences">
-      <button aria-pressed="true" data-filter="all">All experiences</button><button aria-pressed="false" data-filter="outdoors">Outdoors</button><button aria-pressed="false" data-filter="architecture">Architecture</button><button aria-pressed="false" data-filter="local">Local flavor</button>
+      <button aria-pressed="true" data-filter="all">All experiences</button><button aria-pressed="false" data-filter="landmarks">Landmarks</button><button aria-pressed="false" data-filter="outdoors">Lakefront</button><button aria-pressed="false" data-filter="architecture">Architecture</button><button aria-pressed="false" data-filter="shops">Shops</button><button aria-pressed="false" data-filter="food">Food</button>
     </div>
     <div class="grid" id="experiences"></div>
   </section>
@@ -40,11 +40,30 @@
     <img src="assets/light.jpg" alt="Wind Point Lighthouse beside the Lake Michigan shoreline" loading="lazy">
     <div class="shell feature-copy"><p class="label"><span class="dot"></span> Wind Point Lighthouse</p><h2 id="feature-title">Follow<br>the shore.</h2><button class="pill" data-place="light">Explore Wind Point <span aria-hidden="true">↗</span></button></div>
   </section>
-  <section id="weekend" class="shell planner">
-    <div class="section-head"><div><p class="label"><span class="dot"></span> Trip planner</p><h2>Make a<br>weekend of it.</h2></div><p>Save stops as you explore, or start with two days of local favorites. Your picks stay in this browser.</p></div>
-    <div class="days" id="days"></div>
-    <div class="planner-actions"><button class="pill dark" id="suggest">Load a suggested weekend</button><button class="outline" id="copy">Copy itinerary</button></div>
-    <p id="status" role="status"></p>
+  <section id="events" class="shell guide-section">
+    <div class="section-head"><div><h2>Events calendar</h2></div><p>Art, music, festivals and neighborhood gatherings around Racine.</p></div>
+    <ul class="event-list" id="event-list">
+      <li data-event-date="2026-12-05"><time datetime="2026-12-05">Dec 5, 2026</time><div><h3>mid(we)st art + lit fest</h3><p>Workshops, open studios and a book and art fair across Racine.</p></div></li>
+      <li data-event-date="2026-12-12"><time datetime="2026-12-12">Dec 12, 2026</time><div><h3>Kris Kringle Tour</h3><p>Sample kringle at participating downtown businesses, 11 a.m. to 2 p.m.</p></div></li>
+    </ul>
+    <p class="guide-links"><a href="https://racinedowntown.com/racine-events/">View the current downtown event calendar ↗</a></p>
+  </section>
+  <section id="map" class="map-section">
+    <div class="shell guide-section">
+      <div class="section-head"><div><h2>Racine on the map</h2></div><p>Find the lakeshore, downtown and the featured stops along the way.</p></div>
+      <div class="map-layout">
+        <iframe title="OpenStreetMap of Racine and Wind Point" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-87.835%2C42.686%2C-87.726%2C42.807&amp;layer=mapnik"></iframe>
+        <ul id="map-stops" class="map-stops"></ul>
+      </div>
+      <p class="guide-links"><a href="https://www.openstreetmap.org/#map=13/42.747/-87.782">Open the Racine area map ↗</a></p>
+    </div>
+  </section>
+  <section id="stories" class="shell guide-section">
+    <div class="section-head"><div><h2>Stories from Racine</h2></div></div>
+    <div class="story-grid">
+      <article><img src="assets/light.jpg" alt="Wind Point Lighthouse from above" loading="lazy"><div><h3>A light at Wind Point</h3><p>Wind Point’s light began guiding boats in 1880. The tower still stands at the north end of Racine Harbor, where the shore opens onto Lake Michigan. From the grounds, look back toward the city and imagine the approach from the water.</p><a href="https://windpointlighthouse.org/about/">Explore the lighthouse’s history ↗</a></div></article>
+      <article><img src="assets/food.jpg" alt="Iced oval Racine-style kringle" loading="lazy"><div><h3>Why Racine makes kringle</h3><p>Danish immigrants brought their baking traditions to Racine, where kringle took on its familiar oval shape. The pastry is built from layers of rolled dough and a filling, then iced. Order a whole ring and slice it at the table, where there’s enough to go around.</p><a href="https://www.wgpfoundation.org/historic-markers/danish-kringle/">Read about Racine’s Danish kringle tradition ↗</a></div></article>
+    </div>
   </section>
 </main>
 <footer><div class="shell footer-inner">
