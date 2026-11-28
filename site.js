@@ -26,9 +26,8 @@ const mapLink = id => 'https://www.google.com/maps/search/?api=1&query=' + encod
 function renderPlaces(filter = 'all') {
   byId('experiences').innerHTML = places.filter(place => filter === 'all' || place.category === filter ||
       (filter === 'landmarks' && ['outdoors', 'architecture'].includes(place.category)))
-    .map(({id, name, label}) => `<button class="card" data-place="${id}">
-      <img src="assets/${id}.jpg" alt="" loading="lazy"><span class="label">${label}</span>
-      <strong>${name}</strong><span class="arrow" aria-hidden="true">↗</span>
+    .map(({id, name}) => `<button class="card" data-place="${id}">
+      <img src="assets/${id}.jpg" alt="" loading="lazy"><span class="card-name"><strong>${name}</strong><span aria-hidden="true">↗</span></span>
     </button>`).join('');
 }
 
@@ -57,11 +56,6 @@ document.addEventListener('click', event => {
   if (button) openPlace(button.dataset.place);
 });
 
-const mapStops = [{id:'harbor', name:'Racine Harbor'},
-  {id:'festival', name:'Festival Hall & Festival Park'}, ...places];
-byId('map-stops').innerHTML = mapStops.map(({id, name}) =>
-  `<li><a href="${mapLink(id)}">${name} <span aria-hidden="true">↗</span></a></li>`).join('');
-
 const dateParts = new Intl.DateTimeFormat('en-US', {
   timeZone:'America/Chicago', year:'numeric', month:'2-digit', day:'2-digit'
 }).formatToParts(new Date());
@@ -72,3 +66,14 @@ document.querySelectorAll('[data-event-date]').forEach(event => {
 });
 
 renderPlaces();
+
+const guideMenu = document.querySelector('.nav-menu');
+guideMenu.addEventListener('click', event => {
+  if (event.target.closest('a')) guideMenu.open = false;
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && guideMenu.open) {
+    guideMenu.open = false;
+    guideMenu.querySelector('summary').focus();
+  }
+});
