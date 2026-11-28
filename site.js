@@ -12,6 +12,8 @@ const byPlace = id => places.find(place => place.id === id);
 const dialog = byId('detail');
 
 const mapQueries = {
+  harbor:'Racine Harbor, Racine, Wisconsin',
+  festival:'Festival Hall, 5 Fifth Street, Racine, Wisconsin',
   beach:'North Beach, Racine, Wisconsin',
   light:'Wind Point Lighthouse, Wind Point, Wisconsin',
   deko:'The DeKoven Center, Racine, Wisconsin',
@@ -55,7 +57,9 @@ document.addEventListener('click', event => {
   if (button) openPlace(button.dataset.place);
 });
 
-byId('map-stops').innerHTML = places.map(({id, name}) =>
+const mapStops = [{id:'harbor', name:'Racine Harbor'},
+  {id:'festival', name:'Festival Hall & Festival Park'}, ...places];
+byId('map-stops').innerHTML = mapStops.map(({id, name}) =>
   `<li><a href="${mapLink(id)}">${name} <span aria-hidden="true">↗</span></a></li>`).join('');
 
 const dateParts = new Intl.DateTimeFormat('en-US', {

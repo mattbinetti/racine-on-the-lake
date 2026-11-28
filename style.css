@@ -106,3 +106,8 @@ dialog .close{position:absolute;right:.7rem;top:.7rem;border-radius:50%;backgrou
 .stay-grid article p:not(.label){color:var(--muted)}
 .stay-grid a{font-weight:800;margin-top:auto;padding-top:.4rem}
 @media(max-width:740px){.stay-grid{grid-template-columns:1fr}}
+.harbor p:not(.label){margin-top:1.15rem;max-width:27rem;font-size:1.08rem}
+.venue{border-top:1px solid var(--line);padding-top:1.2rem}
+.venue h3{font-size:clamp(1.4rem,3vw,2rem);letter-spacing:-.04em}
+.venue p{margin:.4rem 0;color:var(--muted)}
+.venue a{display:inline-block;margin:.45rem 1rem 0 0;font-weight:800}
