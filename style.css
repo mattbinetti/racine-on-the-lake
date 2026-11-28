@@ -100,3 +100,9 @@ dialog .close{position:absolute;right:.7rem;top:.7rem;border-radius:50%;backgrou
 .story-grid a{display:inline-block;margin-top:1rem}
 @media(max-width:740px){.map-layout,.story-grid{grid-template-columns:1fr}.map-layout iframe{height:19rem}}
 @media(max-width:470px){.nav-links{gap:.55rem;flex-wrap:wrap;justify-content:flex-end}.event-list li{grid-template-columns:1fr;gap:.35rem}}
+.stay-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.stay-grid article{display:flex;flex-direction:column;align-items:flex-start;gap:.75rem;padding:clamp(1.15rem,3vw,2rem);border:1px solid var(--line);border-radius:.65rem;background:var(--paper)}
+.stay-grid h3{font-size:clamp(1.45rem,3vw,2.25rem);line-height:1.08;letter-spacing:-.045em}
+.stay-grid article p:not(.label){color:var(--muted)}
+.stay-grid a{font-weight:800;margin-top:auto;padding-top:.4rem}
+@media(max-width:740px){.stay-grid{grid-template-columns:1fr}}
