@@ -26,6 +26,8 @@ img{display:block;width:100%;height:auto}
 .nav-menu{position:relative}
 .nav-menu summary{list-style:none;min-height:44px;display:flex;align-items:center;gap:.5rem}
 .nav-menu summary::-webkit-details-marker{display:none}
+.menu-icon{width:.85rem;height:.45rem;border-block:1.5px solid currentColor;display:inline-block}
+.nav-menu[open] .menu-icon{transform:rotate(90deg)}
 .nav-menu>div{position:absolute;z-index:3;top:100%;right:0;width:10rem;padding:.45rem .9rem;background:var(--paper);border:1px solid var(--line)}
 .nav-menu a{display:flex;align-items:center;min-height:44px}
 .hero{display:grid;grid-template-columns:minmax(300px,35%) minmax(0,65%);width:min(1600px,100%);margin-inline:auto;background:var(--deep);color:var(--paper)}
