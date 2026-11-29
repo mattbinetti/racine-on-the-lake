@@ -9,7 +9,7 @@
 <title>Racine on the Lake</title>
 <link rel="preload" href="assets/body.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=efcead815905">
-<link rel="stylesheet" href="guide.css?v=4ea332ecfad1">
+<link rel="stylesheet" href="guide.css?v=f3b455bc8225">
 <link rel="stylesheet" href="shore-map.css?v=403212a7b1b0">
 <script defer src="shoreline.js?v=6394504cc8fd"></script>
 <script defer src="site.js?v=5e48dfe9176e"></script>
@@ -61,11 +61,29 @@
       <button type="button" aria-pressed="false" data-filter="stays">Stays</button>
     </div>
     <div class="place-rail" id="place-rail" role="region" aria-label="Featured places" tabindex="0">
-      <article class="place-card" data-category="shops" data-place="town">
-        <img src="assets/town.jpg" alt="Historic storefronts along Main Street in downtown Racine" loading="lazy" width="1320" height="1320">
-        <p class="place-type">Downtown</p><h3>Downtown Racine</h3>
-        <p class="place-description">Browse the shops on Main and Sixth streets, including Plumb Gold for jewelry. The downtown directory lists storefronts and hours.</p>
-        <div class="place-links"><a class="arrow-link external" href="https://racinedowntown.com/shops/">Shop directory</a><a class="guide-direction" href="https://www.google.com/maps/dir/?api=1&amp;destination=Main%20Street%2C%20Downtown%20Racine%2C%20Racine%2C%20WI">Directions</a></div>
+      <article class="place-card shop-feature" data-category="shops">
+        <div class="shop-photo"><img src="assets/shop-plumb.jpg" alt="Rings from Plumb Gold &amp; Plumb Silver" loading="lazy">
+          <h3>Plumb Gold &amp; Plumb Silver</h3>
+        </div>
+        <p class="place-type">322 Main St</p>
+        <p class="place-description">Custom pieces and repairs from a downtown jeweler.</p>
+        <div class="place-links"><a class="arrow-link" href="#map" data-explore-map="gifts" data-explore-place="Plumb Gold &amp; Plumb Silver">Find on the map</a></div>
+      </article>
+      <article class="place-card shop-feature" data-category="shops">
+        <div class="shop-photo"><img src="assets/shop-busias.jpg" alt="Busias XOXO storefront and bakery collage" loading="lazy">
+          <h3>Busias XOXO</h3>
+        </div>
+        <p class="place-type">210 Third St</p>
+        <p class="place-description">Pick up pączki or kolaczki and browse gifts from local makers.</p>
+        <div class="place-links"><a class="arrow-link" href="#map" data-explore-map="gifts" data-explore-place="Busias XOXO">Find on the map</a></div>
+      </article>
+      <article class="place-card shop-feature" data-category="shops">
+        <div class="shop-photo"><img src="assets/shop-glass.jpg" alt="Colorful hand-blown glass on shelves at Hot Shop Glass" loading="lazy">
+          <h3>Hot Shop Glass</h3>
+        </div>
+        <p class="place-type">239 Wisconsin Ave</p>
+        <p class="place-description">Shop hand-blown glass or book a class in the working studio.</p>
+        <div class="place-links"><a class="arrow-link" href="#map" data-explore-map="arts" data-explore-place="Hot Shop Glass">Find on the map</a></div>
       </article>
       <article class="place-card" data-category="landmarks" data-place="wright">
         <img src="assets/wright.jpg" alt="Brick curves of Frank Lloyd Wright’s Johnson Wax Headquarters" loading="lazy" width="1320" height="881">

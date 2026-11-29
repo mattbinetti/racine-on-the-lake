@@ -236,3 +236,9 @@
   .story-text h3 { font-size: 1.65rem; }
   .story-text p { font-size: .95rem; }
 }
+
+.shop-photo { position: relative; display: grid; isolation: isolate; aspect-ratio: 4 / 3; overflow: hidden; }
+.shop-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 48%, #142f39e8); pointer-events: none; }
+.shop-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.shop-photo h3 { z-index: 1; align-self: end; color: #fff; padding: 1rem; }
+.shop-feature .place-type { color: var(--ink); font-weight: 750; }
