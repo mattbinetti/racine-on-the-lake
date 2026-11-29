@@ -12,19 +12,28 @@ const maps = {
     ]
   },
   landmarks: {
-    center: [-63, 260],
+    center: [-12, 260],
     height: 460,
-    minWidth: 290,
     color: '#115777',
     places: [
       {name: 'Wind Point Lighthouse', address: '4725 Lighthouse Dr', description: 'Historic lighthouse overlooking Lake Michigan', city: 'Wind Point', position: [-87.7599, 42.781], icon: 'light'},
       {name: 'Frank Lloyd Wright · SC Johnson', address: '1525 Howe St', description: 'Wright-designed headquarters and research tower', position: [-87.79127, 42.71389], icon: 'building'},
       {name: 'Racine Harbor · Reefpoint Marina', address: '2 Christopher Columbus Causeway', description: 'Lakefront marina at the Root River mouth', position: [-87.7749, 42.7319], offset: [30, -13], icon: 'anchor'},
       {name: 'Festival Hall', address: '5 Fifth St', description: 'Waterfront venue for festivals and events', position: [-87.78036, 42.72843], offset: [-23, -6], icon: 'stage'},
+      {name: 'Racine Zoo', address: '2131 N Main St', description: 'Lakefront zoo and wildlife park', position: [-87.78333, 42.74987], offset: [-12, 0], icon: 'paw'}
+    ]
+  },
+  outdoors: {
+    center: [-64, 294],
+    height: 320,
+    minWidth: 290,
+    color: '#366353',
+    places: [
       {name: 'Samuel Myers Park', address: '1 Eleventh St', description: 'Lakeshore park with a beach and kayak launch', position: [-87.7805, 42.7183], offset: [15, 0], icon: 'park'},
-      {name: 'Racine Zoo', address: '2131 N Main St', description: 'Lakefront zoo and wildlife park', position: [-87.78333, 42.74987], offset: [-12, 0], icon: 'paw'},
       {name: 'North Beach', address: '100 Kewaunee St', description: 'Sandy Lake Michigan beach with volleyball courts', position: [-87.78098, 42.74267], offset: [25, 0], icon: 'wave'},
-      {name: 'River Bend Nature Center', address: '3600 N Green Bay Rd', description: 'Woodland trails and paddling on the Root River', position: [-87.821761, 42.764184], icon: 'park'}
+      {name: 'River Bend Nature Center', address: '3600 N Green Bay Rd', description: 'Woodland trails and paddling on the Root River', position: [-87.821761, 42.764184], icon: 'park'},
+      {name: 'Root River Kayak Launch', address: '1301 W Sixth St', description: 'Canoe and kayak access at Sixth Street Park South', position: [-87.797735, 42.725924], icon: 'paddle'},
+      {name: 'Pershing Skate Park', address: '800 Pershing Park Dr', description: 'Ramps and a street course for skating and BMX', position: [-87.778886, 42.724486], icon: 'skate'}
     ]
   },
   downtownBars: {
@@ -126,6 +135,8 @@ const glyphs = {
   food: 'M5 3v5a3 3 0 0 0 6 0V3M8 3v18M18 21V3c-3 2-4 6-4 9h4',
   gift: 'M3 8h18v4H3zM5 12v9h14v-9M12 8v13m0-13H8a2.5 2.5 0 1 1 2.4-3.2L12 8Zm0 0h4a2.5 2.5 0 1 0-2.4-3.2L12 8Z',
   jewel: 'M3 9l4-5h10l4 5-9 11L3 9Zm0 0h18m-13 0 4 11 4-11',
+  paddle: 'M4 20 20 4M4 20l-2-2 4-4 2 2-4 4Zm16-16 2 2-4 4-2-2 4-4Z',
+  skate: 'M3 11c1 3 3 4 6 4h6c3 0 5-1 6-4M8 18h.01m8 0h.01',
   taco: 'M3 17a9 9 0 0 1 18 0v2H3zM7 13h.01m5-2h.01m5 2h.01M8 16h.01m7 0h.01'
 };
 
