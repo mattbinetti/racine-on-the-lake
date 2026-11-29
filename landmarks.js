@@ -32,10 +32,13 @@ const maps = {
     minWidth: 290,
     color: '#366353',
     places: [
-      {name: 'Samuel Myers Park', address: '1 Eleventh St', description: 'Lakeshore park with a beach and kayak launch', position: [-87.7805, 42.7183], offset: [15, 0], icon: 'park'},
+      {name: 'Samuel Myers Park', address: '1 Eleventh St', description: 'Restored coastal wetlands, dunes, and a public beach', position: [-87.7805, 42.7183], offset: [15, 0], icon: 'park'},
       {name: 'North Beach', address: '100 Kewaunee St', description: 'Sandy Lake Michigan beach with volleyball courts', position: [-87.78098, 42.74267], offset: [25, 0], icon: 'wave'},
       {name: 'River Bend Nature Center', address: '3600 N Green Bay Rd', description: 'Woodland trails and paddling on the Root River', position: [-87.821761, 42.764184], icon: 'park'},
-      {name: 'Root River Kayak Launch', address: '1301 W Sixth St', description: 'Canoe and kayak access at Sixth Street Park South', position: [-87.797735, 42.725924], icon: 'paddle'},
+      {name: 'Colonial Park', address: '2300 W High St', description: 'Root River natural area with woods and fishing access', position: [-87.815539, 42.740096], offset: [-8, -12], icon: 'park'},
+      {name: 'Root River Steelhead Facility', address: '2200 Domanik Dr', description: 'Seasonal steelhead and salmon viewing in Lincoln Park', position: [-87.813195, 42.732159], offset: [-20, 1], icon: 'fish'},
+      {name: 'Island Park', address: '1700 Liberty St', description: 'Riverside park on the Root River Pathway', position: [-87.8039966, 42.7299913], offset: [3, -13], icon: 'park'},
+      {name: 'Root River Kayak Launch', address: '1301 W Sixth St', description: 'Canoe and kayak access at Sixth Street Park South', position: [-87.797735, 42.725924], offset: [4, 14], icon: 'paddle'},
       {name: 'Pershing Skate Park', address: '800 Pershing Park Dr', description: 'Ramps and a street course for skating and BMX', position: [-87.778886, 42.724486], icon: 'skate'}
     ]
   },
@@ -158,6 +161,7 @@ const glyphs = {
   light: 'M7 21h10l-3-12h-4L7 21Zm3-12V5h4v4m-5-4 3-3 3 3M3 5l3 2m12 0 3-2',
   building: 'M3 20h18M5 20V9h14v11M3 9h18M7 9V5h10v4m-9 4h2m4 0h2m-8 4h2m4 0h2',
   anchor: 'M12 7v14m-4-9h8M4 14c0 4 4 7 8 7s8-3 8-7M14 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z',
+  fish: 'M15 12c-3-4-7-4-11 0 4 4 8 4 11 0l5-4v8l-5-4ZM8 12h.01',
   park: 'M12 21v-5m-6 0 6-13 6 13Z',
   paw: 'M8 13c-2 2-4 4-3 6s4 1 7 0c3 1 6 2 7 0s-1-4-3-6c-2-2-6-2-8 0ZM4 8h.01m5-3h.01m6 0h.01m5 3h.01',
   wave: 'M2 9c3 0 3-3 5-3s3 3 5 3 3-3 5-3 3 3 5 3M2 16c3 0 3-3 5-3s3 3 5 3 3-3 5-3 3 3 5 3',
