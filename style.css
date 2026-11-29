@@ -76,9 +76,21 @@ section[id], #harbor { scroll-margin-top: 1rem; }
 .map-heading p { margin-top: .8rem; color: var(--muted); max-width: 32rem; }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.6rem; flex-wrap: wrap; }
 footer { background: var(--ink); color: #fbfaf6; padding: clamp(2.4rem, 4.5vw, 4.6rem) 0; }
-.footer-info, .credits-link { font-size: .8rem; }
+.footer-info { font-size: .8rem; }
 .footer-info { color: #d5e1e3; }
 .footer-info p + p { margin-top: .25rem; }
+.footer-socials { display: flex; gap: .5rem; margin-top: .75rem; }
+.footer-socials a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #72858c;
+  border-radius: 50%;
+  color: #fbfaf6;
+}
+.footer-socials a:hover { background: #2b454f; }
+.footer-socials svg { width: 20px; height: 20px; }
 .credits { padding-block: clamp(2rem, 5vw, 5rem); max-width: 860px; }
 .credits h1 { margin: 2rem 0 1rem; letter-spacing: -.055em; font-size: clamp(2rem, 5vw, 4rem); line-height: 1; }
 .credits li { margin-block: 1rem; }
