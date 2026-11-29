@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="style.css?v=bb16f92577ba">
 <link rel="stylesheet" href="guide.css?v=bc01773216aa">
 <link rel="stylesheet" href="shore-map.css?v=9443cd301c21">
-<script defer src="shoreline.js?v=40fd5e890659"></script>
+<script defer src="shoreline.js?v=9939d9510e20"></script>
 <script defer src="site.js?v=98ad04c9c714"></script>
 <script type="module" src="landmarks.js?v=deedcfd6c346"></script>
 </head>
@@ -28,7 +28,7 @@
 </header>
 <main>
   <section class="hero" aria-label="Featured places along the lake">
-    <img class="hero-image" id="hero-photo" src="assets/hero-lookout.jpg" alt="Panoramic view across Reefpoint Marina from Harbor Park" width="1500" height="412" fetchpriority="high">
+    <picture><source id="hero-portrait" media="(max-width: 760px)"><img class="hero-image" id="hero-photo" src="assets/hero-lookout.jpg" alt="Panoramic view across Reefpoint Marina from Harbor Park" width="1500" height="412" fetchpriority="high"></picture>
     <div class="shell hero-content">
       <div class="hero-caption" aria-live="polite" aria-atomic="true">
         <p class="hero-location" id="hero-location">Racine Harbor, Wisconsin</p>
@@ -39,8 +39,8 @@
           <button type="button" data-view="harbor" aria-label="Show Harbor Park Lookout" aria-pressed="true"><img src="assets/hero-lookout.jpg" alt=""></button>
           <button type="button" data-view="wind" aria-label="Show Wind Point Lighthouse" aria-pressed="false"><img src="assets/light.jpg" alt=""></button>
           <button type="button" data-view="wright" aria-label="Show the Johnson Wax Headquarters" aria-pressed="false"><img src="assets/hero-workroom.jpg" alt=""></button>
-          <button type="button" data-view="bakery" aria-label="Show O&amp;H Danish Bakery on Highway 20" aria-pressed="false"><img src="assets/hero-bakery-interior.jpg" alt=""></button>
-          <button type="button" data-view="heritage" aria-label="Show Racine Heritage Museum" aria-pressed="false"><img src="assets/hero-museum-interior.jpg" alt=""></button>
+          <button type="button" data-view="bakery" aria-label="Show O&amp;H Danish Bakery on Highway 20" aria-pressed="false"><img src="assets/hero-bakery-wide.jpg" alt=""></button>
+          <button type="button" data-view="heritage" aria-label="Show Racine Heritage Museum" aria-pressed="false"><img src="assets/hero-museum-gallery.jpg" alt=""></button>
         </div>
       </div>
     </div>

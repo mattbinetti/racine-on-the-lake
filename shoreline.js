@@ -15,19 +15,20 @@ const featuredViews = {
     position: '50%', mobilePosition: '54%'
   },
   bakery: {
-    image: 'hero-bakery-interior', lines: ['O&H Danish', 'Bakery'], location: 'Highway 20 · Mount Pleasant',
-    alt: 'Pastries and the counter inside O&H Danish Bakery’s flagship store',
-    position: '50%', mobilePosition: '55%'
+    image: 'hero-bakery-wide', lines: ['O&H Danish', 'Bakery'], location: 'Highway 20 · Mount Pleasant',
+    alt: 'Wide view of the bakery displays and café inside O&H Danish Bakery’s Washington Avenue store',
+    position: '50%', mobilePosition: '46%'
   },
   heritage: {
-    image: 'hero-museum-interior', lines: ['Racine Heritage', 'Museum'], location: 'Main Street · Downtown Racine',
-    alt: 'Exhibit panels and artifacts inside Racine Heritage Museum',
+    image: 'hero-museum-gallery', mobileImage: 'hero-museum-gallery-portrait', lines: ['Racine Heritage', 'Museum'], location: 'Main Street · Downtown Racine',
+    alt: 'Entrance to the Racine County Sports Hall of Fame gallery inside Racine Heritage Museum',
     position: '50%', mobilePosition: '50%'
   }
 };
 
 const viewSelector = document.querySelector('.views');
 const heroPhoto = document.querySelector('#hero-photo');
+const heroPortrait = document.querySelector('#hero-portrait');
 const heroTitle = document.querySelector('#hero-title');
 let lastSelection = 0;
 
@@ -43,6 +44,8 @@ viewSelector.addEventListener('click', async event => {
   try { await image.decode(); } catch { return; }
   if (selection !== lastSelection) return;
 
+  if (view.mobileImage) heroPortrait.srcset = 'assets/' + view.mobileImage + '.jpg';
+  else heroPortrait.removeAttribute('srcset');
   heroPhoto.src = source;
   heroPhoto.alt = view.alt;
   heroPhoto.style.setProperty('--hero-x', view.position);
