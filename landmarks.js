@@ -60,7 +60,7 @@ const maps = {
       {name: 'Kewpee Sandwich Shop', address: '520 Wisconsin Ave', description: 'Classic burger counter', position: [-87.784158, 42.727633], offset: [-17, 54], icon: 'food'},
       {name: 'Salute Italian Restaurant', address: '314 Main St', description: 'Italian classics on Main Street', position: [-87.783563, 42.730404], offset: [-24, -51], icon: 'food'},
       {name: 'Wells Brothers', address: '2148 Mead St', description: 'Thin-crust pizza since 1921', position: [-87.792589, 42.703586], icon: 'food'},
-      {name: 'Blue Bear', address: '2920 Taylor Ave', description: 'Breakfast and brunch on Taylor Avenue', position: [-87.817456, 42.697444], icon: 'food'},
+      {name: 'Meli’s Breakfast & Tacos', address: '3502 Rapids Dr', description: 'All-day breakfast and street tacos', position: [-87.819388, 42.751766], offset: [0, 30], icon: 'food'},
       {name: 'O&H Danish Bakery', address: '1841 Douglas Ave', description: 'Danish kringle and pastries', position: [-87.796172, 42.743914], icon: 'food'}
     ]
   },
