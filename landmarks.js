@@ -9,6 +9,20 @@ const maps = {
       {name: 'Wustum Museum of Fine Arts', address: '2519 Northwestern Ave', position: [-87.8125611, 42.7414848], offset: [15, 16], icon: 'art', directions: 'https://maps.app.goo.gl/gUH1Rv5rDXP5uPW67'}
     ]
   },
+  landmarks: {
+    center: [-12, 260],
+    height: 460,
+    color: '#115777',
+    places: [
+      {name: 'Wind Point Lighthouse', address: '4725 Lighthouse Dr', city: 'Wind Point', position: [-87.7599, 42.781], icon: 'light'},
+      {name: 'Frank Lloyd Wright · SC Johnson', address: '1525 Howe St', position: [-87.79127, 42.71389], icon: 'building'},
+      {name: 'Racine Harbor · Reefpoint Marina', address: '2 Christopher Columbus Causeway', position: [-87.7749, 42.7319], offset: [30, -13], icon: 'anchor'},
+      {name: 'Festival Hall', address: '5 Fifth St', position: [-87.78036, 42.72843], offset: [-23, -6], icon: 'stage'},
+      {name: 'Samuel Myers Park', address: '1 Eleventh St', position: [-87.7805, 42.7183], offset: [15, 0], icon: 'park'},
+      {name: 'Racine Zoo', address: '2131 N Main St', position: [-87.78333, 42.74987], offset: [-12, 0], icon: 'paw'},
+      {name: 'North Beach', address: '100 Kewaunee St', position: [-87.78098, 42.74267], offset: [25, 0], icon: 'wave'}
+    ]
+  },
   tacos: {
     center: [-78, 407],
     color: '#a24427',
@@ -25,6 +39,12 @@ const maps = {
 const glyphs = {
   art: 'M3 4h18v16H3zM4 17l5-6 4 4 3-3 4 4M16.5 8.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z',
   stage: 'M3 4h18v15H3zM9 4c0 6-3 9-6 10m12-10c0 6 3 9 6 10M8 22h8',
+  light: 'M7 21h10l-3-12h-4L7 21Zm3-12V5h4v4m-5-4 3-3 3 3M3 5l3 2m12 0 3-2',
+  building: 'M3 20h18M5 20V9h14v11M3 9h18M7 9V5h10v4m-9 4h2m4 0h2m-8 4h2m4 0h2',
+  anchor: 'M12 7v14m-4-9h8M4 14c0 4 4 7 8 7s8-3 8-7M14 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z',
+  park: 'M12 21v-5m-6 0 6-13 6 13Z',
+  paw: 'M8 13c-2 2-4 4-3 6s4 1 7 0c3 1 6 2 7 0s-1-4-3-6c-2-2-6-2-8 0ZM4 8h.01m5-3h.01m6 0h.01m5 3h.01',
+  wave: 'M2 9c3 0 3-3 5-3s3 3 5 3 3-3 5-3 3 3 5 3M2 16c3 0 3-3 5-3s3 3 5 3 3-3 5-3 3 3 5 3',
   taco: 'M3 17a9 9 0 0 1 18 0v2H3zM7 13h.01m5-2h.01m5 2h.01M8 16h.01m7 0h.01'
 };
 
@@ -39,7 +59,7 @@ const toolbar = canvas.querySelector('.shore-mode');
 const viewport = canvas.querySelector('.shore-viewport');
 const shore = canvas.querySelector('.shore-chart');
 const caption = canvas.querySelector('.shore-caption');
-const selections = {arts: 0, tacos: 0};
+const selections = {};
 const scale = 520 / .093;
 const longitudeScale = scale * Math.cos(42.75 * Math.PI / 180);
 let mode = 'arts';
@@ -48,7 +68,7 @@ function layoutChart() {
   const [centerX, centerY] = maps[mode].center;
   const {clientWidth, clientHeight} = viewport;
   if (!clientWidth || !clientHeight) return;
-  const height = Math.max(285, 245 * clientHeight / clientWidth);
+  const height = Math.max(maps[mode].height ?? 285, 245 * clientHeight / clientWidth);
   const width = height * clientWidth / clientHeight;
   const left = centerX - width / 2;
   const top = centerY - height / 2;
@@ -63,7 +83,7 @@ function select(index) {
   selections[mode] = index;
   const {places, color} = maps[mode];
   const place = places[index];
-  const address = place.address + ', Racine, WI';
+  const address = place.address + ', ' + (place.city ?? 'Racine') + ', WI';
   for (const container of [shore, list]) {
     container.querySelectorAll('button').forEach((button, i) =>
       button.setAttribute('aria-pressed', String(i === index)));
@@ -117,7 +137,7 @@ function showMap(next) {
     list.append(row);
   });
   layoutChart();
-  select(selections[mode]);
+  select(selections[mode] ?? 0);
 }
 
 toolbar.addEventListener('click', event => {
