@@ -64,6 +64,19 @@ const maps = {
       {name: 'O&H Danish Bakery', address: '1841 Douglas Ave', description: 'Danish kringle and pastries', position: [-87.796172, 42.743914], icon: 'food'}
     ]
   },
+  gifts: {
+    center: [-23, 359],
+    height: 165,
+    minWidth: 160,
+    color: '#795078',
+    places: [
+      {name: 'Busias XOXO', address: '210 Third St', description: 'Polish bakery and artisan gift shop', position: [-87.783698, 42.730679], offset: [-43, -12], icon: 'gift'},
+      {name: 'Von Hasle Jewelers', address: '245 Main St, Suite 101', description: 'Downtown jewelry shop', position: [-87.783619, 42.731441], offset: [2, -41], icon: 'jewel'},
+      {name: 'Plumb Gold & Plumb Silver', address: '322 Main St', description: 'Custom gold and silver jewelry', position: [-87.783544, 42.730307], offset: [41, -12], icon: 'jewel'},
+      {name: 'Northern Lights Gallery & Boutique', address: '423 Main St', description: 'Handmade jewelry, art, and gifts', position: [-87.783121, 42.729022], offset: [38, 27], icon: 'gift'},
+      {name: 'Racine Art Museum Store', address: '441 Main St', description: 'Museum shop for artist-made gifts', position: [-87.783076, 42.728804], offset: [-32, 25], icon: 'gift'}
+    ]
+  },
   hotels: {
     center: [-10, 362],
     height: 155,
@@ -99,6 +112,8 @@ const glyphs = {
   pub: 'M5 4h14l-7 9-7-9Zm7 9v7m-4 0h8M7 7h10',
   hotel: 'M3 19V6m0 9h18m0 4v-7a2 2 0 0 0-2-2h-7v5M5 10h5v5H5z',
   food: 'M5 3v5a3 3 0 0 0 6 0V3M8 3v18M18 21V3c-3 2-4 6-4 9h4',
+  gift: 'M3 8h18v4H3zM5 12v9h14v-9M12 8v13m0-13H8a2.5 2.5 0 1 1 2.4-3.2L12 8Zm0 0h4a2.5 2.5 0 1 0-2.4-3.2L12 8Z',
+  jewel: 'M3 9l4-5h10l4 5-9 11L3 9Zm0 0h18m-13 0 4 11 4-11',
   taco: 'M3 17a9 9 0 0 1 18 0v2H3zM7 13h.01m5-2h.01m5 2h.01M8 16h.01m7 0h.01'
 };
 
