@@ -10,9 +10,9 @@ const featuredViews = {
     position: '54%', mobilePosition: '57%'
   },
   wright: {
-    image: 'hero-workroom', lines: ['Johnson Wax', 'Headquarters'], location: 'Racine, Wisconsin',
-    alt: 'Frank Lloyd Wright’s Great Workroom with its lily-pad columns',
-    position: '50%', mobilePosition: '54%'
+    image: 'wright', lines: ['Johnson Wax', 'Headquarters'], location: 'Racine, Wisconsin',
+    alt: 'Frank Lloyd Wright’s brick administration building and banded research tower at SC Johnson',
+    position: '50%', mobilePosition: '13%'
   },
   bakery: {
     image: 'hero-bakery-wide', lines: ['O&H Danish', 'Bakery'], location: 'Highway 20 · Mount Pleasant',
@@ -20,15 +20,14 @@ const featuredViews = {
     position: '50%', mobilePosition: '46%'
   },
   heritage: {
-    image: 'hero-museum-gallery', mobileImage: 'hero-museum-gallery-portrait', lines: ['Racine Heritage', 'Museum'], location: 'Main Street · Downtown Racine',
-    alt: 'Entrance to the Racine County Sports Hall of Fame gallery inside Racine Heritage Museum',
+    image: 'explore-heritage', lines: ['Racine Heritage', 'Museum'], location: 'Main Street · Downtown Racine',
+    alt: 'Stone facade and red doors of Racine Heritage Museum',
     position: '50%', mobilePosition: '50%'
   }
 };
 
 const viewSelector = document.querySelector('.views');
 const heroPhoto = document.querySelector('#hero-photo');
-const heroPortrait = document.querySelector('#hero-portrait');
 const heroTitle = document.querySelector('#hero-title');
 let lastSelection = 0;
 
@@ -44,8 +43,6 @@ viewSelector.addEventListener('click', async event => {
   try { await image.decode(); } catch { return; }
   if (selection !== lastSelection) return;
 
-  if (view.mobileImage) heroPortrait.srcset = 'assets/' + view.mobileImage + '.jpg';
-  else heroPortrait.removeAttribute('srcset');
   heroPhoto.src = source;
   heroPhoto.alt = view.alt;
   heroPhoto.style.setProperty('--hero-x', view.position);
