@@ -20,17 +20,21 @@ function scrollCards(direction) {
   rail.scrollBy({left: distance * direction, behavior: reducedMotion ? 'instant' : 'smooth'});
 }
 
-filters.hidden = false;
-filters.addEventListener('click', event => {
-  const button = event.target.closest('[data-filter]');
-  if (!button) return;
+function filterPlaces(button) {
   filters.querySelectorAll('button').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
   const active = button.dataset.filter;
-  cards.forEach(card => { card.hidden = active !== 'all' && card.dataset.category !== active; });
+  cards.forEach(card => { card.hidden = card.dataset.category !== active; });
   rail.classList.toggle('single-place', cards.filter(card => !card.hidden).length === 1);
   rail.scrollLeft = 0;
   updateControls();
+}
+
+filters.addEventListener('click', event => {
+  const button = event.target.closest('[data-filter]');
+  if (button) filterPlaces(button);
 });
+filterPlaces(filters.querySelector('[aria-pressed="true"]'));
+filters.hidden = false;
 
 controls.addEventListener('click', event => {
   const button = event.target.closest('[data-step]');
