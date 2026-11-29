@@ -13,6 +13,16 @@ const featuredViews = {
     image: 'wright', lines: ['Johnson Wax', 'Headquarters'], location: 'Racine, Wisconsin',
     alt: 'Frank Lloyd Wright’s brick administration building and banded research tower at SC Johnson',
     position: '50%', mobilePosition: '13%'
+  },
+  bakery: {
+    image: 'hero-oh20', lines: ['O&H Danish', 'Bakery'], location: 'Highway 20 · Mount Pleasant',
+    alt: 'Viking ship sign outside O&H Danish Bakery on Washington Avenue',
+    position: '50%', mobilePosition: '83%'
+  },
+  heritage: {
+    image: 'explore-heritage', lines: ['Racine Heritage', 'Museum'], location: 'Main Street · Downtown Racine',
+    alt: 'Stone facade and red doors of Racine Heritage Museum',
+    position: '50%', mobilePosition: '50%'
   }
 };
 
