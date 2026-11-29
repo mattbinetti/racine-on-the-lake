@@ -277,6 +277,11 @@ new ResizeObserver(layoutChart).observe(viewport);
 
 const includedCategories = new Set(['arts', 'coffee', 'gifts', 'hotels', 'kringle', 'landmarks', 'outdoors']);
 const explorePhotos = {
+  'Racine Art Museum': ['explore-ram.jpg', 'Racine Art Museum downtown'],
+  'Wustum Museum of Fine Arts': ['explore-wustum.jpg', 'Racine Art Museum’s Wustum campus'],
+  'Racine Theatre Guild': ['explore-theatre-guild.jpg', 'Racine Theatre Guild exterior'],
+  'Sixth Street Theatre': ['explore-sixth-street.jpg', 'Seating inside Sixth Street Theatre'],
+  'Stitched Quilt Shop': ['explore-stitched.jpg', 'Quilting fabric from Stitched Quilt Shop'],
   'Busias XOXO': ['shop-busias.jpg', 'Busias XOXO storefront and bakery collage'],
   'Plumb Gold & Plumb Silver': ['shop-plumb.jpg', 'Rings from Plumb Gold and Plumb Silver'],
   'Hot Shop Glass': ['shop-glass.jpg', 'Hand-blown glass at Hot Shop Glass'],
@@ -343,7 +348,20 @@ for (const tab of toolbar.querySelectorAll('button[data-mode]')) {
       if (mode !== category) showMap(category);
       select(index);
     });
-    card.append(address, summary, link);
+    const links = document.createElement('div');
+    links.className = 'place-links';
+    links.append(link);
+    if (!photo) {
+      const gallery = document.createElement('a');
+      const search = new URL('https://www.google.com/maps/search/');
+      search.searchParams.set('api', '1');
+      search.searchParams.set('query', [place.name, place.address, place.city ?? 'Racine', 'WI'].join(', '));
+      gallery.href = search.href;
+      gallery.className = 'arrow-link external';
+      gallery.textContent = 'Photos on Google Maps';
+      links.append(gallery);
+    }
+    card.append(address, summary, links);
     exploreRail.append(card);
   }
 }
