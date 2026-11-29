@@ -1,7 +1,7 @@
 const featuredViews = {
   harbor: {
-    image: 'hero', lines: ['North', 'Breakwater Light'], location: 'Racine Harbor, Wisconsin',
-    alt: 'The red North Breakwater Light stands on a stone pier in Lake Michigan',
+    image: 'hero-lookout', lines: ['Harbor Park', 'Lookout'], location: 'Racine Harbor, Wisconsin',
+    alt: 'Panoramic view across Reefpoint Marina from Harbor Park',
     position: '52%', mobilePosition: '46%'
   },
   wind: {
@@ -10,18 +10,18 @@ const featuredViews = {
     position: '54%', mobilePosition: '57%'
   },
   wright: {
-    image: 'wright', lines: ['Johnson Wax', 'Headquarters'], location: 'Racine, Wisconsin',
-    alt: 'Frank Lloyd Wright’s brick administration building and banded research tower at SC Johnson',
-    position: '50%', mobilePosition: '13%'
+    image: 'hero-workroom', lines: ['Johnson Wax', 'Headquarters'], location: 'Racine, Wisconsin',
+    alt: 'Frank Lloyd Wright’s Great Workroom with its lily-pad columns',
+    position: '50%', mobilePosition: '54%'
   },
   bakery: {
-    image: 'hero-oh20', lines: ['O&H Danish', 'Bakery'], location: 'Highway 20 · Mount Pleasant',
-    alt: 'Viking ship sign outside O&H Danish Bakery on Washington Avenue',
-    position: '50%', mobilePosition: '83%'
+    image: 'hero-bakery-interior', lines: ['O&H Danish', 'Bakery'], location: 'Highway 20 · Mount Pleasant',
+    alt: 'Pastries and the counter inside O&H Danish Bakery’s flagship store',
+    position: '50%', mobilePosition: '55%'
   },
   heritage: {
-    image: 'explore-heritage', lines: ['Racine Heritage', 'Museum'], location: 'Main Street · Downtown Racine',
-    alt: 'Stone facade and red doors of Racine Heritage Museum',
+    image: 'hero-museum-interior', lines: ['Racine Heritage', 'Museum'], location: 'Main Street · Downtown Racine',
+    alt: 'Exhibit panels and artifacts inside Racine Heritage Museum',
     position: '50%', mobilePosition: '50%'
   }
 };
