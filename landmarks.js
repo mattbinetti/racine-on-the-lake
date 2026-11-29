@@ -276,14 +276,76 @@ toolbar.addEventListener('click', event => {
 showMap(mode);
 new ResizeObserver(layoutChart).observe(viewport);
 
-document.getElementById('place-rail').addEventListener('click', event => {
-  const link = event.target.closest('a[data-explore-map]');
-  if (!link) return;
+const includedCategories = new Set(['arts', 'coffee', 'gifts', 'hotels', 'kringle', 'landmarks', 'outdoors']);
+const explorePhotos = {
+  'Busias XOXO': ['shop-busias.jpg', 'Busias XOXO storefront and bakery collage'],
+  'Plumb Gold & Plumb Silver': ['shop-plumb.jpg', 'Rings from Plumb Gold and Plumb Silver'],
+  'Hot Shop Glass': ['shop-glass.jpg', 'Hand-blown glass at Hot Shop Glass'],
+  'Spectrum School of the Arts': ['deko.jpg', 'Historic buildings at The DeKoven Center'],
+  'Hotel Verdant': ['stay-verdant.jpg', 'Lobby at Hotel Verdant'],
+  'DoubleTree Racine Harbourwalk': ['stay-hilton.jpg', 'DoubleTree Racine Harbourwalk behind boats in the marina'],
+  'Racine Harbor · Reefpoint Marina': ['hero.jpg', 'North Breakwater Light at Racine Harbor'],
+  'Frank Lloyd Wright · SC Johnson': ['wright.jpg', 'Frank Lloyd Wright’s Johnson Wax Headquarters'],
+  'North Beach': ['beach.jpg', 'A stroll along North Beach'],
+  'Wind Point Lighthouse': ['light.jpg', 'Aerial view of Wind Point Lighthouse']
+};
+const exploreRail = document.getElementById('place-rail');
+const exploreFilters = document.querySelector('#explore .filters');
 
-  const category = link.dataset.exploreMap;
-  const index = maps[category].places.findIndex(place => place.name === link.dataset.explorePlace);
-  if (index < 0) return;
+for (const tab of toolbar.querySelectorAll('button[data-mode]')) {
+  const category = tab.dataset.mode;
+  if (!includedCategories.has(category)) continue;
 
-  if (mode !== category) showMap(category);
-  select(index);
-});
+  const filter = document.createElement('button');
+  filter.type = 'button';
+  filter.dataset.filter = category;
+  filter.textContent = tab.textContent;
+  filter.setAttribute('aria-pressed', String(!exploreFilters.childElementCount));
+  exploreFilters.append(filter);
+
+  const {places, color} = maps[category];
+  for (const [index, place] of places.entries()) {
+    const card = document.createElement('article');
+    card.className = 'place-card explore-map-card';
+    card.dataset.category = category;
+    const photo = explorePhotos[place.name];
+    const heading = document.createElement('h3');
+    heading.textContent = place.name;
+    if (photo) {
+      const feature = document.createElement('div');
+      feature.className = 'shop-photo';
+      const image = document.createElement('img');
+      image.src = 'assets/' + photo[0];
+      image.alt = photo[1];
+      image.loading = 'lazy';
+      feature.append(image, heading);
+      card.append(feature);
+    } else {
+      card.classList.add('explore-map-card--icon');
+      card.style.setProperty('--place-accent', color);
+      const symbol = document.createElement('span');
+      symbol.className = 'explore-map-icon';
+      symbol.innerHTML = icon(place.icon);
+      card.append(symbol, heading);
+    }
+
+    const address = document.createElement('p');
+    address.className = 'place-type';
+    address.textContent = place.address;
+    const summary = document.createElement('p');
+    summary.className = 'place-description';
+    summary.textContent = place.description;
+    const link = document.createElement('a');
+    link.className = 'arrow-link';
+    link.href = '#map';
+    link.textContent = 'Find on the map';
+    link.setAttribute('aria-label', 'Find ' + place.name + ' on the map');
+    link.addEventListener('click', () => {
+      if (mode !== category) showMap(category);
+      select(index);
+    });
+    card.append(address, summary, link);
+    exploreRail.append(card);
+  }
+}
+exploreRail.dispatchEvent(new Event('explore-ready'));

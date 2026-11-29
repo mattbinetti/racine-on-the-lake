@@ -1,7 +1,6 @@
 const rail = document.getElementById('place-rail');
 const controls = document.getElementById('rail-controls');
 const filters = document.querySelector('.filters');
-const cards = [...rail.querySelectorAll('.place-card')];
 const previous = controls.querySelector('[data-step="-1"]');
 const next = controls.querySelector('[data-step="1"]');
 
@@ -21,6 +20,7 @@ function scrollCards(direction) {
 }
 
 function filterPlaces(button) {
+  const cards = [...rail.querySelectorAll('.place-card')];
   filters.querySelectorAll('button').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
   const active = button.dataset.filter;
   cards.forEach(card => { card.hidden = card.dataset.category !== active; });
@@ -33,8 +33,10 @@ filters.addEventListener('click', event => {
   const button = event.target.closest('[data-filter]');
   if (button) filterPlaces(button);
 });
-filterPlaces(filters.querySelector('[aria-pressed="true"]'));
-filters.hidden = false;
+rail.addEventListener('explore-ready', () => {
+  filterPlaces(filters.querySelector('[aria-pressed="true"]'));
+  filters.hidden = false;
+});
 
 controls.addEventListener('click', event => {
   const button = event.target.closest('[data-step]');
