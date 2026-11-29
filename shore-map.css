@@ -4,7 +4,7 @@
   align-items: stretch;
   gap: clamp(20px, 3.5vw, 58px);
 }
-.map-section .section-head { align-items: baseline; }
+.map-section .map-heading { align-items: center; }
 .map-canvas { min-width: 0; color: #15282f; }
 .shore-mode {
   display: flex;
