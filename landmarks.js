@@ -106,7 +106,8 @@ const maps = {
       {name: 'Von Hasle Jewelers', address: '245 Main St, Suite 101', description: 'Downtown jewelry shop', position: [-87.783619, 42.731441], offset: [2, -41], icon: 'jewel'},
       {name: 'Plumb Gold & Plumb Silver', address: '322 Main St', description: 'Custom gold and silver jewelry', position: [-87.783544, 42.730307], offset: [41, -12], icon: 'jewel'},
       {name: 'Northern Lights Gallery & Boutique', address: '423 Main St', description: 'Handmade jewelry, art, and gifts', position: [-87.783121, 42.729022], offset: [38, 27], icon: 'gift'},
-      {name: 'Racine Art Museum Store', address: '441 Main St', description: 'Museum shop for artist-made gifts', position: [-87.783076, 42.728804], offset: [-32, 25], icon: 'gift'}
+      {name: 'Racine Art Museum Store', address: '441 Main St', description: 'Museum shop for artist-made gifts', position: [-87.783076, 42.728804], offset: [-32, 25], icon: 'gift'},
+      {name: 'Lakeview Pharmacy', address: '516 Monument Square', description: 'Neighborhood pharmacy with Wisconsin-made gifts', position: [-87.782815, 42.726765], offset: [4, 38], icon: 'gift'}
     ]
   },
   hotels: {
