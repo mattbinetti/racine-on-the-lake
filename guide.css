@@ -166,10 +166,7 @@
 .event-list time span { font-size: .69rem; line-height: 1.15; font-weight: 750; text-transform: uppercase; letter-spacing: .07em; }
 .event-list time b { font-size: 1.82rem; line-height: 1.05; font-weight: 650; letter-spacing: -.075em; }
 .events-intro { padding-bottom: 1rem; }
-.event-group { border-top: 1px solid var(--line); }
-.event-group:last-of-type { margin-bottom: 1rem; border-bottom: 1px solid var(--line); }
-.event-group summary { padding: .85rem 0; font-weight: 700; }
-.event-group summary:hover { text-decoration: underline; }
+#calendar-picker { width: min(100%, 320px); margin-bottom: 1rem; }
 .event-series li { grid-template-columns: minmax(0, 1fr); }
 .event-series h3 { margin-top: .3rem; }
 .practical .event-meta { font-weight: 700; }

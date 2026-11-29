@@ -93,3 +93,16 @@ topMenu.addEventListener('keydown', event => {
   topMenu.open = false;
   topMenu.querySelector('summary').focus();
 });
+
+const calendarPicker = document.getElementById('calendar-picker');
+const calendarRanges = document.querySelectorAll('[data-calendar-range]');
+
+function showCalendarRange() {
+  for (const range of calendarRanges) {
+    range.hidden = range.id !== calendarPicker.value;
+  }
+}
+
+calendarPicker.addEventListener('change', showCalendarRange);
+window.addEventListener('pageshow', showCalendarRange);
+showCalendarRange();
