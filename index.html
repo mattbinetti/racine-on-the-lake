@@ -9,10 +9,10 @@
 <title>Racine on the Lake</title>
 <link rel="preload" href="assets/body.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=bb16f92577ba">
-<link rel="stylesheet" href="guide.css?v=d87ea2019d08">
+<link rel="stylesheet" href="guide.css?v=558dcd505b23">
 <link rel="stylesheet" href="shore-map.css?v=9443cd301c21">
 <script defer src="shoreline.js?v=40fd5e890659"></script>
-<script defer src="site.js?v=6a2075d058a0"></script>
+<script defer src="site.js?v=98ad04c9c714"></script>
 <script type="module" src="landmarks.js?v=deedcfd6c346"></script>
 </head>
 <body>
@@ -21,7 +21,7 @@
   <nav class="shell" aria-label="Main navigation">
     <a class="wordmark" href="#top" aria-label="Racine on the Lake home"><svg class="brand-mark" viewBox="0 0 40 34" width="40" height="34" fill="none" stroke="currentColor" stroke-width="3.3" aria-hidden="true"><path d="M1 12c6 0 9-9 17-9s11 7 20 7M1 20c6 0 9-9 17-9s11 7 20 7M1 28c6 0 9-9 17-9s11 7 20 7"/></svg><span>Racine on the Lake</span></a>
     <div class="navigation">
-      <div class="nav-chapters"><a href="#explore">Places</a><a href="#stories">Stories</a><a href="#events">Events</a><a href="#stay">Stay</a></div>
+      <div class="nav-chapters"><a href="#explore">Places</a><a href="#stories">Videos</a><a href="#events">Events</a><a href="#stay">Stay</a></div>
       <a class="nav-map" href="#map"><span class="pin-icon" aria-hidden="true"></span>Map</a>
     </div>
   </nav>
@@ -94,16 +94,17 @@
 
   <section class="stories section" id="stories" aria-labelledby="stories-title">
     <div class="shell">
-      <div class="section-head"><h2 id="stories-title">Local stories</h2></div>
-      <div class="story-pair">
-        <article class="lead-story">
-          <img src="assets/light.jpg" alt="The white tower and red-roofed buildings of Wind Point Lighthouse from above" width="1320" height="962" loading="lazy">
-          <div class="story-text"><h3>A light at Wind Point</h3><p>Early keepers carried lamp fuel up 144 iron steps. The light has marked this stretch of Lake Michigan since November 1880.</p><a class="arrow-link external" href="https://windpointlighthouse.org/about/">Lighthouse history</a></div>
-        </article>
-        <article class="second-story">
-          <img src="assets/food.jpg" alt="An iced oval of Danish kringle" width="1320" height="1021" loading="lazy">
-          <div class="story-text"><h3>Why Racine makes kringle</h3><p>Racine bakeries sold kringle by 1922. The Danish pastry took its oval shape when bakers wanted more room for the filling.</p><a class="arrow-link external" href="https://www.wgpfoundation.org/historic-markers/danish-kringle/">Kringle history</a></div>
-        </article>
+      <div class="section-head"><h2 id="stories-title">Racine videos</h2></div>
+      <div class="video-playlist">
+        <div class="video-feature">
+          <iframe id="story-player" class="story-player" title="Cross-country skiing in Mount Pleasant" src="https://www.youtube-nocookie.com/embed/FpnbppAl5fQ" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
+          <a id="story-watch" class="arrow-link external" href="https://www.youtube.com/watch?v=FpnbppAl5fQ">Watch on YouTube</a>
+        </div>
+        <div class="video-queue" role="group" aria-label="Choose a Racine Video episode">
+          <button type="button" data-video="FpnbppAl5fQ" aria-controls="story-player" aria-pressed="true">Cross-country skiing in Mount Pleasant</button>
+          <button type="button" data-video="_hLbiDO00AQ" aria-controls="story-player" aria-pressed="false">Holiday cocktails at Eave</button>
+          <button type="button" data-video="Y40FZ81prhQ" aria-controls="story-player" aria-pressed="false">Candlelight hike at River Bend</button>
+        </div>
       </div>
     </div>
   </section>
