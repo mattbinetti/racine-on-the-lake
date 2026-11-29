@@ -198,8 +198,6 @@
 .event-series h3 { margin-top: .3rem; }
 .practical .event-meta { font-weight: 700; }
 .event-list h3, .event-list p { overflow-wrap: anywhere; }
-.venue { padding: 1rem 1.2rem; background: #edf0ee; }
-.venue .place-links { margin: .35rem 0 -.35rem; }
 .stay-grid article { border-top: 1px solid var(--line); padding: 1rem 0 1.1rem; }
 .stay-grid .place-type { margin: 0 0 .32rem; }
 
