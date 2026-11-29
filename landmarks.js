@@ -46,6 +46,24 @@ const maps = {
       {name: 'Buca’s Bar & Grill', address: '4234 Douglas Ave', description: 'Local bar and grill with pub food', position: [-87.803990, 42.773487], icon: 'pub'}
     ]
   },
+  food: {
+    center: [-52, 405],
+    height: 340,
+    minWidth: 270,
+    color: '#8b4828',
+    places: [
+      {name: 'Chit Chaat', address: '550 State St', description: 'Indian and Pakistani street food', position: [-87.786518, 42.731695], offset: [-55, -8], icon: 'food'},
+      {name: 'Olde Madrid', address: '418 Sixth St', description: 'Spanish tapas, paella, and sangria', position: [-87.785268, 42.726672], offset: [-65, 14], icon: 'food'},
+      {name: 'Sticky Rice', address: '203 Sixth St', description: 'Laotian and Thai cooking', position: [-87.783106, 42.726799], offset: [63, 9], icon: 'food'},
+      {name: 'The New Cafe & Cantina', address: '600 Main St', description: 'Mexican-inspired brunch and lunch', position: [-87.782744, 42.726418], offset: [60, 54], icon: 'food'},
+      {name: 'Red Onion Cafe', address: '555 Main St', description: 'Downtown cafe for breakfast and lunch', position: [-87.782824, 42.727573], offset: [65, -36], icon: 'food'},
+      {name: 'Kewpee Sandwich Shop', address: '520 Wisconsin Ave', description: 'Classic burger counter', position: [-87.784158, 42.727633], offset: [-17, 54], icon: 'food'},
+      {name: 'Salute Italian Restaurant', address: '314 Main St', description: 'Italian classics on Main Street', position: [-87.783563, 42.730404], offset: [-24, -51], icon: 'food'},
+      {name: 'Wells Brothers', address: '2148 Mead St', description: 'Thin-crust pizza since 1921', position: [-87.792589, 42.703586], icon: 'food'},
+      {name: 'Blue Bear', address: '2920 Taylor Ave', description: 'Breakfast and brunch on Taylor Avenue', position: [-87.817456, 42.697444], icon: 'food'},
+      {name: 'O&H Danish Bakery', address: '1841 Douglas Ave', description: 'Danish kringle and pastries', position: [-87.796172, 42.743914], icon: 'food'}
+    ]
+  },
   hotels: {
     center: [-10, 362],
     height: 155,
@@ -80,6 +98,7 @@ const glyphs = {
   wave: 'M2 9c3 0 3-3 5-3s3 3 5 3 3-3 5-3 3 3 5 3M2 16c3 0 3-3 5-3s3 3 5 3 3-3 5-3 3 3 5 3',
   pub: 'M5 4h14l-7 9-7-9Zm7 9v7m-4 0h8M7 7h10',
   hotel: 'M3 19V6m0 9h18m0 4v-7a2 2 0 0 0-2-2h-7v5M5 10h5v5H5z',
+  food: 'M5 3v5a3 3 0 0 0 6 0V3M8 3v18M18 21V3c-3 2-4 6-4 9h4',
   taco: 'M3 17a9 9 0 0 1 18 0v2H3zM7 13h.01m5-2h.01m5 2h.01M8 16h.01m7 0h.01'
 };
 
