@@ -6,7 +6,7 @@ const maps = {
       {name: 'Racine Art Museum', address: '441 Main St', description: 'Contemporary craft museum', position: [-87.7838, 42.7284], offset: [22, -13], icon: 'art'},
       {name: 'Sixth Street Theatre', address: '318 Sixth St', description: 'Downtown home of Over Our Head Players', position: [-87.785, 42.7264], offset: [-17, 17], icon: 'stage'},
       {name: 'Racine Theatre Guild', address: '2519 Northwestern Ave', description: 'Community theater for plays and musicals', position: [-87.81334, 42.74166], offset: [-15, -16], icon: 'stage'},
-      {name: 'Wustum Museum of Fine Arts', address: '2519 Northwestern Ave', description: 'Art exhibitions and hands-on classes', position: [-87.8125611, 42.7414848], offset: [15, 16], icon: 'art', directions: 'https://maps.app.goo.gl/gUH1Rv5rDXP5uPW67'},
+      {name: 'Wustum Museum of Fine Arts', address: '2519 Northwestern Ave', description: 'Art exhibitions and hands-on classes', position: [-87.8125611, 42.7414848], offset: [15, 16], icon: 'art'},
       {name: 'Hot Shop Glass', address: '239 Wisconsin Ave', description: 'Glassblowing studio and gallery', position: [-87.784735, 42.731226], offset: [-24, -25], icon: 'art'}
     ]
   },
@@ -159,7 +159,11 @@ function select(index) {
       button.setAttribute('aria-pressed', String(i === index)));
   }
   caption.innerHTML = `<span class="shore-caption-glyph" style="--pin:${color}">${icon(place.icon || 'taco')}</span><div><strong>${place.name}</strong><span>${address}</span><p>${place.description}</p></div>`;
-  directions.href = place.directions || 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(address);
+  const route = new URL('https://www.google.com/maps/dir/');
+  route.searchParams.set('api', '1');
+  route.searchParams.set('destination', place.name + ', ' + address);
+  route.searchParams.set('dir_action', 'navigate');
+  directions.href = route.href;
   directions.setAttribute('aria-label', 'Directions to ' + place.name);
 }
 
