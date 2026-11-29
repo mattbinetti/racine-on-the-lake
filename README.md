@@ -4,6 +4,6 @@ An independent tourism website concept by Reservoir Video covering the city of R
 
 Preview with `python3 -m http.server 8765`. GitHub Pages can serve the root of the default branch without a build step. See [photography credits](credits.html) and the font licenses in `assets/`.
 
-## Shore maps
+## Maps
 
 The Arts and Tacos maps share an illustration of the Racine shoreline, Root River and streets based on U.S. Census Bureau [TIGERweb](https://tigerweb.geo.census.gov/tigerweb/) data. Select a pin to see its street address and get directions.
