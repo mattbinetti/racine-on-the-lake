@@ -321,19 +321,39 @@ const explorePhotos = {
   'Spectrum School of the Arts': ['deko.jpg', 'Historic buildings at The DeKoven Center'],
   'Hotel Verdant': ['stay-verdant.jpg', 'Lobby at Hotel Verdant'],
   'DoubleTree Racine Harbourwalk': ['stay-hilton.jpg', 'DoubleTree Racine Harbourwalk behind boats in the marina'],
-  'Racine Harbor · Reefpoint Marina': ['hero.jpg', 'North Breakwater Light at Racine Harbor'],
+  'Racine Harbor · Reefpoint Marina': ['hero-lookout.jpg', 'Reefpoint Marina from Harbor Park'],
   'Frank Lloyd Wright · SC Johnson': ['wright.jpg', 'Frank Lloyd Wright’s Johnson Wax Headquarters'],
   'North Beach': ['beach.jpg', 'A stroll along North Beach'],
-  'Wind Point Lighthouse': ['light.jpg', 'Aerial view of Wind Point Lighthouse']
-};
-const downtownPhoto = ['town.jpg', 'Main Street in downtown Racine'];
-const areaPhotos = {
-  campgrounds: ['beach.jpg', 'Lake Michigan shoreline at North Beach'],
-  coffee: downtownPhoto,
-  gifts: downtownPhoto,
-  kringle: ['food.jpg', 'Racine-style Danish kringle'],
-  landmarks: ['hero.jpg', 'North Breakwater Light at Racine Harbor'],
-  outdoors: ['beach.jpg', 'Lake Michigan shoreline at North Beach']
+  'Wind Point Lighthouse': ['light.jpg', 'Aerial view of Wind Point Lighthouse'],
+  "Festival Hall": ["explore-festival.jpg", "Festival Hall exterior"],
+  "Racine Zoo": ["explore-zoo.jpg", "Entrance to the Racine Zoo"],
+  "Samuel Myers Park": ["explore-myers.jpg", "Coastal boardwalk at Samuel Myers Park"],
+  "River Bend Nature Center": ["explore-riverbend.jpg", "Woodland boardwalk at River Bend Nature Center"],
+  "Colonial Park": ["explore-colonial.jpg", "Root River Pathway entrance at Colonial Park"],
+  "Root River Steelhead Facility": ["explore-steelhead.jpg", "Fish viewing at the Root River Steelhead Facility"],
+  "Island Park": ["explore-island.jpg", "Picnic pavilion at Island Park"],
+  "Pike River Pathway — Old Spring Street Trailhead": ["explore-pike.jpg", "Bridge on the Pike River Pathway"],
+  "Campus Park": ["explore-campus.jpg", "Splash pad at Campus Park"],
+  "Root River Kayak Launch": ["explore-kayak.jpg", "Root River REC sign by the public launch on Sixth Street"],
+  "Smolenski Park": ["explore-smolenski.jpg", "Woodland trail at Smolenski Park"],
+  "Sanders Park": ["explore-sanders.jpg", "Campground at Sanders Park"],
+  "Pershing Skate Park": ["explore-skate.jpg", "Ramps at Pershing Skate Park"],
+  "Sanders Campground": ["explore-sanders.jpg", "Campsite at Sanders Campground"],
+  "Yogi Bear’s Jellystone Park": ["explore-jellystone.jpg", "Cabins at Jellystone Park in Caledonia"],
+  "Cliffside Park Campground": ["explore-cliffside.jpg", "Campsite at Cliffside Park Campground"],
+  "Arrow Smoothies & Cafe": ["explore-arrow.jpg", "Bowls from Arrow Smoothies & Cafe"],
+  "Js On the Go": ["explore-js.jpg", "Inside J’s On the Go"],
+  "The Inclusive Bean": ["explore-inclusive.jpg", "The Inclusive Bean storefront on Albert Street"],
+  "Mocha Lisa Coffeehouse": ["explore-mocha.jpg", "Mocha Lisa Coffeehouse in its farmhouse on 4½ Mile Road"],
+  "Starbucks": ["explore-starbucks.jpg", "Starbucks and O&H Danish Bakery at 4917 Douglas Avenue"],
+  "Bendtsen’s Bakery": ["explore-bendtsen.jpg", "Bendtsen’s Bakery on Washington Avenue"],
+  "O&H Danish Bakery · Douglas Avenue": ["explore-oh-douglas.jpg", "O&H Danish Bakery’s Douglas Avenue storefront"],
+  "O&H Danish Bakery · Durand Avenue": ["explore-oh-durand.jpg", "O&H Danish Bakery’s Durand Avenue store"],
+  "Main Street Bakery": ["explore-main-bakery.jpg", "Main Street Bakery storefront"],
+  "Von Hasle Jewelers": ["explore-von-hasle.jpg", "Jewelry from Von Hasle Jewelers"],
+  "Northern Lights Gallery & Boutique": ["explore-northern-lights.jpg", "Gifts from Northern Lights Gallery & Boutique"],
+  "Racine Art Museum Store": ["explore-ram-store.jpg", "Inside the Racine Art Museum Store"],
+  "Lakeview Pharmacy": ["explore-lakeview.jpg", "Lakeview Pharmacy storefront on Monument Square"]
 };
 const exploreRail = document.getElementById('place-rail');
 const exploreCategory = document.getElementById('explore-category');
@@ -349,8 +369,7 @@ for (const option of mapCategory.options) {
     const card = document.createElement('article');
     card.className = 'place-card explore-map-card';
     card.dataset.category = category;
-    const venuePhoto = explorePhotos[place.name];
-    const photo = venuePhoto ?? areaPhotos[category] ?? downtownPhoto;
+    const photo = explorePhotos[place.name];
     const heading = document.createElement('h3');
     heading.textContent = place.name;
     const feature = document.createElement('div');
@@ -361,12 +380,6 @@ for (const option of mapCategory.options) {
     image.loading = 'lazy';
     feature.append(image, heading);
     card.append(feature);
-    if (!venuePhoto) {
-      const photoCaption = document.createElement('small');
-      photoCaption.className = 'explore-photo-caption';
-      photoCaption.textContent = 'Pictured: ' + photo[1];
-      card.append(photoCaption);
-    }
 
     const address = document.createElement('p');
     address.className = 'place-type';
@@ -382,16 +395,6 @@ for (const option of mapCategory.options) {
     const links = document.createElement('div');
     links.className = 'place-links';
     links.append(link);
-    if (!venuePhoto) {
-      const gallery = document.createElement('a');
-      const search = new URL('https://www.google.com/maps/search/');
-      search.searchParams.set('api', '1');
-      search.searchParams.set('query', [place.name, place.address, place.city ?? 'Racine', 'WI'].join(', '));
-      gallery.href = search.href;
-      gallery.className = 'arrow-link external';
-      gallery.textContent = 'Photos on Google Maps';
-      links.append(gallery);
-    }
     card.append(address, summary, links);
     exploreRail.append(card);
   }
