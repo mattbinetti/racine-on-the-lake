@@ -44,11 +44,3 @@ rail.addEventListener('keydown', event => {
 rail.addEventListener('scroll', updateControls, {passive: true});
 new ResizeObserver(updateControls).observe(rail);
 updateControls();
-
-const today = new Intl.DateTimeFormat('en-US', {
-  timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit'
-}).formatToParts(new Date());
-const date = Object.fromEntries(today.map(({type, value}) => [type, value]));
-document.querySelectorAll('[data-event-date]').forEach(event => {
-  if (event.dataset.eventDate < `${date.year}-${date.month}-${date.day}`) event.remove();
-});
