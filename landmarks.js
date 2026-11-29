@@ -27,13 +27,17 @@ const maps = {
   },
   downtownBars: {
     center: [-23, 360],
-    height: 155,
-    minWidth: 130,
+    height: 175,
+    minWidth: 155,
     color: '#8a493e',
     places: [
-      {name: 'Littleport Brewing', address: '214 Third St', description: 'Craft brewery in a former livery stable', position: [-87.783729, 42.730675], offset: [-18, 1], icon: 'pub'},
-      {name: 'Marci’s on Main', address: '236 Main St', description: 'Country-western bar with moonshine cocktails', position: [-87.783875, 42.731921], offset: [16, -12], icon: 'pub'},
-      {name: 'Pepi’s Pub & Grill', address: '618 Sixth St', description: 'Sports pub with craft beer and sandwiches', position: [-87.787423, 42.726430], icon: 'pub'}
+      {name: 'Littleport Brewing', address: '214 Third St', description: 'Craft brewery in a former livery stable', position: [-87.783729, 42.730675], offset: [-32, -11], icon: 'pub'},
+      {name: 'Marci’s on Main', address: '236 Main St', description: 'Country-western bar with moonshine cocktails', position: [-87.783875, 42.731921], offset: [5, -27], icon: 'pub'},
+      {name: 'Pepi’s Pub & Grill', address: '618 Sixth St', description: 'Sports pub with craft beer and sandwiches', position: [-87.787423, 42.726430], offset: [-12, 15], icon: 'pub'},
+      {name: 'Eave', address: '500 Main St', description: 'Rooftop cocktails at Hotel Verdant', position: [-87.782829, 42.726831], offset: [6, 35], icon: 'pub'},
+      {name: 'Evelyn’s Club Main', address: '331 Main St', description: 'Historic dive bar with live music and comedy', position: [-87.783369, 42.730227], offset: [-4, 2], icon: 'pub'},
+      {name: 'The Void', address: '213 Sixth St', description: 'Retro dive bar with live music and arcade games', position: [-87.783307, 42.726776], offset: [45, 9], icon: 'pub'},
+      {name: 'The Ivanhoe Pub & Eatery', address: '231 Main St', description: 'Historic Irish pub with whiskey and pub fare', position: [-87.783680, 42.731735], offset: [40, -13], icon: 'pub'}
     ]
   },
   douglasBars: {
