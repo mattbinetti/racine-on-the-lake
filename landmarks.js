@@ -24,6 +24,37 @@ const maps = {
       {name: 'North Beach', address: '100 Kewaunee St', description: 'Sandy Lake Michigan beach with volleyball courts', position: [-87.78098, 42.74267], offset: [25, 0], icon: 'wave'}
     ]
   },
+  downtownBars: {
+    center: [-23, 360],
+    height: 155,
+    minWidth: 130,
+    color: '#8a493e',
+    places: [
+      {name: 'Littleport Brewing', address: '214 Third St', description: 'Craft brewery in a former livery stable', position: [-87.783729, 42.730675], offset: [-18, 1], icon: 'pub'},
+      {name: 'Marci’s on Main', address: '236 Main St', description: 'Country-western bar with moonshine cocktails', position: [-87.783875, 42.731921], offset: [16, -12], icon: 'pub'},
+      {name: 'Pepi’s Pub & Grill', address: '618 Sixth St', description: 'Sports pub with craft beer and sandwiches', position: [-87.787423, 42.726430], icon: 'pub'}
+    ]
+  },
+  douglasBars: {
+    center: [-71, 213],
+    height: 320,
+    color: '#8a493e',
+    places: [
+      {name: 'The Beacon Tavern and Grill', address: '1313 Douglas Ave', description: 'Neighborhood tavern and grill', position: [-87.789647, 42.736979], icon: 'pub'},
+      {name: 'Ron’s Sports Bar', address: '3422 Douglas Ave', description: 'North Side sports bar', position: [-87.801822, 42.761613], icon: 'pub'},
+      {name: 'Buca’s Bar & Grill', address: '4234 Douglas Ave', description: 'Local bar and grill with pub food', position: [-87.803990, 42.773487], icon: 'pub'}
+    ]
+  },
+  hotels: {
+    center: [-10, 362],
+    height: 155,
+    minWidth: 130,
+    color: '#366353',
+    places: [
+      {name: 'Hotel Verdant', address: '500 Main St', description: 'Boutique hotel on Monument Square', position: [-87.782829, 42.726831], icon: 'hotel'},
+      {name: 'DoubleTree Racine Harbourwalk', address: '223 Gaslight Circle', description: 'Waterfront hotel beside the marina', position: [-87.780102, 42.731573], icon: 'hotel'}
+    ]
+  },
   tacos: {
     center: [-78, 407],
     color: '#a24427',
@@ -46,6 +77,8 @@ const glyphs = {
   park: 'M12 21v-5m-6 0 6-13 6 13Z',
   paw: 'M8 13c-2 2-4 4-3 6s4 1 7 0c3 1 6 2 7 0s-1-4-3-6c-2-2-6-2-8 0ZM4 8h.01m5-3h.01m6 0h.01m5 3h.01',
   wave: 'M2 9c3 0 3-3 5-3s3 3 5 3 3-3 5-3 3 3 5 3M2 16c3 0 3-3 5-3s3 3 5 3 3-3 5-3 3 3 5 3',
+  pub: 'M5 4h14l-7 9-7-9Zm7 9v7m-4 0h8M7 7h10',
+  hotel: 'M3 19V6m0 9h18m0 4v-7a2 2 0 0 0-2-2h-7v5M5 10h5v5H5z',
   taco: 'M3 17a9 9 0 0 1 18 0v2H3zM7 13h.01m5-2h.01m5 2h.01M8 16h.01m7 0h.01'
 };
 
@@ -66,10 +99,10 @@ const longitudeScale = scale * Math.cos(42.75 * Math.PI / 180);
 let mode = 'arts';
 
 function layoutChart() {
-  const [centerX, centerY] = maps[mode].center;
+  const {center: [centerX, centerY], height: minHeight = 285, minWidth = 245} = maps[mode];
   const {clientWidth, clientHeight} = viewport;
   if (!clientWidth || !clientHeight) return;
-  const height = Math.max(maps[mode].height ?? 285, 245 * clientHeight / clientWidth);
+  const height = Math.max(minHeight, minWidth * clientHeight / clientWidth);
   const width = height * clientWidth / clientHeight;
   const left = centerX - width / 2;
   const top = centerY - height / 2;
