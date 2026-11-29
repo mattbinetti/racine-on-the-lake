@@ -1,5 +1,16 @@
 const rail = document.getElementById('place-rail');
+const controls = document.getElementById('rail-controls');
+const previous = controls.querySelector('[data-step="-1"]');
+const next = controls.querySelector('[data-step="1"]');
+
 const exploreCategory = document.getElementById('explore-category');
+
+function updateControls() {
+  const remaining = rail.scrollWidth - rail.clientWidth - rail.scrollLeft;
+  previous.disabled = rail.scrollLeft <= 2;
+  next.disabled = remaining <= 2;
+  controls.hidden = rail.scrollWidth <= rail.clientWidth + 2;
+}
 
 function scrollCards(direction) {
   const card = rail.querySelector('.place-card:not([hidden])');
@@ -14,6 +25,7 @@ function filterPlaces() {
   cards.forEach(card => { card.hidden = card.dataset.category !== exploreCategory.value; });
   rail.classList.toggle('single-place', cards.filter(card => !card.hidden).length === 1);
   rail.scrollLeft = 0;
+  updateControls();
 }
 
 exploreCategory.addEventListener('change', filterPlaces);
@@ -22,11 +34,19 @@ rail.addEventListener('explore-ready', () => {
   exploreCategory.hidden = false;
 });
 
+controls.addEventListener('click', event => {
+  const button = event.target.closest('[data-step]');
+  if (button) scrollCards(Number(button.dataset.step));
+});
 rail.addEventListener('keydown', event => {
   if (event.target !== rail || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
   event.preventDefault();
   scrollCards(event.key === 'ArrowRight' ? 1 : -1);
 });
+
+rail.addEventListener('scroll', updateControls, {passive: true});
+new ResizeObserver(updateControls).observe(rail);
+updateControls();
 
 const stayRail = document.getElementById('stay-rail');
 const stayControls = document.querySelector('.stay-controls');

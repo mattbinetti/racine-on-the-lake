@@ -203,6 +203,7 @@ const canvas = document.getElementById('landmarks-map');
 const list = document.getElementById('map-stops');
 const directions = document.getElementById('map-directions');
 const mapCategory = document.getElementById('map-category');
+const [previousMap, nextMap] = document.querySelectorAll('#map-controls button');
 const viewport = canvas.querySelector('.shore-viewport');
 const shore = canvas.querySelector('.shore-chart');
 const caption = canvas.querySelector('.shore-caption');
@@ -248,6 +249,8 @@ function showMap(next) {
   mode = next;
   const {places, color} = maps[mode];
   mapCategory.value = mode;
+  previousMap.disabled = mapCategory.selectedIndex === 0;
+  nextMap.disabled = mapCategory.selectedIndex === mapCategory.options.length - 1;
   const projected = places.map(({position: [lng, lat], offset: [dx, dy] = [0, 0]}) => {
     const x = (lng + 87.778) * longitudeScale;
     const y = (42.794 - lat) * scale;
@@ -294,6 +297,8 @@ function showMap(next) {
 }
 
 mapCategory.addEventListener('change', () => showMap(mapCategory.value));
+previousMap.addEventListener('click', () => showMap(mapCategory.options[mapCategory.selectedIndex - 1].value));
+nextMap.addEventListener('click', () => showMap(mapCategory.options[mapCategory.selectedIndex + 1].value));
 showMap(mode);
 new ResizeObserver(layoutChart).observe(viewport);
 
