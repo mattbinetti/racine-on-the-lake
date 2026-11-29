@@ -27,9 +27,9 @@ const maps = {
     ]
   },
   outdoors: {
-    center: [-64, 294],
+    center: [-222, 294],
     height: 320,
-    minWidth: 290,
+    minWidth: 535,
     color: '#366353',
     places: [
       {name: 'Samuel Myers Park', address: '1 Eleventh St', description: 'Restored coastal wetlands, dunes, and a public beach', position: [-87.7805, 42.7183], offset: [15, 0], icon: 'park'},
@@ -38,6 +38,8 @@ const maps = {
       {name: 'Colonial Park', address: '2300 W High St', description: 'Root River natural area with woods and fishing access', position: [-87.815539, 42.740096], offset: [-8, -12], icon: 'park'},
       {name: 'Root River Steelhead Facility', address: '2200 Domanik Dr', description: 'Seasonal steelhead and salmon viewing in Lincoln Park', position: [-87.813195, 42.732159], offset: [-20, 1], icon: 'fish'},
       {name: 'Island Park', address: '1700 Liberty St', description: 'Riverside park on the Root River Pathway', position: [-87.8039966, 42.7299913], offset: [3, -13], icon: 'park'},
+      {name: 'Pike River Pathway — Old Spring Street Trailhead', address: '7329 Old Spring St', city: 'Mount Pleasant', description: 'Parking and access to the Pike River walking and biking path', position: [-87.872562, 42.737401], icon: 'park'},
+      {name: 'Campus Park', address: '8500 Campus Dr', city: 'Mount Pleasant', description: 'Splash pad, playground, and walking trails', position: [-87.8893609, 42.7247243], icon: 'park'},
       {name: 'Root River Kayak Launch', address: '1301 W Sixth St', description: 'Canoe and kayak access at Sixth Street Park South', position: [-87.797735, 42.725924], offset: [4, 14], icon: 'paddle'},
       {name: 'Pershing Skate Park', address: '800 Pershing Park Dr', description: 'Ramps and a street course for skating and BMX', position: [-87.778886, 42.724486], icon: 'skate'}
     ]
