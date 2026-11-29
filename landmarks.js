@@ -4,13 +4,13 @@ const maps = {
     height: 330,
     color: '#644575',
     places: [
-      {name: 'Racine Art Museum', address: '441 Main St', description: 'Contemporary craft museum', position: [-87.7838, 42.7284], offset: [22, -13], icon: 'art'},
-      {name: 'Sixth Street Theatre', address: '318 Sixth St', description: 'Downtown home of Over Our Head Players', position: [-87.785, 42.7264], offset: [-17, 17], icon: 'stage'},
-      {name: 'Racine Theatre Guild', address: '2519 Northwestern Ave', description: 'Community theater for plays and musicals', position: [-87.81334, 42.74166], offset: [-15, -16], icon: 'stage'},
-      {name: 'Wustum Museum of Fine Arts', address: '2519 Northwestern Ave', description: 'Art exhibitions and hands-on classes', position: [-87.8125611, 42.7414848], offset: [15, 16], icon: 'art'},
-      {name: 'Hot Shop Glass', address: '239 Wisconsin Ave', description: 'Glassblowing studio and gallery', position: [-87.784735, 42.731226], offset: [-24, -25], icon: 'art'},
-      {name: 'Stitched Quilt Shop', address: '505 Sixth St', description: 'Quilting fabrics, patterns, and classes', position: [-87.786211, 42.726451], offset: [-60, 27], icon: 'art'},
-      {name: 'Spectrum School of the Arts', address: '2000 Wisconsin Ave', description: 'Art classes and community gallery at The DeKoven Center', position: [-87.784037, 42.706542], icon: 'art'}
+      {name: 'Racine Art Museum', website: 'https://www.ramart.org/', address: '441 Main St', description: 'Contemporary craft museum', position: [-87.7838, 42.7284], offset: [22, -13], icon: 'art'},
+      {name: 'Sixth Street Theatre', website: 'https://overourheadplayers.org/', address: '318 Sixth St', description: 'Downtown home of Over Our Head Players', position: [-87.785, 42.7264], offset: [-17, 17], icon: 'stage'},
+      {name: 'Racine Theatre Guild', website: 'https://racinetheatre.org/', address: '2519 Northwestern Ave', description: 'Community theater for plays and musicals', position: [-87.81334, 42.74166], offset: [-15, -16], icon: 'stage'},
+      {name: 'Wustum Museum of Fine Arts', website: 'https://www.ramart.org/ram-wustum/', address: '2519 Northwestern Ave', description: 'Art exhibitions and hands-on classes', position: [-87.8125611, 42.7414848], offset: [15, 16], icon: 'art'},
+      {name: 'Hot Shop Glass', website: 'https://hotshopglass.com/', address: '239 Wisconsin Ave', description: 'Glassblowing studio and gallery', position: [-87.784735, 42.731226], offset: [-24, -25], icon: 'art'},
+      {name: 'Stitched Quilt Shop', website: 'https://www.stitchedquiltshop.com/', address: '505 Sixth St', description: 'Quilting fabrics, patterns, and classes', position: [-87.786211, 42.726451], offset: [-60, 27], icon: 'art'},
+      {name: 'Spectrum School of the Arts', website: 'https://www.spectrumschoolandgallery.org/', address: '2000 Wisconsin Ave', description: 'Art classes and community gallery at The DeKoven Center', position: [-87.784037, 42.706542], icon: 'art'}
     ]
   },
   landmarks: {
@@ -18,12 +18,12 @@ const maps = {
     height: 460,
     color: '#115777',
     places: [
-      {name: 'Wind Point Lighthouse', address: '4725 Lighthouse Dr', description: 'Historic lighthouse overlooking Lake Michigan', city: 'Wind Point', position: [-87.7599, 42.781], icon: 'light'},
-      {name: 'Frank Lloyd Wright · SC Johnson', address: '1525 Howe St', description: 'Wright-designed headquarters and research tower', position: [-87.79127, 42.71389], icon: 'building'},
-      {name: 'Racine Harbor · Reefpoint Marina', address: '2 Christopher Columbus Causeway', description: 'Lakefront marina at the Root River mouth', position: [-87.7749, 42.7319], offset: [30, -13], icon: 'anchor'},
-      {name: 'Festival Hall', address: '5 Fifth St', description: 'Waterfront venue for festivals and events', position: [-87.78036, 42.72843], offset: [-23, -6], icon: 'stage'},
-      {name: 'Racine Heritage Museum', address: '701 Main St', description: 'Local history exhibits in a former Carnegie library', position: [-87.782511, 42.725907], offset: [13, 17], icon: 'building'},
-      {name: 'Racine Zoo', address: '2131 N Main St', description: 'Lakefront zoo and wildlife park', position: [-87.78333, 42.74987], offset: [-12, 0], icon: 'paw'}
+      {name: 'Wind Point Lighthouse', website: 'https://windpointlighthouse.org/', address: '4725 Lighthouse Dr', description: 'Historic lighthouse overlooking Lake Michigan', city: 'Wind Point', position: [-87.7599, 42.781], icon: 'light'},
+      {name: 'Frank Lloyd Wright · SC Johnson', website: 'https://scjohnson.com/en/community/experience-scj', address: '1525 Howe St', description: 'Wright-designed headquarters and research tower', position: [-87.79127, 42.71389], icon: 'building'},
+      {name: 'Racine Harbor · Reefpoint Marina', website: 'https://reefpointmarina.org/', address: '2 Christopher Columbus Causeway', description: 'Lakefront marina at the Root River mouth', position: [-87.7749, 42.7319], offset: [30, -13], icon: 'anchor'},
+      {name: 'Festival Hall', website: 'https://cityofracinewi.gov/parksrec/host-an-event/civic-centers/', address: '5 Fifth St', description: 'Waterfront venue for festivals and events', position: [-87.78036, 42.72843], offset: [-23, -6], icon: 'stage'},
+      {name: 'Racine Heritage Museum', website: 'https://www.racineheritagemuseum.org/', address: '701 Main St', description: 'Local history exhibits in a former Carnegie library', position: [-87.782511, 42.725907], offset: [13, 17], icon: 'building'},
+      {name: 'Racine Zoo', website: 'https://racinezoo.org/', address: '2131 N Main St', description: 'Lakefront zoo and wildlife park', position: [-87.78333, 42.74987], offset: [-12, 0], icon: 'paw'}
     ]
   },
   outdoors: {
@@ -33,18 +33,18 @@ const maps = {
     regional: true,
     color: '#366353',
     places: [
-      {name: 'Samuel Myers Park', address: '1 Eleventh St', description: 'Restored coastal wetlands, dunes, and a public beach', position: [-87.7805, 42.7183], offset: [15, 0], icon: 'park'},
-      {name: 'North Beach', address: '100 Kewaunee St', description: 'Sandy Lake Michigan beach with volleyball courts', position: [-87.78098, 42.74267], offset: [25, 0], icon: 'wave'},
-      {name: 'River Bend Nature Center', address: '3600 N Green Bay Rd', description: 'Woodland trails and paddling on the Root River', position: [-87.821761, 42.764184], icon: 'park'},
-      {name: 'Colonial Park', address: '2300 W High St', description: 'Root River natural area with woods and fishing access', position: [-87.815539, 42.740096], offset: [-8, -12], icon: 'park'},
-      {name: 'Root River Steelhead Facility', address: '2200 Domanik Dr', description: 'Seasonal steelhead and salmon viewing in Lincoln Park', position: [-87.813195, 42.732159], offset: [-20, 1], icon: 'fish'},
-      {name: 'Island Park', address: '1700 Liberty St', description: 'Riverside park on the Root River Pathway', position: [-87.8039966, 42.7299913], offset: [3, -13], icon: 'park'},
-      {name: 'Pike River Pathway — Old Spring Street Trailhead', address: '7329 Old Spring St', city: 'Mount Pleasant', description: 'Parking and access to the Pike River walking and biking path', position: [-87.872562, 42.737401], icon: 'park'},
-      {name: 'Campus Park', address: '8500 Campus Dr', city: 'Mount Pleasant', description: 'Splash pad, playground, and walking trails', position: [-87.8893609, 42.7247243], offset: [-20, 11], icon: 'park'},
-      {name: 'Root River Kayak Launch', address: '1301 W Sixth St', description: 'Canoe and kayak access at Sixth Street Park South', position: [-87.797735, 42.725924], offset: [4, 14], icon: 'paddle'},
-      {name: 'Smolenski Park', address: '442 S Stuart Rd', city: 'Mount Pleasant', description: 'Walking trails through woods and wetlands, plus a playground', position: [-87.8805758, 42.7288779], offset: [18, 9], icon: 'park'},
-      {name: 'Sanders Park', address: '4809 Wood Rd', description: 'Wooded hiking trails, picnic areas, and a playground', position: [-87.845524, 42.676518], icon: 'park'},
-      {name: 'Pershing Skate Park', address: '800 Pershing Park Dr', description: 'Ramps and a street course for skating and BMX', position: [-87.778886, 42.724486], icon: 'skate'}
+      {name: 'Samuel Myers Park', website: 'https://cityofracinewi.gov/parksrec/beaches/', address: '1 Eleventh St', description: 'Restored coastal wetlands, dunes, and a public beach', position: [-87.7805, 42.7183], offset: [15, 0], icon: 'park'},
+      {name: 'North Beach', website: 'https://cityofracinewi.gov/parksrec/beaches/', address: '100 Kewaunee St', description: 'Sandy Lake Michigan beach with volleyball courts', position: [-87.78098, 42.74267], offset: [25, 0], icon: 'wave'},
+      {name: 'River Bend Nature Center', website: 'https://riverbendracine.org/', address: '3600 N Green Bay Rd', description: 'Woodland trails and paddling on the Root River', position: [-87.821761, 42.764184], icon: 'park'},
+      {name: 'Colonial Park', website: 'https://cityofracinewi.gov/parksrec/parkslisting/colonial-park/', address: '2300 W High St', description: 'Root River natural area with woods and fishing access', position: [-87.815539, 42.740096], offset: [-8, -12], icon: 'park'},
+      {name: 'Root River Steelhead Facility', website: 'https://dnr.wisconsin.gov/events/location/rootriver', address: '2200 Domanik Dr', description: 'Seasonal steelhead and salmon viewing in Lincoln Park', position: [-87.813195, 42.732159], offset: [-20, 1], icon: 'fish'},
+      {name: 'Island Park', website: 'https://cityofracinewi.gov/ParksRec/IslandPark/', address: '1700 Liberty St', description: 'Riverside park on the Root River Pathway', position: [-87.8039966, 42.7299913], offset: [3, -13], icon: 'park'},
+      {name: 'Pike River Pathway — Old Spring Street Trailhead', website: 'https://www.mtpleasantwi.gov/2250/Pike-River-Pathway', address: '7329 Old Spring St', city: 'Mount Pleasant', description: 'Parking and access to the Pike River walking and biking path', position: [-87.872562, 42.737401], icon: 'park'},
+      {name: 'Campus Park', website: 'https://www.mtpleasantwi.gov/2426/Campus-Park', address: '8500 Campus Dr', city: 'Mount Pleasant', description: 'Splash pad, playground, and walking trails', position: [-87.8893609, 42.7247243], offset: [-20, 11], icon: 'park'},
+      {name: 'Root River Kayak Launch', website: 'https://cityofracinewi.gov/parksrec/on-the-water/', address: '1301 W Sixth St', description: 'Canoe and kayak access at Sixth Street Park South', position: [-87.797735, 42.725924], offset: [4, 14], icon: 'paddle'},
+      {name: 'Smolenski Park', website: 'https://www.mtpleasantwi.gov/Facilities/Facility/Details/Smolenski-Park-5', address: '442 S Stuart Rd', city: 'Mount Pleasant', description: 'Walking trails through woods and wetlands, plus a playground', position: [-87.8805758, 42.7288779], offset: [18, 9], icon: 'park'},
+      {name: 'Sanders Park', website: 'https://www.racinecounty.gov/departments/public-works-and-development-services/parks-department/sanders-park-campground', address: '4809 Wood Rd', description: 'Wooded hiking trails, picnic areas, and a playground', position: [-87.845524, 42.676518], icon: 'park'},
+      {name: 'Pershing Skate Park', website: 'https://cityofracinewi.gov/parksrec/parkslisting/pershing-park/', address: '800 Pershing Park Dr', description: 'Ramps and a street course for skating and BMX', position: [-87.778886, 42.724486], icon: 'skate'}
     ]
   },
   campgrounds: {
@@ -54,9 +54,9 @@ const maps = {
     regional: true,
     color: '#52643e',
     places: [
-      {name: 'Sanders Campground', address: '4809 Wood Rd', description: 'Quiet campsites for tents and small RVs', position: [-87.845524, 42.676518], icon: 'tent'},
-      {name: 'Yogi Bear’s Jellystone Park', address: '8425 State Road 38', city: 'Caledonia', description: 'Family camping with cabins, RV sites, and tent sites', position: [-87.9109994, 42.83599919], icon: 'tent'},
-      {name: 'Cliffside Park Campground', address: '7320 Michna Rd', city: 'Caledonia', description: 'Tent and RV sites with hookups and trails to Lake Michigan', position: [-87.819557, 42.82084], icon: 'tent'}
+      {name: 'Sanders Campground', website: 'https://www.racinecounty.gov/departments/public-works-and-development-services/parks-department/camping/sanders-campground', address: '4809 Wood Rd', description: 'Quiet campsites for tents and small RVs', position: [-87.845524, 42.676518], icon: 'tent'},
+      {name: 'Yogi Bear’s Jellystone Park', website: 'https://jellystone-caledonia.com/', address: '8425 State Road 38', city: 'Caledonia', description: 'Family camping with cabins, RV sites, and tent sites', position: [-87.9109994, 42.83599919], icon: 'tent'},
+      {name: 'Cliffside Park Campground', website: 'https://www.racinecounty.gov/departments/public-works-and-development-services/parks-department/cliffside-park-campground', address: '7320 Michna Rd', city: 'Caledonia', description: 'Tent and RV sites with hookups and trails to Lake Michigan', position: [-87.819557, 42.82084], icon: 'tent'}
     ]
   },
   downtownBars: {
@@ -125,12 +125,12 @@ const maps = {
     minWidth: 285,
     color: '#674837',
     places: [
-      {name: 'Hye Ground Cafe', address: '321 Main St', description: 'Sand-brewed Armenian coffee and pastries', position: [-87.783394, 42.730348], offset: [29, -29], icon: 'coffee'},
-      {name: 'Divino Gelato Cafe', address: '245 Main St, Suite 105', description: 'Espresso and house-made gelato', position: [-87.783619, 42.731441], offset: [-27, -29], icon: 'coffee'},
-      {name: 'Arrow Smoothies & Cafe', address: '424 Main St', description: 'Specialty coffee, smoothies, and açaí bowls', position: [-87.783271, 42.728981], offset: [29, 21], icon: 'coffee'},
-      {name: 'Js On the Go', address: '312 Sixth St', description: 'Specialty coffee and grab-and-go bites', position: [-87.784106, 42.726803], offset: [-27, 21], icon: 'coffee'},
-      {name: 'Wilson’s Coffee & Tea', address: '3306 Washington Ave', description: 'Locally roasted coffee and a full espresso bar', position: [-87.818684, 42.718756], icon: 'coffee'},
-      {name: 'Starbucks', address: '4917 Douglas Ave', description: 'Espresso drinks, cold brew, and snacks', position: [-87.808258, 42.783048], icon: 'coffee'}
+      {name: 'Hye Ground Cafe', website: 'https://racinedowntown.com/hye-ground-cafe/', address: '321 Main St', description: 'Sand-brewed Armenian coffee and pastries', position: [-87.783394, 42.730348], offset: [29, -29], icon: 'coffee'},
+      {name: 'Divino Gelato Cafe', website: 'https://divinogelatocafe.com/', address: '245 Main St, Suite 105', description: 'Espresso and house-made gelato', position: [-87.783619, 42.731441], offset: [-27, -29], icon: 'coffee'},
+      {name: 'Arrow Smoothies & Cafe', website: 'https://o.spoton.com/BL-40F9-8B26-C1B4', address: '424 Main St', description: 'Specialty coffee, smoothies, and açaí bowls', position: [-87.783271, 42.728981], offset: [29, 21], icon: 'coffee'},
+      {name: 'Js On the Go', website: 'https://jsonthegowi.life/', address: '312 Sixth St', description: 'Specialty coffee and grab-and-go bites', position: [-87.784106, 42.726803], offset: [-27, 21], icon: 'coffee'},
+      {name: 'Wilson’s Coffee & Tea', website: 'https://wilsonscoffee.com/', address: '3306 Washington Ave', description: 'Locally roasted coffee and a full espresso bar', position: [-87.818684, 42.718756], icon: 'coffee'},
+      {name: 'Starbucks', website: 'https://www.starbucks.com/store-locator?place=4917%20Douglas%20Ave%2C%20Racine%2C%20WI', address: '4917 Douglas Ave', description: 'Espresso drinks, cold brew, and snacks', position: [-87.808258, 42.783048], icon: 'coffee'}
     ]
   },
   kringle: {
@@ -139,11 +139,11 @@ const maps = {
     minWidth: 300,
     color: '#97552f',
     places: [
-      {name: 'Bendtsen’s Bakery', address: '3200 Washington Ave', description: 'Hand-formed Danish kringle since 1934', position: [-87.817448, 42.718761], icon: 'kringle'},
-      {name: 'O&H Danish Bakery · Douglas Avenue', address: '4917 Douglas Ave', description: 'North Side bakery for kringle and pastries', position: [-87.808258, 42.783048], icon: 'kringle'},
-      {name: 'O&H Danish Bakery · Durand Avenue', address: '4006 Durand Ave', description: 'South Side bakery with kringle and a café', position: [-87.827322, 42.696918], icon: 'kringle'},
-      {name: 'Main Street Bakery', address: '328 Main St', description: 'Downtown bakery for pastries and sweets', position: [-87.783529, 42.730234], offset: [1, 30], icon: 'kringle'},
-      {name: 'Busias XOXO', address: '210 Third St', description: 'Polish bakery for paczki and kolaczki', position: [-87.783698, 42.730679], offset: [-15, -34], icon: 'kringle'}
+      {name: 'Bendtsen’s Bakery', website: 'https://bendtsensbakery.myshopify.com/', address: '3200 Washington Ave', description: 'Hand-formed Danish kringle since 1934', position: [-87.817448, 42.718761], icon: 'kringle'},
+      {name: 'O&H Danish Bakery · Douglas Avenue', website: 'https://www.ohdanishbakery.com/locations/danish-bakery/douglas-ave', address: '4917 Douglas Ave', description: 'North Side bakery for kringle and pastries', position: [-87.808258, 42.783048], icon: 'kringle'},
+      {name: 'O&H Danish Bakery · Durand Avenue', website: 'https://www.ohdanishbakery.com/locations/danish-bakery/durand-ave', address: '4006 Durand Ave', description: 'South Side bakery with kringle and a café', position: [-87.827322, 42.696918], icon: 'kringle'},
+      {name: 'Main Street Bakery', website: 'https://racinedowntown.com/main-street-bakery/', address: '328 Main St', description: 'Downtown bakery for pastries and sweets', position: [-87.783529, 42.730234], offset: [1, 30], icon: 'kringle'},
+      {name: 'Busias XOXO', website: 'https://www.busiasxoxo.com/', address: '210 Third St', description: 'Polish bakery for paczki and kolaczki', position: [-87.783698, 42.730679], offset: [-15, -34], icon: 'kringle'}
     ]
   },
   gifts: {
@@ -152,12 +152,12 @@ const maps = {
     minWidth: 160,
     color: '#795078',
     places: [
-      {name: 'Busias XOXO', address: '210 Third St', description: 'Polish bakery and artisan gift shop', position: [-87.783698, 42.730679], offset: [-43, -12], icon: 'gift'},
-      {name: 'Von Hasle Jewelers', address: '245 Main St, Suite 101', description: 'Downtown jewelry shop', position: [-87.783619, 42.731441], offset: [2, -41], icon: 'jewel'},
-      {name: 'Plumb Gold & Plumb Silver', address: '322 Main St', description: 'Custom gold and silver jewelry', position: [-87.783544, 42.730307], offset: [41, -12], icon: 'jewel'},
-      {name: 'Northern Lights Gallery & Boutique', address: '423 Main St', description: 'Handmade jewelry, art, and gifts', position: [-87.783121, 42.729022], offset: [38, 27], icon: 'gift'},
-      {name: 'Racine Art Museum Store', address: '441 Main St', description: 'Museum shop for artist-made gifts', position: [-87.783076, 42.728804], offset: [-32, 25], icon: 'gift'},
-      {name: 'Lakeview Pharmacy', address: '516 Monument Square', description: 'Neighborhood pharmacy with Wisconsin-made gifts', position: [-87.782815, 42.726765], offset: [4, 38], icon: 'gift'}
+      {name: 'Busias XOXO', website: 'https://www.busiasxoxo.com/', address: '210 Third St', description: 'Polish bakery and artisan gift shop', position: [-87.783698, 42.730679], offset: [-43, -12], icon: 'gift'},
+      {name: 'Von Hasle Jewelers', website: 'https://vonhasle.com/', address: '245 Main St, Suite 101', description: 'Downtown jewelry shop', position: [-87.783619, 42.731441], offset: [2, -41], icon: 'jewel'},
+      {name: 'Plumb Gold & Plumb Silver', website: 'https://www.plumbgoldjewelry.com/', address: '322 Main St', description: 'Custom gold and silver jewelry', position: [-87.783544, 42.730307], offset: [41, -12], icon: 'jewel'},
+      {name: 'Northern Lights Gallery & Boutique', website: 'https://thenorthernlightsgallery.com/pages/unique-gifts-in-racine', address: '423 Main St', description: 'Handmade jewelry, art, and gifts', position: [-87.783121, 42.729022], offset: [38, 27], icon: 'gift'},
+      {name: 'Racine Art Museum Store', website: 'https://racineartmuseumstore.org/', address: '441 Main St', description: 'Museum shop for artist-made gifts', position: [-87.783076, 42.728804], offset: [-32, 25], icon: 'gift'},
+      {name: 'Lakeview Pharmacy', website: 'https://lakeviewpharmacy.com/', address: '516 Monument Square', description: 'Neighborhood pharmacy with Wisconsin-made gifts', position: [-87.782815, 42.726765], offset: [4, 38], icon: 'gift'}
     ]
   },
   hotels: {
@@ -166,8 +166,8 @@ const maps = {
     minWidth: 130,
     color: '#366353',
     places: [
-      {name: 'Hotel Verdant', address: '500 Main St', description: 'Boutique hotel on Monument Square', position: [-87.782829, 42.726831], icon: 'hotel'},
-      {name: 'DoubleTree Racine Harbourwalk', address: '223 Gaslight Circle', description: 'Waterfront hotel beside the marina', position: [-87.780102, 42.731573], icon: 'hotel'}
+      {name: 'Hotel Verdant', website: 'https://www.hotelverdant.com/', address: '500 Main St', description: 'Boutique hotel on Monument Square', position: [-87.782829, 42.726831], icon: 'hotel'},
+      {name: 'DoubleTree Racine Harbourwalk', website: 'https://www.hilton.com/en/hotels/racgldt-doubletree-racine-harbourwalk/', address: '223 Gaslight Circle', description: 'Waterfront hotel beside the marina', position: [-87.780102, 42.731573], icon: 'hotel'}
     ]
   }
 };
@@ -343,7 +343,7 @@ for (const option of mapCategory.options) {
   exploreCategory.add(option.cloneNode(true));
 
   const {places} = maps[category];
-  for (const [index, place] of places.entries()) {
+  for (const place of places) {
     const card = document.createElement('article');
     card.className = 'place-card explore-map-card';
     card.dataset.category = category;
@@ -373,14 +373,10 @@ for (const option of mapCategory.options) {
     summary.className = 'place-description';
     summary.textContent = place.description;
     const link = document.createElement('a');
-    link.className = 'arrow-link';
-    link.href = '#map';
-    link.textContent = 'Find on the map';
-    link.setAttribute('aria-label', 'Find ' + place.name + ' on the map');
-    link.addEventListener('click', () => {
-      if (mode !== category) showMap(category);
-      select(index);
-    });
+    link.className = 'arrow-link external';
+    link.href = place.website;
+    link.textContent = 'Visit website';
+    link.setAttribute('aria-label', 'Visit website for ' + place.name);
     const links = document.createElement('div');
     links.className = 'place-links';
     links.append(link);
