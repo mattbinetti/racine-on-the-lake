@@ -1,26 +1,26 @@
 const featuredViews = {
   harbor: {
-    image: 'hero-lookout', lines: ['Harbor Park', 'Lookout'], location: 'Racine Harbor, Wisconsin',
+    image: 'hero-lookout-hd.webp', lines: ['Harbor Park', 'Lookout'], location: 'Racine Harbor, Wisconsin',
     alt: 'Panoramic view across Reefpoint Marina from Harbor Park',
     position: '52%', mobilePosition: '46%'
   },
   wind: {
-    image: 'light', lines: ['Wind Point', 'Lighthouse'], location: 'Wind Point, Wisconsin',
+    image: 'light.jpg', lines: ['Wind Point', 'Lighthouse'], location: 'Wind Point, Wisconsin',
     alt: 'The white lighthouse rises above the trees on Wind Point, with Lake Michigan behind it',
     position: '54%', mobilePosition: '57%'
   },
   wright: {
-    image: 'wright', lines: ['Johnson Wax', 'Headquarters'], location: 'Racine, Wisconsin',
+    image: 'wright.jpg', lines: ['Johnson Wax', 'Headquarters'], location: 'Racine, Wisconsin',
     alt: 'Frank Lloyd Wright’s brick administration building and banded research tower at SC Johnson',
     position: '50%', mobilePosition: '13%'
   },
   bakery: {
-    image: 'hero-bakery-wide', lines: ['O&H Danish', 'Bakery'], location: 'Highway 20 · Mount Pleasant',
+    image: 'hero-bakery-wide.jpg', lines: ['O&H Danish', 'Bakery'], location: 'Highway 20 · Mount Pleasant',
     alt: 'Wide view of the bakery displays and café inside O&H Danish Bakery’s Washington Avenue store',
     position: '50%', mobilePosition: '46%'
   },
   heritage: {
-    image: 'explore-heritage', lines: ['Racine Heritage', 'Museum'], location: 'Main Street · Downtown Racine',
+    image: 'hero-heritage-exterior.webp', lines: ['Racine Heritage', 'Museum'], location: 'Main Street · Downtown Racine',
     alt: 'Stone facade and red doors of Racine Heritage Museum',
     position: '50%', mobilePosition: '50%'
   }
@@ -37,7 +37,7 @@ viewSelector.addEventListener('click', async event => {
   const selection = ++lastSelection;
   if (button.getAttribute('aria-pressed') === 'true') return;
   const view = featuredViews[button.dataset.view];
-  const source = 'assets/' + view.image + '.jpg';
+  const source = 'assets/' + view.image;
   const image = new Image();
   image.src = source;
   try { await image.decode(); } catch { return; }
