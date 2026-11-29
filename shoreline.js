@@ -39,7 +39,7 @@ viewSelector.addEventListener('click', async event => {
   heroPhoto.style.setProperty('--hero-mobile-x', view.mobilePosition);
   heroTitle.replaceChildren(view.lines[0], document.createElement('br'), view.lines[1]);
   document.querySelector('#hero-location').textContent = view.location;
-  document.querySelector('#hero-map').dataset.mapStop = view.stop;
+  document.querySelector('#hero-map').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(view.stop + ', Racine, WI');
   viewSelector.querySelectorAll('button').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     heroPhoto.animate([{ opacity: .72 }, { opacity: 1 }], { duration: 280 });
