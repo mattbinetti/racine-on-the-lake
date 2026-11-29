@@ -65,13 +65,13 @@ const maps = {
     minWidth: 155,
     color: '#8a493e',
     places: [
-      {name: 'Littleport Brewing', address: '214 Third St', description: 'Craft brewery in a former livery stable', position: [-87.783729, 42.730675], offset: [-32, -11], icon: 'pub'},
-      {name: 'Marci’s on Main', address: '236 Main St', description: 'Country-western bar with moonshine cocktails', position: [-87.783875, 42.731921], offset: [5, -27], icon: 'pub'},
-      {name: 'Pepi’s Pub & Grill', address: '618 Sixth St', description: 'Sports pub with craft beer and sandwiches', position: [-87.787423, 42.726430], offset: [-12, 15], icon: 'pub'},
-      {name: 'Eave', address: '500 Main St', description: 'Rooftop cocktails at Hotel Verdant', position: [-87.782829, 42.726831], offset: [6, 35], icon: 'pub'},
-      {name: 'Evelyn’s Club Main', address: '331 Main St', description: 'Historic dive bar with live music and comedy', position: [-87.783369, 42.730227], offset: [-4, 2], icon: 'pub'},
-      {name: 'The Void', address: '213 Sixth St', description: 'Retro dive bar with live music and arcade games', position: [-87.783307, 42.726776], offset: [45, 9], icon: 'pub'},
-      {name: 'The Ivanhoe Pub & Eatery', address: '231 Main St', description: 'Historic Irish pub with whiskey and pub fare', position: [-87.783680, 42.731735], offset: [40, -13], icon: 'pub'}
+      {name: 'Littleport Brewing', website: 'https://visitdowntownracine.com/explore/business-directory/littleport-brewing', address: '214 Third St', description: 'Craft brewery in a former livery stable', position: [-87.783729, 42.730675], offset: [-32, -11], icon: 'pub'},
+      {name: 'Marci’s on Main', website: 'https://racinedowntown.com/venue/marcis-on-main/', address: '236 Main St', description: 'Country-western bar with moonshine cocktails', position: [-87.783875, 42.731921], offset: [5, -27], icon: 'pub'},
+      {name: 'Pepi’s Pub & Grill', website: 'https://pepispubngrill.com/', address: '618 Sixth St', description: 'Sports pub with craft beer and sandwiches', position: [-87.787423, 42.726430], offset: [-12, 15], icon: 'pub'},
+      {name: 'Eave', website: 'https://www.hotelverdant.com/dine/eave', address: '500 Main St', description: 'Rooftop cocktails at Hotel Verdant', position: [-87.782829, 42.726831], offset: [6, 35], icon: 'pub'},
+      {name: 'Evelyn’s Club Main', website: 'https://www.poolhalls.org/bar/evelyns-club-main-racine-wi/', address: '331 Main St', description: 'Historic dive bar with live music and comedy', position: [-87.783369, 42.730227], offset: [-4, 2], icon: 'pub'},
+      {name: 'The Void', website: 'https://racinedowntown.com/thevoid/', address: '213 Sixth St', description: 'Retro dive bar with live music and arcade games', position: [-87.783307, 42.726776], offset: [45, 9], icon: 'pub'},
+      {name: 'The Ivanhoe Pub & Eatery', website: 'https://www.theivanhoepub.com/', address: '231 Main St', description: 'Historic Irish pub with whiskey and pub fare', position: [-87.783680, 42.731735], offset: [40, -13], icon: 'pub'}
     ]
   },
   douglasBars: {
@@ -79,10 +79,10 @@ const maps = {
     height: 320,
     color: '#8a493e',
     places: [
-      {name: 'The Beacon Tavern and Grill', address: '3113 Douglas Ave', description: 'Neighborhood tavern and grill', position: [-87.800411, 42.757829], offset: [34, 3], icon: 'pub'},
-      {name: 'Olde MKE Pub', address: '2328 Douglas Ave', description: 'Neighborhood pub on Douglas Avenue', position: [-87.798351, 42.750181], icon: 'pub'},
-      {name: 'Ron’s Sports Bar', address: '3422 Douglas Ave', description: 'North Side sports bar', position: [-87.801822, 42.761613], icon: 'pub'},
-      {name: 'Buca’s Bar & Grill', address: '4234 Douglas Ave', description: 'Local bar and grill with pub food', position: [-87.803990, 42.773487], icon: 'pub'}
+      {name: 'The Beacon Tavern and Grill', website: 'https://www.facebook.com/beaconracine/', address: '3113 Douglas Ave', description: 'Neighborhood tavern and grill', position: [-87.800411, 42.757829], offset: [34, 3], icon: 'pub'},
+      {name: 'Olde MKE Pub', website: 'https://www.restaurantji.com/wi/racine/olde-mke-pub-/', address: '2328 Douglas Ave', description: 'Neighborhood pub on Douglas Avenue', position: [-87.798351, 42.750181], icon: 'pub'},
+      {name: 'Ron’s Sports Bar', website: 'https://www.discoverdouglasavenue.com/businesses/douglas-avenue-bars/', address: '3422 Douglas Ave', description: 'North Side sports bar', position: [-87.801822, 42.761613], icon: 'pub'},
+      {name: 'Buca’s Bar & Grill', website: 'https://restaurantguru.com/Bucas-Bar-and-Grill-Racine', address: '4234 Douglas Ave', description: 'Local bar and grill with pub food', position: [-87.803990, 42.773487], icon: 'pub'}
     ]
   },
   downtownFood: {
@@ -91,15 +91,15 @@ const maps = {
     minWidth: 198,
     color: '#8b4828',
     places: [
-      {name: 'Chit Chaat', address: '550 State St', description: 'Indian and Pakistani street food', position: [-87.786518, 42.731695], offset: [-35, -5], icon: 'food'},
-      {name: 'Olde Madrid', address: '418 Sixth St', description: 'Spanish tapas, paella, and sangria', position: [-87.785268, 42.726672], offset: [-42, 9], icon: 'food'},
-      {name: 'Sticky Rice', address: '203 Sixth St', description: 'Laotian and Thai cooking', position: [-87.783106, 42.726799], offset: [40, 6], icon: 'food'},
-      {name: 'The New Cafe & Cantina', address: '600 Main St', description: 'Mexican-inspired brunch and lunch', position: [-87.782744, 42.726418], offset: [38, 35], icon: 'food'},
-      {name: 'Red Onion Cafe', address: '555 Main St', description: 'Downtown cafe for breakfast and lunch', position: [-87.782824, 42.727573], offset: [42, -23], icon: 'food'},
-      {name: 'Kewpee Sandwich Shop', address: '520 Wisconsin Ave', description: 'Classic burger counter', position: [-87.784158, 42.727633], offset: [-11, 35], icon: 'food'},
-      {name: 'Salute Italian Restaurant', address: '314 Main St', description: 'Italian classics on Main Street', position: [-87.783563, 42.730404], offset: [-15, -33], icon: 'food'},
-      {name: 'Joey’s Yardarm', address: '920 Erie St', description: 'Nautical pub known for seafood and fish fry', position: [-87.787145, 42.732128], offset: [29, -36], icon: 'food'},
-      {name: 'Kouzena 220', address: '220 Sixth St', description: 'Greek gyros, souvlaki, and saganaki', position: [-87.783396, 42.726882], offset: [14, 55], icon: 'food'}
+      {name: 'Chit Chaat', website: 'https://www.chitchaatracine.com/', address: '550 State St', description: 'Indian and Pakistani street food', position: [-87.786518, 42.731695], offset: [-35, -5], icon: 'food'},
+      {name: 'Olde Madrid', website: 'https://oldemadrid.com/', address: '418 Sixth St', description: 'Spanish tapas, paella, and sangria', position: [-87.785268, 42.726672], offset: [-42, 9], icon: 'food'},
+      {name: 'Sticky Rice', website: 'https://www.restaurantji.com/wi/racine/sticky-rice-thai-/', address: '203 Sixth St', description: 'Laotian and Thai cooking', position: [-87.783106, 42.726799], offset: [40, 6], icon: 'food'},
+      {name: 'The New Cafe & Cantina', website: 'https://thenewcafeandcantina.com/', address: '600 Main St', description: 'Mexican-inspired brunch and lunch', position: [-87.782744, 42.726418], offset: [38, 35], icon: 'food'},
+      {name: 'Red Onion Cafe', website: 'https://www.redonionracine.com/home', address: '555 Main St', description: 'Downtown cafe for breakfast and lunch', position: [-87.782824, 42.727573], offset: [42, -23], icon: 'food'},
+      {name: 'Kewpee Sandwich Shop', website: 'https://www.travelwisconsin.com/food-drink/cafes-coffee-shops/kewpee-sandwich-shop', address: '520 Wisconsin Ave', description: 'Classic burger counter', position: [-87.784158, 42.727633], offset: [-11, 35], icon: 'food'},
+      {name: 'Salute Italian Restaurant', website: 'https://www.saluteitalianracine.com/', address: '314 Main St', description: 'Italian classics on Main Street', position: [-87.783563, 42.730404], offset: [-15, -33], icon: 'food'},
+      {name: 'Joey’s Yardarm', website: 'https://www.joeysyardarm.com/', address: '920 Erie St', description: 'Nautical pub known for seafood and fish fry', position: [-87.787145, 42.732128], offset: [29, -36], icon: 'food'},
+      {name: 'Kouzena 220', website: 'https://www.kouzena220.com/', address: '220 Sixth St', description: 'Greek gyros, souvlaki, and saganaki', position: [-87.783396, 42.726882], offset: [14, 55], icon: 'food'}
     ]
   },
   regionalFood: {
@@ -108,15 +108,15 @@ const maps = {
     minWidth: 245,
     color: '#8b4828',
     places: [
-      {name: 'Wells Brothers', address: '2148 Mead St', description: 'Thin-crust pizza since 1921', position: [-87.792589, 42.703586], offset: [32, 12], icon: 'food'},
-      {name: 'Meli’s Breakfast & Tacos', address: '3502 Rapids Dr', description: 'All-day breakfast and street tacos', position: [-87.819388, 42.751766], offset: [-25, -11], icon: 'food'},
-      {name: 'Kabab & Grill', address: '1504 Washington Ave', description: 'Grilled kebabs, rice bowls, and curries', position: [-87.797877, 42.715213], offset: [-15, 14], icon: 'food'},
-      {name: 'Infusino’s Restaurant & Pizzeria', address: '3225 Rapids Dr', description: 'Pizza and Southern Italian cooking', position: [-87.817, 42.750776], offset: [21, -7], icon: 'food'},
-      {name: 'La Mexicana', address: '1336 State St', description: 'Mexican grocery and restaurant serving tacos', position: [-87.796732, 42.731629], offset: [22, 22]},
-      {name: 'Taqueria Arandas', address: '1501 Prospect St', description: 'Taqueria serving pastor, asada, and more', position: [-87.798772, 42.734159], offset: [19, -10]},
-      {name: 'Taqueria Gran Morelos', address: '1141 N Memorial Dr', description: 'Taqueria with soft and crunchy tacos', position: [-87.800116, 42.735052], offset: [-21, -12]},
-      {name: 'La Tapatía', address: '1951 Mead St', description: 'Neighborhood spot for tacos and tamales', position: [-87.792475, 42.706805], offset: [0, -21]},
-      {name: 'La Esquina Cantina', address: '2005 Taylor Ave', description: 'Mexican cantina with tacos and drinks', position: [-87.810080, 42.705374]}
+      {name: 'Wells Brothers', website: 'https://wellsbrosracine.com/', address: '2148 Mead St', description: 'Thin-crust pizza since 1921', position: [-87.792589, 42.703586], offset: [32, 12], icon: 'food'},
+      {name: 'Meli’s Breakfast & Tacos', website: 'https://www.restaurantji.com/wi/racine/meli-s-breakfast-and-tacos-/', address: '3502 Rapids Dr', description: 'All-day breakfast and street tacos', position: [-87.819388, 42.751766], offset: [-25, -11], icon: 'food'},
+      {name: 'Kabab & Grill', website: 'https://restaurantguru.com/Kabab-And-Grill-Racine', address: '1504 Washington Ave', description: 'Grilled kebabs, rice bowls, and curries', position: [-87.797877, 42.715213], offset: [-15, 14], icon: 'food'},
+      {name: 'Infusino’s Restaurant & Pizzeria', website: 'https://onebite.app/restaurant/infusinos-restaurant-and-pizzeria-racine-wisconsin-5cca2dde', address: '3225 Rapids Dr', description: 'Pizza and Southern Italian cooking', position: [-87.817, 42.750776], offset: [21, -7], icon: 'food'},
+      {name: 'La Mexicana', website: 'https://la-mexicana.goto-restaurants.com/', address: '1336 State St', description: 'Mexican grocery and restaurant serving tacos', position: [-87.796732, 42.731629], offset: [22, 22]},
+      {name: 'Taqueria Arandas', website: 'https://www.restaurantji.com/wi/racine/taqueria-arandas-/', address: '1501 Prospect St', description: 'Taqueria serving pastor, asada, and more', position: [-87.798772, 42.734159], offset: [19, -10]},
+      {name: 'Taqueria Gran Morelos', website: 'https://taqueriagranmorelos.com/', address: '1141 N Memorial Dr', description: 'Taqueria with soft and crunchy tacos', position: [-87.800116, 42.735052], offset: [-21, -12]},
+      {name: 'La Tapatía', website: 'https://restaurantguru.com/La-Tapatia-Racine', address: '1951 Mead St', description: 'Neighborhood spot for tacos and tamales', position: [-87.792475, 42.706805], offset: [0, -21]},
+      {name: 'La Esquina Cantina', website: 'https://restaurantguru.com/La-Esquina-Cantina-Racine', address: '2005 Taylor Ave', description: 'Mexican cantina with tacos and drinks', position: [-87.810080, 42.705374]}
     ]
   },
   coffee: {
@@ -304,7 +304,6 @@ nextMap.addEventListener('click', () => showMap(mapCategory.options[mapCategory.
 showMap(mode);
 new ResizeObserver(layoutChart).observe(viewport);
 
-const includedCategories = new Set(['arts', 'campgrounds', 'coffee', 'gifts', 'hotels', 'kringle', 'landmarks', 'outdoors']);
 const explorePhotos = {
   'Hye Ground Cafe': ['explore-hye.jpg', 'Inside Hye Ground Cafe in downtown Racine'],
   'Divino Gelato Cafe': ['explore-divino.jpg', 'Gelato case at Divino Gelato Cafe'],
@@ -353,15 +352,42 @@ const explorePhotos = {
   "Von Hasle Jewelers": ["explore-von-hasle.jpg", "Jewelry from Von Hasle Jewelers"],
   "Northern Lights Gallery & Boutique": ["explore-northern-lights.jpg", "Gifts from Northern Lights Gallery & Boutique"],
   "Racine Art Museum Store": ["explore-ram-store.jpg", "Inside the Racine Art Museum Store"],
-  "Lakeview Pharmacy": ["explore-lakeview.jpg", "Lakeview Pharmacy storefront on Monument Square"]
+  "Lakeview Pharmacy": ["explore-lakeview.jpg", "Lakeview Pharmacy storefront on Monument Square"],
+  'Littleport Brewing': ['explore-littleport.jpg', 'Littleport Brewing storefront'],
+  'Marci’s on Main': ['explore-marcis.jpg', 'A cocktail at Marci’s on Main'],
+  'Pepi’s Pub & Grill': ['explore-pepis.jpg', 'Pepi’s Pub & Grill storefront'],
+  'Eave': ['explore-eave.jpg', 'Outdoor seating at Eave’s rooftop lounge'],
+  'Evelyn’s Club Main': ['explore-evelyns.jpg', 'Evelyn’s Club Main'],
+  'The Void': ['explore-void.jpg', 'The Void storefront'],
+  'The Ivanhoe Pub & Eatery': ['explore-ivanhoe.jpg', 'The Ivanhoe Pub & Eatery storefront'],
+  'The Beacon Tavern and Grill': ['explore-beacon.jpg', 'Food from The Beacon Tavern & Grill'],
+  'Olde MKE Pub': ['explore-olde-mke.jpg', 'Olde MKE Pub'],
+  'Ron’s Sports Bar': ['explore-rons.jpg', 'Ron’s Sports Pub'],
+  'Buca’s Bar & Grill': ['explore-bucas.jpg', 'Burger from Buca’s Bar & Grill'],
+  'Chit Chaat': ['explore-chit-chaat.jpg', 'Dishes from Chit Chaat'],
+  'Olde Madrid': ['explore-olde-madrid.jpg', 'Tapas and other dishes at Olde Madrid'],
+  'Sticky Rice': ['explore-sticky-rice.jpg', 'Food from Sticky Rice Thai'],
+  'The New Cafe & Cantina': ['explore-new-cafe.jpg', 'The New Cafe & Cantina storefront'],
+  'Red Onion Cafe': ['explore-red-onion.jpg', 'Inside Red Onion Cafe'],
+  'Kewpee Sandwich Shop': ['explore-kewpee.jpg', 'Kewpee Sandwich Shop on Wisconsin Avenue'],
+  'Salute Italian Restaurant': ['explore-salute.jpg', 'Salute Italian Restaurant storefront'],
+  'Joey’s Yardarm': ['explore-yardarm.jpg', 'Calamari at Joey’s Yardarm'],
+  'Kouzena 220': ['explore-kouzena.jpg', 'Dining room at Kouzena 220'],
+  'Wells Brothers': ['explore-wells.jpg', 'Wells Brothers restaurant exterior'],
+  'Meli’s Breakfast & Tacos': ['explore-meli.jpg', 'Dishes from Meli’s Breakfast & Tacos'],
+  'Kabab & Grill': ['explore-kabab.jpg', 'Inside Kabab & Grill'],
+  'Infusino’s Restaurant & Pizzeria': ['explore-infusinos.jpg', 'Pizza from Infusino’s Restaurant & Pizzeria'],
+  'La Mexicana': ['explore-la-mexicana.jpg', 'La Mexicana grocery and taqueria'],
+  'Taqueria Arandas': ['explore-arandas.jpg', 'Taqueria Arandas exterior'],
+  'Taqueria Gran Morelos': ['explore-gran-morelos.jpg', 'Food at Taqueria Gran Morelos'],
+  'La Tapatía': ['explore-la-tapatia.jpg', 'La Tapatía storefront on Mead Street'],
+  'La Esquina Cantina': ['explore-la-esquina.jpg', 'Inside La Esquina Cantina']
 };
 const exploreRail = document.getElementById('place-rail');
 const exploreCategory = document.getElementById('explore-category');
 
 for (const option of mapCategory.options) {
   const category = option.value;
-  if (!includedCategories.has(category)) continue;
-
   exploreCategory.add(option.cloneNode(true));
 
   const {places} = maps[category];
