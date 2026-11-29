@@ -68,15 +68,15 @@ const maps = {
     minWidth: 198,
     color: '#8b4828',
     places: [
-      {name: 'Chit Chaat', address: '550 State St', description: 'Indian and Pakistani street food', position: [-87.786518, 42.731695], offset: [-55, -8], icon: 'food'},
-      {name: 'Olde Madrid', address: '418 Sixth St', description: 'Spanish tapas, paella, and sangria', position: [-87.785268, 42.726672], offset: [-65, 14], icon: 'food'},
-      {name: 'Sticky Rice', address: '203 Sixth St', description: 'Laotian and Thai cooking', position: [-87.783106, 42.726799], offset: [63, 9], icon: 'food'},
-      {name: 'The New Cafe & Cantina', address: '600 Main St', description: 'Mexican-inspired brunch and lunch', position: [-87.782744, 42.726418], offset: [60, 54], icon: 'food'},
-      {name: 'Red Onion Cafe', address: '555 Main St', description: 'Downtown cafe for breakfast and lunch', position: [-87.782824, 42.727573], offset: [65, -36], icon: 'food'},
-      {name: 'Kewpee Sandwich Shop', address: '520 Wisconsin Ave', description: 'Classic burger counter', position: [-87.784158, 42.727633], offset: [-17, 54], icon: 'food'},
-      {name: 'Salute Italian Restaurant', address: '314 Main St', description: 'Italian classics on Main Street', position: [-87.783563, 42.730404], offset: [-24, -51], icon: 'food'},
-      {name: 'Joey’s Yardarm', address: '920 Erie St', description: 'Nautical pub known for seafood and fish fry', position: [-87.787145, 42.732128], offset: [46, -56], icon: 'food'},
-      {name: 'Kouzena 220', address: '220 Sixth St', description: 'Greek gyros, souvlaki, and saganaki', position: [-87.783396, 42.726882], offset: [22, 86], icon: 'food'}
+      {name: 'Chit Chaat', address: '550 State St', description: 'Indian and Pakistani street food', position: [-87.786518, 42.731695], offset: [-35, -5], icon: 'food'},
+      {name: 'Olde Madrid', address: '418 Sixth St', description: 'Spanish tapas, paella, and sangria', position: [-87.785268, 42.726672], offset: [-42, 9], icon: 'food'},
+      {name: 'Sticky Rice', address: '203 Sixth St', description: 'Laotian and Thai cooking', position: [-87.783106, 42.726799], offset: [40, 6], icon: 'food'},
+      {name: 'The New Cafe & Cantina', address: '600 Main St', description: 'Mexican-inspired brunch and lunch', position: [-87.782744, 42.726418], offset: [38, 35], icon: 'food'},
+      {name: 'Red Onion Cafe', address: '555 Main St', description: 'Downtown cafe for breakfast and lunch', position: [-87.782824, 42.727573], offset: [42, -23], icon: 'food'},
+      {name: 'Kewpee Sandwich Shop', address: '520 Wisconsin Ave', description: 'Classic burger counter', position: [-87.784158, 42.727633], offset: [-11, 35], icon: 'food'},
+      {name: 'Salute Italian Restaurant', address: '314 Main St', description: 'Italian classics on Main Street', position: [-87.783563, 42.730404], offset: [-15, -33], icon: 'food'},
+      {name: 'Joey’s Yardarm', address: '920 Erie St', description: 'Nautical pub known for seafood and fish fry', position: [-87.787145, 42.732128], offset: [29, -36], icon: 'food'},
+      {name: 'Kouzena 220', address: '220 Sixth St', description: 'Greek gyros, souvlaki, and saganaki', position: [-87.783396, 42.726882], offset: [14, 55], icon: 'food'}
     ]
   },
   regionalFood: {
