@@ -119,13 +119,21 @@
   box-shadow: 0 0 0 2px var(--pin), 0 2px 5px #1b38494b;
   transform: scale(1.08);
 }
+.shore-selection {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 1rem;
+  padding: 11px 0;
+  border-bottom: 1px solid #cdd4cf;
+}
+.shore-selection .arrow-link { flex: none; min-height: 44px; margin-inline-start: auto; }
 .shore-caption {
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 11px 0;
   color: #172d37;
-  border-bottom: 1px solid #cdd4cf;
 }
 .shore-caption div { display: grid; gap: 2px; }
 .shore-caption div > span { font-size: .7rem; color: #4e6266; line-height: 1.25; }
