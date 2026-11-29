@@ -120,8 +120,8 @@ const maps = {
     ]
   },
   coffee: {
-    center: [-63, 244],
-    height: 455,
+    center: [-63, 222],
+    height: 475,
     minWidth: 285,
     color: '#674837',
     places: [
@@ -130,6 +130,7 @@ const maps = {
       {name: 'Arrow Smoothies & Cafe', website: 'https://o.spoton.com/BL-40F9-8B26-C1B4', address: '424 Main St', description: 'Specialty coffee, smoothies, and açaí bowls', position: [-87.783271, 42.728981], offset: [29, 21], icon: 'coffee'},
       {name: 'Js On the Go', website: 'https://jsonthegowi.life/', address: '312 Sixth St', description: 'Specialty coffee and grab-and-go bites', position: [-87.784106, 42.726803], offset: [-27, 21], icon: 'coffee'},
       {name: 'Wilson’s Coffee & Tea', website: 'https://wilsonscoffee.com/', address: '3306 Washington Ave', description: 'Locally roasted coffee and a full espresso bar', position: [-87.818684, 42.718756], icon: 'coffee'},
+      {name: 'Mocha Lisa Coffeehouse', website: 'https://mochalisacoffeehouse.com/', address: '2825 4 1/2 Mile Rd', description: 'Farmhouse coffeehouse with espresso, pastries, and local art', position: [-87.81370028, 42.79187604], icon: 'coffee'},
       {name: 'Starbucks', website: 'https://www.starbucks.com/store-locator?place=4917%20Douglas%20Ave%2C%20Racine%2C%20WI', address: '4917 Douglas Ave', description: 'Espresso drinks, cold brew, and snacks', position: [-87.808258, 42.783048], icon: 'coffee'}
     ]
   },
