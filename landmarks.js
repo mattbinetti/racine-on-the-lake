@@ -51,10 +51,10 @@ const maps = {
       {name: 'Buca’s Bar & Grill', address: '4234 Douglas Ave', description: 'Local bar and grill with pub food', position: [-87.803990, 42.773487], icon: 'pub'}
     ]
   },
-  food: {
-    center: [-52, 405],
-    height: 340,
-    minWidth: 270,
+  downtownFood: {
+    center: [-24, 376],
+    height: 220,
+    minWidth: 198,
     color: '#8b4828',
     places: [
       {name: 'Chit Chaat', address: '550 State St', description: 'Indian and Pakistani street food', position: [-87.786518, 42.731695], offset: [-55, -8], icon: 'food'},
@@ -64,11 +64,25 @@ const maps = {
       {name: 'Red Onion Cafe', address: '555 Main St', description: 'Downtown cafe for breakfast and lunch', position: [-87.782824, 42.727573], offset: [65, -36], icon: 'food'},
       {name: 'Kewpee Sandwich Shop', address: '520 Wisconsin Ave', description: 'Classic burger counter', position: [-87.784158, 42.727633], offset: [-17, 54], icon: 'food'},
       {name: 'Salute Italian Restaurant', address: '314 Main St', description: 'Italian classics on Main Street', position: [-87.783563, 42.730404], offset: [-24, -51], icon: 'food'},
-      {name: 'Wells Brothers', address: '2148 Mead St', description: 'Thin-crust pizza since 1921', position: [-87.792589, 42.703586], icon: 'food'},
-      {name: 'Meli’s Breakfast & Tacos', address: '3502 Rapids Dr', description: 'All-day breakfast and street tacos', position: [-87.819388, 42.751766], offset: [0, 30], icon: 'food'},
-      {name: 'Kabab & Grill', address: '1504 Washington Ave', description: 'Grilled kebabs, rice bowls, and curries', position: [-87.797877, 42.715213], offset: [-15, 14], icon: 'food'},
       {name: 'Joey’s Yardarm', address: '920 Erie St', description: 'Nautical pub known for seafood and fish fry', position: [-87.787145, 42.732128], offset: [46, -56], icon: 'food'},
       {name: 'Kouzena 220', address: '220 Sixth St', description: 'Greek gyros, souvlaki, and saganaki', position: [-87.783396, 42.726882], offset: [22, 86], icon: 'food'}
+    ]
+  },
+  regionalFood: {
+    center: [-89, 394],
+    height: 350,
+    minWidth: 245,
+    color: '#8b4828',
+    places: [
+      {name: 'Wells Brothers', address: '2148 Mead St', description: 'Thin-crust pizza since 1921', position: [-87.792589, 42.703586], offset: [32, 12], icon: 'food'},
+      {name: 'Meli’s Breakfast & Tacos', address: '3502 Rapids Dr', description: 'All-day breakfast and street tacos', position: [-87.819388, 42.751766], offset: [-25, -11], icon: 'food'},
+      {name: 'Kabab & Grill', address: '1504 Washington Ave', description: 'Grilled kebabs, rice bowls, and curries', position: [-87.797877, 42.715213], offset: [-15, 14], icon: 'food'},
+      {name: 'Infusino’s Restaurant & Pizzeria', address: '3225 Rapids Dr', description: 'Pizza and Southern Italian cooking', position: [-87.817, 42.750776], offset: [21, -7], icon: 'food'},
+      {name: 'La Mexicana', address: '1336 State St', description: 'Mexican grocery and restaurant serving tacos', position: [-87.796732, 42.731629], offset: [22, 22]},
+      {name: 'Taqueria Arandas', address: '1501 Prospect St', description: 'Taqueria serving pastor, asada, and more', position: [-87.798772, 42.734159], offset: [19, -10]},
+      {name: 'Taqueria Gran Morelos', address: '1141 N Memorial Dr', description: 'Taqueria with soft and crunchy tacos', position: [-87.800116, 42.735052], offset: [-21, -12]},
+      {name: 'La Tapatía', address: '1951 Mead St', description: 'Neighborhood spot for tacos and tamales', position: [-87.792475, 42.706805], offset: [0, -21]},
+      {name: 'La Esquina Cantina', address: '2005 Taylor Ave', description: 'Mexican cantina with tacos and drinks', position: [-87.810080, 42.705374]}
     ]
   },
   gifts: {
@@ -92,17 +106,6 @@ const maps = {
     places: [
       {name: 'Hotel Verdant', address: '500 Main St', description: 'Boutique hotel on Monument Square', position: [-87.782829, 42.726831], icon: 'hotel'},
       {name: 'DoubleTree Racine Harbourwalk', address: '223 Gaslight Circle', description: 'Waterfront hotel beside the marina', position: [-87.780102, 42.731573], icon: 'hotel'}
-    ]
-  },
-  tacos: {
-    center: [-78, 407],
-    color: '#a24427',
-    places: [
-      {name: 'La Mexicana', address: '1336 State St', description: 'Mexican grocery and restaurant serving tacos', position: [-87.796732, 42.731629]},
-      {name: 'Taqueria Arandas', address: '1501 Prospect St', description: 'Taqueria serving pastor, asada, and more', position: [-87.798772, 42.734159], offset: [19, -10]},
-      {name: 'Taqueria Gran Morelos', address: '1141 N Memorial Dr', description: 'Taqueria with soft and crunchy tacos', position: [-87.800116, 42.735052], offset: [-21, -12]},
-      {name: 'La Tapatía', address: '1951 Mead St', description: 'Neighborhood spot for tacos and tamales', position: [-87.792475, 42.706805]},
-      {name: 'La Esquina Cantina', address: '2005 Taylor Ave', description: 'Mexican cantina with tacos and drinks', position: [-87.810080, 42.705374]}
     ]
   }
 };
