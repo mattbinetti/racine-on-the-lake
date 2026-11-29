@@ -41,6 +41,7 @@ const maps = {
     color: '#8a493e',
     places: [
       {name: 'The Beacon Tavern and Grill', address: '1313 Douglas Ave', description: 'Neighborhood tavern and grill', position: [-87.789647, 42.736979], icon: 'pub'},
+      {name: 'Olde MKE Pub', address: '2328 Douglas Ave', description: 'Neighborhood pub on Douglas Avenue', position: [-87.798351, 42.750181], icon: 'pub'},
       {name: 'Ron’s Sports Bar', address: '3422 Douglas Ave', description: 'North Side sports bar', position: [-87.801822, 42.761613], icon: 'pub'},
       {name: 'Buca’s Bar & Grill', address: '4234 Douglas Ave', description: 'Local bar and grill with pub food', position: [-87.803990, 42.773487], icon: 'pub'}
     ]
