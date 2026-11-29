@@ -82,3 +82,16 @@ videoQueue.addEventListener('click', event => {
   storyPlayer.src = 'https://www.youtube-nocookie.com/embed/' + id;
   storyWatch.href = 'https://www.youtube.com/watch?v=' + id;
 });
+
+const topMenu = document.getElementById('top-menu');
+document.addEventListener('click', event => {
+  if (!topMenu.open) return;
+  if (!topMenu.contains(event.target) || event.target.closest('.nav-menu-links a')) {
+    topMenu.open = false;
+  }
+});
+topMenu.addEventListener('keydown', event => {
+  if (event.key !== 'Escape' || !topMenu.open) return;
+  topMenu.open = false;
+  topMenu.querySelector('summary').focus();
+});
