@@ -193,3 +193,5 @@
     pointer-events: none;
   }
 }
+
+.shore-caption p { margin-top: .12rem; font-size: .8rem; line-height: 1.35; }

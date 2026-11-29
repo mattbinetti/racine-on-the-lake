@@ -3,10 +3,10 @@ const maps = {
     center: [-78, 329],
     color: '#644575',
     places: [
-      {name: 'Racine Art Museum', address: '441 Main St', position: [-87.7838, 42.7284], offset: [22, -13], icon: 'art'},
-      {name: 'Sixth Street Theatre', address: '318 Sixth St', position: [-87.785, 42.7264], offset: [-17, 17], icon: 'stage'},
-      {name: 'Racine Theatre Guild', address: '2519 Northwestern Ave', position: [-87.81334, 42.74166], offset: [-15, -16], icon: 'stage'},
-      {name: 'Wustum Museum of Fine Arts', address: '2519 Northwestern Ave', position: [-87.8125611, 42.7414848], offset: [15, 16], icon: 'art', directions: 'https://maps.app.goo.gl/gUH1Rv5rDXP5uPW67'}
+      {name: 'Racine Art Museum', address: '441 Main St', description: 'Contemporary craft museum', position: [-87.7838, 42.7284], offset: [22, -13], icon: 'art'},
+      {name: 'Sixth Street Theatre', address: '318 Sixth St', description: 'Downtown home of Over Our Head Players', position: [-87.785, 42.7264], offset: [-17, 17], icon: 'stage'},
+      {name: 'Racine Theatre Guild', address: '2519 Northwestern Ave', description: 'Community theater for plays and musicals', position: [-87.81334, 42.74166], offset: [-15, -16], icon: 'stage'},
+      {name: 'Wustum Museum of Fine Arts', address: '2519 Northwestern Ave', description: 'Art exhibitions and hands-on classes', position: [-87.8125611, 42.7414848], offset: [15, 16], icon: 'art', directions: 'https://maps.app.goo.gl/gUH1Rv5rDXP5uPW67'}
     ]
   },
   landmarks: {
@@ -14,24 +14,24 @@ const maps = {
     height: 460,
     color: '#115777',
     places: [
-      {name: 'Wind Point Lighthouse', address: '4725 Lighthouse Dr', city: 'Wind Point', position: [-87.7599, 42.781], icon: 'light'},
-      {name: 'Frank Lloyd Wright · SC Johnson', address: '1525 Howe St', position: [-87.79127, 42.71389], icon: 'building'},
-      {name: 'Racine Harbor · Reefpoint Marina', address: '2 Christopher Columbus Causeway', position: [-87.7749, 42.7319], offset: [30, -13], icon: 'anchor'},
-      {name: 'Festival Hall', address: '5 Fifth St', position: [-87.78036, 42.72843], offset: [-23, -6], icon: 'stage'},
-      {name: 'Samuel Myers Park', address: '1 Eleventh St', position: [-87.7805, 42.7183], offset: [15, 0], icon: 'park'},
-      {name: 'Racine Zoo', address: '2131 N Main St', position: [-87.78333, 42.74987], offset: [-12, 0], icon: 'paw'},
-      {name: 'North Beach', address: '100 Kewaunee St', position: [-87.78098, 42.74267], offset: [25, 0], icon: 'wave'}
+      {name: 'Wind Point Lighthouse', address: '4725 Lighthouse Dr', description: 'Historic lighthouse overlooking Lake Michigan', city: 'Wind Point', position: [-87.7599, 42.781], icon: 'light'},
+      {name: 'Frank Lloyd Wright · SC Johnson', address: '1525 Howe St', description: 'Wright-designed headquarters and research tower', position: [-87.79127, 42.71389], icon: 'building'},
+      {name: 'Racine Harbor · Reefpoint Marina', address: '2 Christopher Columbus Causeway', description: 'Lakefront marina at the Root River mouth', position: [-87.7749, 42.7319], offset: [30, -13], icon: 'anchor'},
+      {name: 'Festival Hall', address: '5 Fifth St', description: 'Waterfront venue for festivals and events', position: [-87.78036, 42.72843], offset: [-23, -6], icon: 'stage'},
+      {name: 'Samuel Myers Park', address: '1 Eleventh St', description: 'Lakeshore park with a beach and kayak launch', position: [-87.7805, 42.7183], offset: [15, 0], icon: 'park'},
+      {name: 'Racine Zoo', address: '2131 N Main St', description: 'Lakefront zoo and wildlife park', position: [-87.78333, 42.74987], offset: [-12, 0], icon: 'paw'},
+      {name: 'North Beach', address: '100 Kewaunee St', description: 'Sandy Lake Michigan beach with volleyball courts', position: [-87.78098, 42.74267], offset: [25, 0], icon: 'wave'}
     ]
   },
   tacos: {
     center: [-78, 407],
     color: '#a24427',
     places: [
-      {name: 'La Mexicana', address: '1336 State St', position: [-87.796732, 42.731629]},
-      {name: 'Taqueria Arandas', address: '1501 Prospect St', position: [-87.798772, 42.734159], offset: [19, -10]},
-      {name: 'Taqueria Gran Morelos', address: '1141 N Memorial Dr', position: [-87.800116, 42.735052], offset: [-21, -12]},
-      {name: 'La Tapatía', address: '1951 Mead St', position: [-87.792475, 42.706805]},
-      {name: 'La Esquina Cantina', address: '2005 Taylor Ave', position: [-87.810080, 42.705374]}
+      {name: 'La Mexicana', address: '1336 State St', description: 'Mexican grocery and restaurant serving tacos', position: [-87.796732, 42.731629]},
+      {name: 'Taqueria Arandas', address: '1501 Prospect St', description: 'Taqueria serving pastor, asada, and more', position: [-87.798772, 42.734159], offset: [19, -10]},
+      {name: 'Taqueria Gran Morelos', address: '1141 N Memorial Dr', description: 'Taqueria with soft and crunchy tacos', position: [-87.800116, 42.735052], offset: [-21, -12]},
+      {name: 'La Tapatía', address: '1951 Mead St', description: 'Neighborhood spot for tacos and tamales', position: [-87.792475, 42.706805]},
+      {name: 'La Esquina Cantina', address: '2005 Taylor Ave', description: 'Mexican cantina with tacos and drinks', position: [-87.810080, 42.705374]}
     ]
   }
 };
@@ -88,7 +88,7 @@ function select(index) {
     container.querySelectorAll('button').forEach((button, i) =>
       button.setAttribute('aria-pressed', String(i === index)));
   }
-  caption.innerHTML = `<span class="shore-caption-glyph" style="--pin:${color}">${icon(place.icon || 'taco')}</span><div><strong>${place.name}</strong><span>${address}</span></div>`;
+  caption.innerHTML = `<span class="shore-caption-glyph" style="--pin:${color}">${icon(place.icon || 'taco')}</span><div><strong>${place.name}</strong><span>${address}</span><p>${place.description}</p></div>`;
   directions.href = place.directions || 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(address);
   directions.setAttribute('aria-label', 'Directions to ' + place.name);
 }
