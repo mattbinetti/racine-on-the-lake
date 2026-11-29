@@ -329,18 +329,13 @@ const areaPhotos = {
   outdoors: ['beach.jpg', 'Lake Michigan shoreline at North Beach']
 };
 const exploreRail = document.getElementById('place-rail');
-const exploreFilters = document.querySelector('#explore .filters');
+const exploreCategory = document.getElementById('explore-category');
 
 for (const option of mapCategory.options) {
   const category = option.value;
   if (!includedCategories.has(category)) continue;
 
-  const filter = document.createElement('button');
-  filter.type = 'button';
-  filter.dataset.filter = category;
-  filter.textContent = option.textContent;
-  filter.setAttribute('aria-pressed', String(!exploreFilters.childElementCount));
-  exploreFilters.append(filter);
+  exploreCategory.add(option.cloneNode(true));
 
   const {places} = maps[category];
   for (const [index, place] of places.entries()) {

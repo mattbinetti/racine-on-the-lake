@@ -6,9 +6,9 @@
 }
 .map-section .map-heading { align-items: center; flex-wrap: nowrap; }
 .map-canvas { min-width: 0; color: #15282f; }
-#map-category {
+.category-picker {
   appearance: none;
-  width: min(64%, 220px);
+  width: min(100%, 220px);
   min-width: 0;
   min-height: 44px;
   padding: 7px 29px 7px 12px;
@@ -22,6 +22,7 @@
   font-weight: 700;
   cursor: pointer;
 }
+#map-category { max-width: 64%; }
 .shore-viewport {
   position: relative;
   height: clamp(390px, 35vw, 510px);
@@ -162,7 +163,7 @@
 .map-stops button:hover { background: #f0f2eb; }
 .map-stops button[aria-pressed="true"] { background: #eaf1ed; }
 .map-stops button[aria-pressed="true"] .shore-stop-icon { background: var(--pin); color: white; }
-#map-category:focus-visible, .shore-pin:focus-visible, .map-stops button:focus-visible {
+.category-picker:focus-visible, .shore-pin:focus-visible, .map-stops button:focus-visible {
   outline: 2px solid #174b78;
   outline-offset: 1px;
 }
