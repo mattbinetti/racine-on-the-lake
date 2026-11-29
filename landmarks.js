@@ -27,9 +27,10 @@ const maps = {
     ]
   },
   outdoors: {
-    center: [-222, 294],
-    height: 320,
-    minWidth: 535,
+    center: [-232, 411],
+    height: 570,
+    minWidth: 640,
+    regional: true,
     color: '#366353',
     places: [
       {name: 'Samuel Myers Park', address: '1 Eleventh St', description: 'Restored coastal wetlands, dunes, and a public beach', position: [-87.7805, 42.7183], offset: [15, 0], icon: 'park'},
@@ -39,9 +40,23 @@ const maps = {
       {name: 'Root River Steelhead Facility', address: '2200 Domanik Dr', description: 'Seasonal steelhead and salmon viewing in Lincoln Park', position: [-87.813195, 42.732159], offset: [-20, 1], icon: 'fish'},
       {name: 'Island Park', address: '1700 Liberty St', description: 'Riverside park on the Root River Pathway', position: [-87.8039966, 42.7299913], offset: [3, -13], icon: 'park'},
       {name: 'Pike River Pathway — Old Spring Street Trailhead', address: '7329 Old Spring St', city: 'Mount Pleasant', description: 'Parking and access to the Pike River walking and biking path', position: [-87.872562, 42.737401], icon: 'park'},
-      {name: 'Campus Park', address: '8500 Campus Dr', city: 'Mount Pleasant', description: 'Splash pad, playground, and walking trails', position: [-87.8893609, 42.7247243], icon: 'park'},
+      {name: 'Campus Park', address: '8500 Campus Dr', city: 'Mount Pleasant', description: 'Splash pad, playground, and walking trails', position: [-87.8893609, 42.7247243], offset: [-20, 11], icon: 'park'},
       {name: 'Root River Kayak Launch', address: '1301 W Sixth St', description: 'Canoe and kayak access at Sixth Street Park South', position: [-87.797735, 42.725924], offset: [4, 14], icon: 'paddle'},
+      {name: 'Smolenski Park', address: '442 S Stuart Rd', city: 'Mount Pleasant', description: 'Walking trails through woods and wetlands, plus a playground', position: [-87.8805758, 42.7288779], offset: [18, 9], icon: 'park'},
+      {name: 'Sanders Park', address: '4809 Wood Rd', description: 'Wooded hiking trails, picnic areas, and a playground', position: [-87.845524, 42.676518], icon: 'park'},
       {name: 'Pershing Skate Park', address: '800 Pershing Park Dr', description: 'Ramps and a street course for skating and BMX', position: [-87.778886, 42.724486], icon: 'skate'}
+    ]
+  },
+  campgrounds: {
+    center: [-264, 211],
+    height: 1020,
+    minWidth: 640,
+    regional: true,
+    color: '#52643e',
+    places: [
+      {name: 'Sanders Campground', address: '4809 Wood Rd', description: 'Quiet campsites for tents and small RVs', position: [-87.845524, 42.676518], icon: 'tent'},
+      {name: 'Yogi Bear’s Jellystone Park', address: '8425 State Road 38', city: 'Caledonia', description: 'Family camping with cabins, RV sites, and tent sites', position: [-87.9109994, 42.83599919], icon: 'tent'},
+      {name: 'Cliffside Park Campground', address: '7320 Michna Rd', city: 'Caledonia', description: 'Tent and RV sites with hookups and trails to Lake Michigan', position: [-87.819557, 42.82084], icon: 'tent'}
     ]
   },
   downtownBars: {
@@ -164,6 +179,7 @@ const glyphs = {
   building: 'M3 20h18M5 20V9h14v11M3 9h18M7 9V5h10v4m-9 4h2m4 0h2m-8 4h2m4 0h2',
   anchor: 'M12 7v14m-4-9h8M4 14c0 4 4 7 8 7s8-3 8-7M14 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z',
   fish: 'M15 12c-3-4-7-4-11 0 4 4 8 4 11 0l5-4v8l-5-4ZM8 12h.01',
+  tent: 'M2 20h20M4 20 12 4l8 16M9 20l3-7 3 7M10.5 7l4-3',
   park: 'M12 21v-5m-6 0 6-13 6 13Z',
   paw: 'M8 13c-2 2-4 4-3 6s4 1 7 0c3 1 6 2 7 0s-1-4-3-6c-2-2-6-2-8 0ZM4 8h.01m5-3h.01m6 0h.01m5 3h.01',
   wave: 'M2 9c3 0 3-3 5-3s3 3 5 3 3-3 5-3 3 3 5 3M2 16c3 0 3-3 5-3s3 3 5 3 3-3 5-3 3 3 5 3',
@@ -240,8 +256,11 @@ function showMap(next) {
   });
   const leaders = projected.map(({x, y, px, py}) => x === px && y === py ? '' :
     `<path d="M${x} ${y} L${px} ${py}"/><circle cx="${x}" cy="${y}" r="2"/>`).join('');
+  const geography = maps[mode].regional
+    ? '<image href="assets/shore-geography-regional.svg" x="-1240" y="-452.9" width="2299.3" height="1297.2"/>'
+    : '<image href="assets/shore-geography.svg" x="-747.3" y="-22.4" width="1494.5" height="564.7"/>';
   shore.innerHTML = `<svg class="shore-geography" aria-hidden="true">
-    <image href="assets/shore-geography.svg" x="-747.3" y="-22.4" width="1494.5" height="564.7"/>
+    ${geography}
     <g class="shore-water-label"><text x="72" y="420" transform="rotate(-69 72 420)">Lake Michigan</text></g>
     <g class="shore-place-label"><text x="-102" y="373">RACINE</text></g>
     <g class="shore-leaders">${leaders}</g>
@@ -282,7 +301,7 @@ toolbar.addEventListener('click', event => {
 showMap(mode);
 new ResizeObserver(layoutChart).observe(viewport);
 
-const includedCategories = new Set(['arts', 'coffee', 'gifts', 'hotels', 'kringle', 'landmarks', 'outdoors']);
+const includedCategories = new Set(['arts', 'campgrounds', 'coffee', 'gifts', 'hotels', 'kringle', 'landmarks', 'outdoors']);
 const explorePhotos = {
   'Hye Ground Cafe': ['explore-hye.jpg', 'Inside Hye Ground Cafe in downtown Racine'],
   'Divino Gelato Cafe': ['explore-divino.jpg', 'Gelato case at Divino Gelato Cafe'],
@@ -306,6 +325,7 @@ const explorePhotos = {
 };
 const downtownPhoto = ['town.jpg', 'Main Street in downtown Racine'];
 const areaPhotos = {
+  campgrounds: ['beach.jpg', 'Lake Michigan shoreline at North Beach'],
   coffee: downtownPhoto,
   gifts: downtownPhoto,
   kringle: ['food.jpg', 'Racine-style Danish kringle'],
