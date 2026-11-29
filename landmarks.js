@@ -5,7 +5,8 @@ const maps = {
     places: [
       {name: 'Racine Art Museum', address: '441 Main St', position: [-87.7838, 42.7284], offset: [22, -13], icon: 'art'},
       {name: 'Sixth Street Theatre', address: '318 Sixth St', position: [-87.785, 42.7264], offset: [-17, 17], icon: 'stage'},
-      {name: 'Racine Theatre Guild', address: '2519 Northwestern Ave', position: [-87.81334, 42.74166], icon: 'stage'}
+      {name: 'Racine Theatre Guild', address: '2519 Northwestern Ave', position: [-87.81334, 42.74166], offset: [-15, -16], icon: 'stage'},
+      {name: 'Wustum Museum of Fine Arts', address: '2519 Northwestern Ave', position: [-87.8125611, 42.7414848], offset: [15, 16], icon: 'art', directions: 'https://maps.app.goo.gl/gUH1Rv5rDXP5uPW67'}
     ]
   },
   tacos: {
@@ -68,7 +69,7 @@ function select(index) {
       button.setAttribute('aria-pressed', String(i === index)));
   }
   caption.innerHTML = `<span class="shore-caption-glyph" style="--pin:${color}">${icon(place.icon || 'taco')}</span><div><strong>${place.name}</strong><span>${address}</span></div>`;
-  directions.href = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(address);
+  directions.href = place.directions || 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(address);
   directions.setAttribute('aria-label', 'Directions to ' + place.name);
 }
 
