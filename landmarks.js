@@ -322,7 +322,7 @@ const explorePhotos = {
   'Hotel Verdant': ['stay-verdant.jpg', 'Lobby at Hotel Verdant'],
   'DoubleTree Racine Harbourwalk': ['stay-hilton.jpg', 'DoubleTree Racine Harbourwalk behind boats in the marina'],
   'Racine Harbor · Reefpoint Marina': ['hero-lookout-hd.webp', 'Reefpoint Marina from Harbor Park'],
-  'Frank Lloyd Wright · SC Johnson': ['wright.jpg', 'Frank Lloyd Wright’s Johnson Wax Headquarters'],
+  'Frank Lloyd Wright · SC Johnson': ['hero-wright-hd.webp', 'Frank Lloyd Wright’s Johnson Wax Headquarters'],
   'North Beach': ['beach.jpg', 'A stroll along North Beach'],
   'Wind Point Lighthouse': ['light.jpg', 'Aerial view of Wind Point Lighthouse'],
   "Festival Hall": ["explore-festival.jpg", "Festival Hall exterior"],

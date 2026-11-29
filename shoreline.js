@@ -10,12 +10,12 @@ const featuredViews = {
     position: '54%', mobilePosition: '57%'
   },
   wright: {
-    image: 'wright.jpg', lines: ['Johnson Wax', 'Headquarters'], location: 'Racine, Wisconsin',
+    image: 'hero-wright-hd.webp', lines: ['Johnson Wax', 'Headquarters'], location: 'Racine, Wisconsin',
     alt: 'Frank Lloyd Wright’s brick administration building and banded research tower at SC Johnson',
     position: '50%', mobilePosition: '13%'
   },
   bakery: {
-    image: 'hero-bakery-wide.jpg', lines: ['O&H Danish', 'Bakery'], location: 'Highway 20 · Mount Pleasant',
+    image: 'hero-bakery-hd.webp', lines: ['O&H Danish', 'Bakery'], location: 'Highway 20 · Mount Pleasant',
     alt: 'Wide view of the bakery displays and café inside O&H Danish Bakery’s Washington Avenue store',
     position: '50%', mobilePosition: '46%'
   },
