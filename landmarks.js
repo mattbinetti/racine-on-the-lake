@@ -202,7 +202,7 @@ function icon(type) {
 const canvas = document.getElementById('landmarks-map');
 const list = document.getElementById('map-stops');
 const directions = document.getElementById('map-directions');
-const toolbar = canvas.querySelector('.shore-mode');
+const mapCategory = document.getElementById('map-category');
 const viewport = canvas.querySelector('.shore-viewport');
 const shore = canvas.querySelector('.shore-chart');
 const caption = canvas.querySelector('.shore-caption');
@@ -247,8 +247,7 @@ function select(index) {
 function showMap(next) {
   mode = next;
   const {places, color} = maps[mode];
-  toolbar.querySelectorAll('button').forEach(button =>
-    button.setAttribute('aria-pressed', String(button.dataset.mode === mode)));
+  mapCategory.value = mode;
   const projected = places.map(({position: [lng, lat], offset: [dx, dy] = [0, 0]}) => {
     const x = (lng + 87.778) * longitudeScale;
     const y = (42.794 - lat) * scale;
@@ -294,10 +293,7 @@ function showMap(next) {
   select(selections[mode] ?? 0);
 }
 
-toolbar.addEventListener('click', event => {
-  const button = event.target.closest('button[data-mode]');
-  if (button && button.dataset.mode !== mode) showMap(button.dataset.mode);
-});
+mapCategory.addEventListener('change', () => showMap(mapCategory.value));
 showMap(mode);
 new ResizeObserver(layoutChart).observe(viewport);
 
@@ -335,14 +331,14 @@ const areaPhotos = {
 const exploreRail = document.getElementById('place-rail');
 const exploreFilters = document.querySelector('#explore .filters');
 
-for (const tab of toolbar.querySelectorAll('button[data-mode]')) {
-  const category = tab.dataset.mode;
+for (const option of mapCategory.options) {
+  const category = option.value;
   if (!includedCategories.has(category)) continue;
 
   const filter = document.createElement('button');
   filter.type = 'button';
   filter.dataset.filter = category;
-  filter.textContent = tab.textContent;
+  filter.textContent = option.textContent;
   filter.setAttribute('aria-pressed', String(!exploreFilters.childElementCount));
   exploreFilters.append(filter);
 

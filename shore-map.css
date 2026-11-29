@@ -8,31 +8,32 @@
 .map-canvas { min-width: 0; color: #15282f; }
 .shore-mode {
   display: flex;
-  flex-wrap: wrap;
-  max-width: 100%;
-  gap: 3px;
-  width: fit-content;
-  padding: 3px;
+  align-items: center;
+  gap: 12px;
   margin-bottom: 12px;
-  border: 1px solid #cdd3cf;
-  border-radius: 8px;
-  background: #eeefe9;
 }
-.shore-mode button {
-  appearance: none;
-  border: 0;
-  border-radius: 5px;
-  min-height: 37px;
-  padding: 7px 15px;
-  font: inherit;
+.shore-mode label {
+  flex: none;
   font-size: .8rem;
   font-weight: 700;
   color: #374b52;
-  background: transparent;
+}
+.shore-mode select {
+  appearance: none;
+  width: min(100%, 220px);
+  min-width: 0;
+  min-height: 44px;
+  padding: 7px 29px 7px 12px;
+  border: 1px solid #cdd3cf;
+  border-radius: 8px;
+  background: linear-gradient(45deg, transparent 50%, currentColor 50%) right 18px center / 5px 5px no-repeat,
+    linear-gradient(135deg, currentColor 50%, transparent 50%) right 13px center / 5px 5px no-repeat #eeefe9;
+  color: #192b36;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 700;
   cursor: pointer;
 }
-.shore-mode button[aria-pressed="true"] { background: #192b36; color: #fff; }
-.shore-mode button[aria-pressed="false"]:hover { background: #dfe4de; }
 .shore-viewport {
   position: relative;
   height: clamp(390px, 35vw, 510px);
@@ -173,7 +174,7 @@
 .map-stops button:hover { background: #f0f2eb; }
 .map-stops button[aria-pressed="true"] { background: #eaf1ed; }
 .map-stops button[aria-pressed="true"] .shore-stop-icon { background: var(--pin); color: white; }
-.shore-mode button:focus-visible, .shore-pin:focus-visible, .map-stops button:focus-visible {
+.shore-mode select:focus-visible, .shore-pin:focus-visible, .map-stops button:focus-visible {
   outline: 2px solid #174b78;
   outline-offset: 1px;
 }
