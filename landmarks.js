@@ -22,6 +22,7 @@ const maps = {
       {name: 'Frank Lloyd Wright · SC Johnson', address: '1525 Howe St', description: 'Wright-designed headquarters and research tower', position: [-87.79127, 42.71389], icon: 'building'},
       {name: 'Racine Harbor · Reefpoint Marina', address: '2 Christopher Columbus Causeway', description: 'Lakefront marina at the Root River mouth', position: [-87.7749, 42.7319], offset: [30, -13], icon: 'anchor'},
       {name: 'Festival Hall', address: '5 Fifth St', description: 'Waterfront venue for festivals and events', position: [-87.78036, 42.72843], offset: [-23, -6], icon: 'stage'},
+      {name: 'Racine Heritage Museum', address: '701 Main St', description: 'Local history exhibits in a former Carnegie library', position: [-87.782511, 42.725907], offset: [13, 17], icon: 'building'},
       {name: 'Racine Zoo', address: '2131 N Main St', description: 'Lakefront zoo and wildlife park', position: [-87.78333, 42.74987], offset: [-12, 0], icon: 'paw'}
     ]
   },
