@@ -80,8 +80,8 @@ const maps = {
     ]
   },
   regionalFood: {
-    center: [-89, 375],
-    height: 350,
+    center: [-89, 368],
+    height: 336,
     minWidth: 245,
     color: '#8b4828',
     places: [
@@ -119,7 +119,9 @@ const maps = {
       {name: 'Bendtsen’s Bakery', address: '3200 Washington Ave', description: 'Hand-formed Danish kringle since 1934', position: [-87.817448, 42.718761], icon: 'kringle'},
       {name: 'Racine Danish Kringles', address: '2529 Golf Ave', description: 'Kringle available at the bakery', position: [-87.816649, 42.751858], icon: 'kringle'},
       {name: 'O&H Danish Bakery · Douglas Avenue', address: '4917 Douglas Ave', description: 'North Side bakery for kringle and pastries', position: [-87.808258, 42.783048], icon: 'kringle'},
-      {name: 'O&H Danish Bakery · Durand Avenue', address: '4006 Durand Ave', description: 'South Side bakery with kringle and a café', position: [-87.827322, 42.696918], icon: 'kringle'}
+      {name: 'O&H Danish Bakery · Durand Avenue', address: '4006 Durand Ave', description: 'South Side bakery with kringle and a café', position: [-87.827322, 42.696918], icon: 'kringle'},
+      {name: 'Main Street Bakery', address: '328 Main St', description: 'Downtown bakery for pastries and sweets', position: [-87.783529, 42.730234], offset: [1, 30], icon: 'kringle'},
+      {name: 'Busias XOXO', address: '210 Third St', description: 'Polish bakery for paczki and kolaczki', position: [-87.783698, 42.730679], offset: [-15, -34], icon: 'kringle'}
     ]
   },
   gifts: {
