@@ -198,7 +198,18 @@
 .event-series h3 { margin-top: .3rem; }
 .practical .event-meta { font-weight: 700; }
 .event-list h3, .event-list p { overflow-wrap: anywhere; }
-.stay-grid article { border-top: 1px solid var(--line); padding: 1rem 0 1.1rem; }
+.stay-grid {
+  display: flex;
+  gap: .9rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+}
+.stay-grid article { flex: 0 0 86%; min-width: 0; scroll-snap-align: start; padding-bottom: 1rem; }
+.stay-grid img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: .9rem; }
+.stay-controls { display: flex; justify-content: flex-end; gap: .35rem; margin-bottom: .65rem; }
+.stay-controls button { background: transparent; border: 1px solid var(--line); border-radius: 50%; width: 44px; height: 44px; font-size: 1.5rem; }
+.stay-controls button:disabled { opacity: .4; cursor: default; }
 .stay-grid .place-type { margin: 0 0 .32rem; }
 
 @media (max-width: 760px) {

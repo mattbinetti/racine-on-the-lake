@@ -9,10 +9,10 @@
 <title>Racine on the Lake</title>
 <link rel="preload" href="assets/body.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=efcead815905">
-<link rel="stylesheet" href="guide.css?v=6277e523450d">
+<link rel="stylesheet" href="guide.css?v=a904aab2644a">
 <link rel="stylesheet" href="shore-map.css?v=403212a7b1b0">
 <script defer src="shoreline.js?v=6394504cc8fd"></script>
-<script defer src="site.js?v=a33a152d536c"></script>
+<script defer src="site.js?v=5e48dfe9176e"></script>
 <script type="module" src="landmarks.js?v=bd26ea2666c4"></script>
 </head>
 <body>
@@ -210,10 +210,14 @@
       </ul></details>
     </section>
     <section id="stay" aria-labelledby="stay-title"><h2 id="stay-title">Stay near the lake</h2>
-      <div class="stay-grid">
-        <article><p class="place-type">Marina hotel</p><h3><a class="external" href="https://www.hilton.com/en/hotels/racgldt-doubletree-racine-harbourwalk/">DoubleTree Racine Harbourwalk</a></h3><p>223 Gaslight Circle, on the marina</p></article>
-        <article><p class="place-type">Downtown hotel</p><h3><a class="external" href="https://www.hotelverdant.com/">Hotel Verdant</a></h3><p>500 Main Street, on Monument Square</p></article>
-        <article><p class="place-type">Vacation rentals</p><h3><a class="external" href="https://www.airbnb.com/racine-wi/stays/waterfront">Waterfront Airbnbs</a></h3><p>Homes and apartments near the water in Racine.</p></article>
+      <div class="stay-controls" role="group" aria-label="Browse stays" hidden>
+        <button type="button" data-stay-step="-1" aria-controls="stay-rail" aria-label="Previous stay">‹</button>
+        <button type="button" data-stay-step="1" aria-controls="stay-rail" aria-label="Next stay">›</button>
+      </div>
+      <div id="stay-rail" class="stay-grid" role="region" aria-label="Places to stay" tabindex="0">
+        <article><img src="assets/stay-hilton.jpg" alt="DoubleTree Racine Harbourwalk behind boats in the marina" loading="lazy"><p class="place-type">Marina hotel</p><h3><a class="external" href="https://www.hilton.com/en/hotels/racgldt-doubletree-racine-harbourwalk/">DoubleTree Racine Harbourwalk</a></h3><p>223 Gaslight Circle, on the marina</p></article>
+        <article><img src="assets/stay-verdant.jpg" alt="Lobby fireplace at Hotel Verdant" loading="lazy"><p class="place-type">Downtown hotel</p><h3><a class="external" href="https://www.hotelverdant.com/">Hotel Verdant</a></h3><p>500 Main Street, on Monument Square</p></article>
+        <article><img src="assets/hero.jpg" alt="Racine Harbor shoreline and breakwater on Lake Michigan" loading="lazy"><p class="place-type">Vacation rentals</p><h3><a class="external" href="https://www.airbnb.com/racine-wi/stays/waterfront">Waterfront Airbnbs</a></h3><p>Homes and apartments near the water in Racine. Photo shows Racine Harbor.</p></article>
       </div>
     </section>
   </div>

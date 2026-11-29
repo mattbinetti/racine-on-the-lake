@@ -44,3 +44,22 @@ rail.addEventListener('keydown', event => {
 rail.addEventListener('scroll', updateControls, {passive: true});
 new ResizeObserver(updateControls).observe(rail);
 updateControls();
+
+const stayRail = document.getElementById('stay-rail');
+const stayControls = document.querySelector('.stay-controls');
+const [stayPrevious, stayNext] = stayControls.querySelectorAll('button');
+function updateStayControls() {
+  stayPrevious.disabled = stayRail.scrollLeft <= 2;
+  stayNext.disabled = stayRail.scrollWidth - stayRail.clientWidth - stayRail.scrollLeft <= 2;
+}
+stayControls.addEventListener('click', event => {
+  const button = event.target.closest('[data-stay-step]');
+  if (!button) return;
+  const card = stayRail.querySelector('article');
+  const distance = card.offsetWidth + parseFloat(getComputedStyle(stayRail).columnGap);
+  stayRail.scrollBy({left: Number(button.dataset.stayStep) * distance, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+});
+stayRail.addEventListener('scroll', updateStayControls, {passive: true});
+new ResizeObserver(updateStayControls).observe(stayRail);
+stayControls.hidden = false;
+updateStayControls();
