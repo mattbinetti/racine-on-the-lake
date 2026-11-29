@@ -10,10 +10,10 @@
 <link rel="preload" href="assets/body.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=efcead815905">
 <link rel="stylesheet" href="guide.css?v=30ca8aca99b0">
-<link rel="stylesheet" href="shore-map.css?v=f1e8bb53e8ae">
+<link rel="stylesheet" href="shore-map.css?v=5452ac4270af">
 <script defer src="shoreline.js?v=40fd5e890659"></script>
 <script defer src="site.js?v=f7d6f759b89e"></script>
-<script type="module" src="landmarks.js?v=9bb174a2587b"></script>
+<script type="module" src="landmarks.js?v=4ecf4ac5c542"></script>
 </head>
 <body>
 <a class="skip" href="#explore">Skip to explore</a>
@@ -61,29 +61,23 @@
   <section id="map" class="shell section map-section">
     <div class="section-head map-heading">
       <h2>Maps</h2>
-      <div class="rail-controls" id="map-controls" role="group" aria-label="Browse map categories">
-        <button type="button" aria-label="Previous map category" aria-controls="landmarks-map" disabled><span class="rail-arrow previous" aria-hidden="true"></span></button>
-        <button type="button" aria-label="Next map category" aria-controls="landmarks-map"><span class="rail-arrow" aria-hidden="true"></span></button>
-      </div>
+      <select id="map-category" aria-label="Map category">
+        <option value="arts">Arts</option>
+        <option value="campgrounds">Campgrounds</option>
+        <option value="coffee">Coffee Shops</option>
+        <option value="douglasBars">Douglas Ave Bars</option>
+        <option value="downtownBars">Downtown Bars</option>
+        <option value="downtownFood">Downtown Food</option>
+        <option value="gifts">Gifts</option>
+        <option value="hotels">Hotels</option>
+        <option value="kringle">Kringle / Bakeries</option>
+        <option value="landmarks">Landmarks</option>
+        <option value="outdoors">Outdoors</option>
+        <option value="regionalFood">Regional Food</option>
+      </select>
     </div>
     <div class="map-layout">
       <div id="landmarks-map" class="map-canvas" aria-label="Illustrated maps of Racine">
-        <div class="shore-mode">
-          <select id="map-category" aria-label="Map category">
-            <option value="arts">Arts</option>
-            <option value="campgrounds">Campgrounds</option>
-            <option value="coffee">Coffee Shops</option>
-            <option value="douglasBars">Douglas Ave Bars</option>
-            <option value="downtownBars">Downtown Bars</option>
-            <option value="downtownFood">Downtown Food</option>
-            <option value="gifts">Gifts</option>
-            <option value="hotels">Hotels</option>
-            <option value="kringle">Kringle / Bakeries</option>
-            <option value="landmarks">Landmarks</option>
-            <option value="outdoors">Outdoors</option>
-            <option value="regionalFood">Regional Food</option>
-          </select>
-        </div>
         <div class="shore-viewport"><div class="shore-chart"></div></div>
         <div class="shore-selection">
           <div class="shore-caption" aria-live="polite"></div>

@@ -4,23 +4,11 @@
   align-items: stretch;
   gap: clamp(20px, 3.5vw, 58px);
 }
-.map-section .map-heading { align-items: center; }
+.map-section .map-heading { align-items: center; flex-wrap: nowrap; }
 .map-canvas { min-width: 0; color: #15282f; }
-.shore-mode {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 12px;
-}
-.shore-mode label {
-  flex: none;
-  font-size: .8rem;
-  font-weight: 700;
-  color: #374b52;
-}
-.shore-mode select {
+#map-category {
   appearance: none;
-  width: min(100%, 220px);
+  width: min(64%, 220px);
   min-width: 0;
   min-height: 44px;
   padding: 7px 29px 7px 12px;
@@ -174,7 +162,7 @@
 .map-stops button:hover { background: #f0f2eb; }
 .map-stops button[aria-pressed="true"] { background: #eaf1ed; }
 .map-stops button[aria-pressed="true"] .shore-stop-icon { background: var(--pin); color: white; }
-.shore-mode select:focus-visible, .shore-pin:focus-visible, .map-stops button:focus-visible {
+#map-category:focus-visible, .shore-pin:focus-visible, .map-stops button:focus-visible {
   outline: 2px solid #174b78;
   outline-offset: 1px;
 }
