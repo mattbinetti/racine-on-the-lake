@@ -7,7 +7,8 @@ const maps = {
       {name: 'Sixth Street Theatre', address: '318 Sixth St', description: 'Downtown home of Over Our Head Players', position: [-87.785, 42.7264], offset: [-17, 17], icon: 'stage'},
       {name: 'Racine Theatre Guild', address: '2519 Northwestern Ave', description: 'Community theater for plays and musicals', position: [-87.81334, 42.74166], offset: [-15, -16], icon: 'stage'},
       {name: 'Wustum Museum of Fine Arts', address: '2519 Northwestern Ave', description: 'Art exhibitions and hands-on classes', position: [-87.8125611, 42.7414848], offset: [15, 16], icon: 'art'},
-      {name: 'Hot Shop Glass', address: '239 Wisconsin Ave', description: 'Glassblowing studio and gallery', position: [-87.784735, 42.731226], offset: [-24, -25], icon: 'art'}
+      {name: 'Hot Shop Glass', address: '239 Wisconsin Ave', description: 'Glassblowing studio and gallery', position: [-87.784735, 42.731226], offset: [-24, -25], icon: 'art'},
+      {name: 'Stitched Quilt Shop', address: '505 Sixth St', description: 'Quilting fabrics, patterns, and classes', position: [-87.786211, 42.726451], offset: [-60, 27], icon: 'art'}
     ]
   },
   landmarks: {
@@ -62,7 +63,8 @@ const maps = {
       {name: 'Wells Brothers', address: '2148 Mead St', description: 'Thin-crust pizza since 1921', position: [-87.792589, 42.703586], icon: 'food'},
       {name: 'Meli’s Breakfast & Tacos', address: '3502 Rapids Dr', description: 'All-day breakfast and street tacos', position: [-87.819388, 42.751766], offset: [0, 30], icon: 'food'},
       {name: 'Kabab & Grill', address: '1504 Washington Ave', description: 'Grilled kebabs, rice bowls, and curries', position: [-87.797877, 42.715213], offset: [-15, 14], icon: 'food'},
-      {name: 'Joey’s Yardarm', address: '920 Erie St', description: 'Nautical pub known for seafood and fish fry', position: [-87.787145, 42.732128], offset: [46, -56], icon: 'food'}
+      {name: 'Joey’s Yardarm', address: '920 Erie St', description: 'Nautical pub known for seafood and fish fry', position: [-87.787145, 42.732128], offset: [46, -56], icon: 'food'},
+      {name: 'Kouzena 220', address: '220 Sixth St', description: 'Greek gyros, souvlaki, and saganaki', position: [-87.783396, 42.726882], offset: [22, 86], icon: 'food'}
     ]
   },
   gifts: {
