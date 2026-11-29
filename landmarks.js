@@ -276,31 +276,14 @@ toolbar.addEventListener('click', event => {
 showMap(mode);
 new ResizeObserver(layoutChart).observe(viewport);
 
-const exploreDirectory = document.getElementById('explore-directory');
-for (const tab of toolbar.querySelectorAll('button[data-mode]')) {
-  const category = tab.dataset.mode;
-  const group = document.createElement('details');
-  const heading = document.createElement('summary');
-  heading.textContent = tab.textContent;
-  const places = document.createElement('ul');
-  for (const [index, place] of maps[category].places.entries()) {
-    const row = document.createElement('li');
-    const link = document.createElement('a');
-    link.href = '#map';
-    link.textContent = place.name;
-    link.setAttribute('aria-label', 'Find ' + place.name + ' on the map');
-    link.addEventListener('click', () => {
-      if (mode !== category) showMap(category);
-      select(index);
-    });
-    const address = document.createElement('span');
-    address.textContent = place.address;
-    const description = document.createElement('p');
-    description.textContent = place.description;
-    row.append(link, address, description);
-    places.append(row);
-  }
-  group.append(heading, places);
-  exploreDirectory.append(group);
-}
-exploreDirectory.parentElement.hidden = false;
+document.getElementById('place-rail').addEventListener('click', event => {
+  const link = event.target.closest('a[data-explore-map]');
+  if (!link) return;
+
+  const category = link.dataset.exploreMap;
+  const index = maps[category].places.findIndex(place => place.name === link.dataset.explorePlace);
+  if (index < 0) return;
+
+  if (mode !== category) showMap(category);
+  select(index);
+});

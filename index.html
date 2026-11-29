@@ -9,11 +9,11 @@
 <title>Racine on the Lake</title>
 <link rel="preload" href="assets/body.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=efcead815905">
-<link rel="stylesheet" href="guide.css?v=a904aab2644a">
+<link rel="stylesheet" href="guide.css?v=4ea332ecfad1">
 <link rel="stylesheet" href="shore-map.css?v=403212a7b1b0">
 <script defer src="shoreline.js?v=6394504cc8fd"></script>
 <script defer src="site.js?v=5e48dfe9176e"></script>
-<script type="module" src="landmarks.js?v=bd26ea2666c4"></script>
+<script type="module" src="landmarks.js?v=5c3a32e554e7"></script>
 </head>
 <body>
 <a class="skip" href="#explore">Skip to explore</a>
@@ -54,9 +54,11 @@
     </div>
     <div class="filters" role="group" aria-label="Filter places" hidden>
       <button type="button" aria-pressed="true" data-filter="all">All</button>
+      <button type="button" aria-pressed="false" data-filter="arts">Arts</button>
       <button type="button" aria-pressed="false" data-filter="landmarks">Landmarks</button>
       <button type="button" aria-pressed="false" data-filter="shops">Shops</button>
       <button type="button" aria-pressed="false" data-filter="food">Food</button>
+      <button type="button" aria-pressed="false" data-filter="stays">Stays</button>
     </div>
     <div class="place-rail" id="place-rail" role="region" aria-label="Featured places" tabindex="0">
       <article class="place-card" data-category="shops" data-place="town">
@@ -95,11 +97,30 @@
         <p class="place-description">Walk the lakeside grounds at Wind Point. The lighthouse lists visiting hours and dates for climbing the tower.</p>
         <div class="place-links"><a class="arrow-link external" href="https://windpointlighthouse.org/">Visiting hours</a><a class="guide-direction" href="https://www.google.com/maps/dir/?api=1&amp;destination=Wind%20Point%20Lighthouse%2C%20Racine%2C%20WI">Directions</a></div>
       </article>
-    </div>
-    <div class="explore-directory" hidden>
-      <h3>Browse by interest</h3>
-      <p>Choose a place to see its pin and get directions.</p>
-      <div id="explore-directory"></div>
+      <article class="place-card" data-category="landmarks">
+        <img src="assets/hero.jpg" alt="Aerial view of the red North Breakwater Light at Racine Harbor" loading="lazy">
+        <p class="place-type">Lakefront</p><h3>Racine Harbor</h3>
+        <p class="place-description">Walk the marina and watch boats come in where the Root River meets Lake Michigan.</p>
+        <div class="place-links"><a class="arrow-link" href="#map" data-explore-map="landmarks" data-explore-place="Racine Harbor · Reefpoint Marina">Find on the map</a></div>
+      </article>
+      <article class="place-card" data-category="arts">
+        <img src="assets/deko.jpg" alt="Historic buildings at The DeKoven Center" loading="lazy">
+        <p class="place-type">Arts</p><h3>Spectrum School of the Arts</h3>
+        <p class="place-description">Explore the art classes and community gallery in Park Hall on The DeKoven Center campus.</p>
+        <div class="place-links"><a class="arrow-link" href="#map" data-explore-map="arts" data-explore-place="Spectrum School of the Arts">Find on the map</a></div>
+      </article>
+      <article class="place-card" data-category="stays">
+        <img src="assets/stay-verdant.jpg" alt="Fireplace and seating in the Hotel Verdant lobby" loading="lazy">
+        <p class="place-type">Downtown hotel</p><h3>Hotel Verdant</h3>
+        <p class="place-description">Stay on Monument Square and head up to Eave for rooftop cocktails.</p>
+        <div class="place-links"><a class="arrow-link" href="#map" data-explore-map="hotels" data-explore-place="Hotel Verdant">Find on the map</a></div>
+      </article>
+      <article class="place-card" data-category="stays">
+        <img src="assets/stay-hilton.jpg" alt="DoubleTree Racine Harbourwalk behind boats in the marina" loading="lazy">
+        <p class="place-type">Marina hotel</p><h3>DoubleTree Racine Harbourwalk</h3>
+        <p class="place-description">Stay right by the marina on Gaslight Circle, with the harbor path on your doorstep.</p>
+        <div class="place-links"><a class="arrow-link" href="#map" data-explore-map="hotels" data-explore-place="DoubleTree Racine Harbourwalk">Find on the map</a></div>
+      </article>
     </div>
   </section>
 
