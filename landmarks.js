@@ -12,8 +12,9 @@ const maps = {
     ]
   },
   landmarks: {
-    center: [-12, 260],
+    center: [-63, 260],
     height: 460,
+    minWidth: 290,
     color: '#115777',
     places: [
       {name: 'Wind Point Lighthouse', address: '4725 Lighthouse Dr', description: 'Historic lighthouse overlooking Lake Michigan', city: 'Wind Point', position: [-87.7599, 42.781], icon: 'light'},
@@ -22,7 +23,8 @@ const maps = {
       {name: 'Festival Hall', address: '5 Fifth St', description: 'Waterfront venue for festivals and events', position: [-87.78036, 42.72843], offset: [-23, -6], icon: 'stage'},
       {name: 'Samuel Myers Park', address: '1 Eleventh St', description: 'Lakeshore park with a beach and kayak launch', position: [-87.7805, 42.7183], offset: [15, 0], icon: 'park'},
       {name: 'Racine Zoo', address: '2131 N Main St', description: 'Lakefront zoo and wildlife park', position: [-87.78333, 42.74987], offset: [-12, 0], icon: 'paw'},
-      {name: 'North Beach', address: '100 Kewaunee St', description: 'Sandy Lake Michigan beach with volleyball courts', position: [-87.78098, 42.74267], offset: [25, 0], icon: 'wave'}
+      {name: 'North Beach', address: '100 Kewaunee St', description: 'Sandy Lake Michigan beach with volleyball courts', position: [-87.78098, 42.74267], offset: [25, 0], icon: 'wave'},
+      {name: 'River Bend Nature Center', address: '3600 N Green Bay Rd', description: 'Woodland trails and paddling on the Root River', position: [-87.821761, 42.764184], icon: 'park'}
     ]
   },
   downtownBars: {
