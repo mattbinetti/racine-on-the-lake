@@ -243,10 +243,9 @@
 .shop-photo h3 { z-index: 1; align-self: end; color: #fff; padding: 1rem; }
 .explore-map-card .place-type { color: var(--ink); font-weight: 750; }
 
-.explore-map-card--icon { padding: 1.2rem; background: #e8eeeb; border-top: 3px solid var(--place-accent); }
-.explore-map-icon { display: block; color: var(--place-accent); margin-bottom: 1.1rem; }
-.explore-map-icon svg { width: 2rem; height: 2rem; display: block; }
 .explore-map-card > a { min-height: 44px; }
 
 .discovery { padding-block-end: clamp(.8rem, 1.4vw, 1.5rem); }
 .discovery + .map-section { padding-block-start: clamp(1.2rem, 2.4vw, 2.5rem); }
+
+.explore-photo-caption { display: block; margin-top: .3rem; color: var(--muted); font-size: .75rem; }

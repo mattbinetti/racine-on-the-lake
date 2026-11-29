@@ -278,6 +278,10 @@ new ResizeObserver(layoutChart).observe(viewport);
 
 const includedCategories = new Set(['arts', 'coffee', 'gifts', 'hotels', 'kringle', 'landmarks', 'outdoors']);
 const explorePhotos = {
+  'Hye Ground Cafe': ['explore-hye.jpg', 'Inside Hye Ground Cafe in downtown Racine'],
+  'Divino Gelato Cafe': ['explore-divino.jpg', 'Gelato case at Divino Gelato Cafe'],
+  'Wilson’s Coffee & Tea': ['explore-wilson.jpg', 'Inside Wilson’s Coffee & Tea'],
+  'Racine Heritage Museum': ['explore-heritage.jpg', 'Racine Heritage Museum entrance'],
   'Racine Art Museum': ['explore-ram.jpg', 'Racine Art Museum downtown'],
   'Wustum Museum of Fine Arts': ['explore-wustum.jpg', 'Racine Art Museum’s Wustum campus'],
   'Racine Theatre Guild': ['explore-theatre-guild.jpg', 'Racine Theatre Guild exterior'],
@@ -294,6 +298,14 @@ const explorePhotos = {
   'North Beach': ['beach.jpg', 'A stroll along North Beach'],
   'Wind Point Lighthouse': ['light.jpg', 'Aerial view of Wind Point Lighthouse']
 };
+const downtownPhoto = ['town.jpg', 'Main Street in downtown Racine'];
+const areaPhotos = {
+  coffee: downtownPhoto,
+  gifts: downtownPhoto,
+  kringle: ['food.jpg', 'Racine-style Danish kringle'],
+  landmarks: ['hero.jpg', 'North Breakwater Light at Racine Harbor'],
+  outdoors: ['beach.jpg', 'Lake Michigan shoreline at North Beach']
+};
 const exploreRail = document.getElementById('place-rail');
 const exploreFilters = document.querySelector('#explore .filters');
 
@@ -308,30 +320,28 @@ for (const tab of toolbar.querySelectorAll('button[data-mode]')) {
   filter.setAttribute('aria-pressed', String(!exploreFilters.childElementCount));
   exploreFilters.append(filter);
 
-  const {places, color} = maps[category];
+  const {places} = maps[category];
   for (const [index, place] of places.entries()) {
     const card = document.createElement('article');
     card.className = 'place-card explore-map-card';
     card.dataset.category = category;
-    const photo = explorePhotos[place.name];
+    const venuePhoto = explorePhotos[place.name];
+    const photo = venuePhoto ?? areaPhotos[category] ?? downtownPhoto;
     const heading = document.createElement('h3');
     heading.textContent = place.name;
-    if (photo) {
-      const feature = document.createElement('div');
-      feature.className = 'shop-photo';
-      const image = document.createElement('img');
-      image.src = 'assets/' + photo[0];
-      image.alt = photo[1];
-      image.loading = 'lazy';
-      feature.append(image, heading);
-      card.append(feature);
-    } else {
-      card.classList.add('explore-map-card--icon');
-      card.style.setProperty('--place-accent', color);
-      const symbol = document.createElement('span');
-      symbol.className = 'explore-map-icon';
-      symbol.innerHTML = icon(place.icon);
-      card.append(symbol, heading);
+    const feature = document.createElement('div');
+    feature.className = 'shop-photo';
+    const image = document.createElement('img');
+    image.src = 'assets/' + photo[0];
+    image.alt = photo[1];
+    image.loading = 'lazy';
+    feature.append(image, heading);
+    card.append(feature);
+    if (!venuePhoto) {
+      const photoCaption = document.createElement('small');
+      photoCaption.className = 'explore-photo-caption';
+      photoCaption.textContent = 'Pictured: ' + photo[1];
+      card.append(photoCaption);
     }
 
     const address = document.createElement('p');
@@ -352,7 +362,7 @@ for (const tab of toolbar.querySelectorAll('button[data-mode]')) {
     const links = document.createElement('div');
     links.className = 'place-links';
     links.append(link);
-    if (!photo) {
+    if (!venuePhoto) {
       const gallery = document.createElement('a');
       const search = new URL('https://www.google.com/maps/search/');
       search.searchParams.set('api', '1');
