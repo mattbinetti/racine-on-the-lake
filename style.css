@@ -57,28 +57,29 @@ section[id], #harbor { scroll-margin-top: 1rem; }
 .navigation a:hover { text-decoration: underline; }
 .nav-menu { position: relative; }
 .nav-menu summary {
-  display: flex;
-  align-items: center;
-  gap: .65rem;
-  padding: .55rem .8rem;
-  min-height: 44px;
-  border: 1px solid #ffffffa8;
-  border-radius: 2rem;
+  display: grid;
+  place-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
   list-style: none;
   cursor: pointer;
-  font-size: .89rem;
-  font-weight: 700;
 }
 .nav-menu summary::-webkit-details-marker { display: none; }
-.nav-menu summary::after {
+.nav-menu summary:hover { background: #ffffff20; }
+.nav-menu summary::before, .nav-menu summary::after {
   content: "";
-  width: .4rem;
-  height: .4rem;
-  border: solid currentColor;
-  border-width: 0 1.5px 1.5px 0;
-  transform: translateY(-2px) rotate(45deg);
+  grid-area: 1 / 1;
+  width: 22px;
+  height: 2px;
+  border-radius: 1px;
+  background: currentColor;
+  transition: transform .18s ease;
 }
-.nav-menu[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.nav-menu summary::before { transform: translateY(-4px); }
+.nav-menu summary::after { transform: translateY(4px); }
+.nav-menu[open] summary::before { transform: rotate(45deg); }
+.nav-menu[open] summary::after { transform: rotate(-45deg); }
 .nav-menu-links {
   position: absolute;
   z-index: 1;
