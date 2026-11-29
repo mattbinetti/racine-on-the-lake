@@ -74,11 +74,7 @@ section[id], #harbor { scroll-margin-top: 1rem; }
 .hero-location { font-size: clamp(.81rem,1.05vw,1rem); font-weight: 650; letter-spacing: .015em; margin-bottom: 1.1rem; }
 .hero-location::before { content: ""; display: inline-block; width: 1.8rem; height: 2px; margin-right: .64rem; vertical-align: .28em; background: #d3e5f0; }
 .hero h1 { font-size: clamp(4rem, 7vw, 7.8rem); font-weight: 650; letter-spacing: -.054em; word-spacing: .045em; line-height: .97; }
-.hero-bottom { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: clamp(1.3rem,2.05vw,2.2rem); }
-.hero-map { display: inline-flex; align-items: center; gap: .9em; padding: .67rem 1.05rem; min-height: 44px; font-size: .88rem; font-weight: 750; color: var(--ink); background: #fff; text-decoration: none; border-radius: 2rem; transition: background .18s; }
-.hero-map:hover { background: #deecf3; }
-.right-arrow { position: relative; width: .84rem; height: 1.6px; background: currentColor; display: inline-block; }
-.right-arrow::after { content: ""; position: absolute; right: 0; top: 50%; width: .44rem; height: .44rem; border-top: 1.6px solid; border-right: 1.6px solid; transform: translateY(-50%) rotate(45deg); }
+.hero-bottom { display: flex; justify-content: flex-end; margin-top: clamp(1.3rem,2.05vw,2.2rem); }
 .views { display: flex; align-items: center; gap: 8px; }
 .views button { width: clamp(60px, 5.4vw, 82px); height: clamp(45px, 4vw, 61px); padding: 3px; border: 1.5px solid transparent; border-radius: 7px; background: #1226364d; transition: border-color .2s; }
 .views button[aria-pressed="true"] { border-color: #fff; }
@@ -116,14 +112,11 @@ footer { background: var(--ink); color: #fbfaf6; padding: clamp(2.4rem, 4.5vw, 4
 @media (max-width: 400px) {
   .masthead .wordmark { font-size: 1.08rem; gap: .42rem; }
   .masthead .brand-mark { width: 1.6em; }
-  .hero-map { white-space: nowrap; }
 }
 @media (max-width: 365px) {
   .nav-map .pin-icon { display: none; }
   .hero h1 { font-size: clamp(2.27rem, 11.2vw, 2.55rem); }
-  .hero-bottom { gap: .5rem; }
   .wordmark { gap: .42rem; font-size: 1.08rem; }
-  .hero-map { font-size: .79rem; gap: .55rem; padding-inline: .8rem; }
   .navigation { gap: 0; }
   .views { gap: 1px; }
 }
