@@ -52,14 +52,3 @@ const date = Object.fromEntries(today.map(({type, value}) => [type, value]));
 document.querySelectorAll('[data-event-date]').forEach(event => {
   if (event.dataset.eventDate < `${date.year}-${date.month}-${date.day}`) event.remove();
 });
-
-const menu = document.querySelector('.nav-menu');
-document.addEventListener('click', event => {
-  if (menu.open && (!menu.contains(event.target) || event.target.closest('.nav-menu a'))) menu.open = false;
-});
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && menu.open) {
-    menu.open = false;
-    menu.querySelector('summary').focus();
-  }
-});

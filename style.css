@@ -53,19 +53,11 @@ section[id], #harbor { scroll-margin-top: 1rem; }
 .wordmark { display: inline-flex; align-items: center; gap: .62rem; color: inherit; white-space: nowrap; font-size: clamp(1.2rem, 1.48vw, 1.62rem); font-weight: 800; letter-spacing: -.035em; text-decoration: none; }
 .brand-mark { width: 1.8em; height: 1.45em; flex: none; }
 .navigation, .nav-chapters { display: flex; align-items: center; gap: clamp(1.2rem, 2.5vw, 3.2rem); }
-.navigation a, .nav-menu summary { text-decoration: none; font-size: .89rem; font-weight: 700; }
+.navigation a { text-decoration: none; font-size: .89rem; font-weight: 700; }
 .navigation a:hover { text-decoration: underline; }
 .nav-map { display: inline-flex; align-items: center; gap: .55rem; border: 1px solid #ffffffa8; border-radius: 2rem; padding: .6rem 1rem; min-height: 42px; }
 .pin-icon { display: inline-block; width: .86em; height: .86em; border: 1.5px solid currentColor; border-radius: 65% 60% 65% 3%; transform: translateY(-.08em) rotate(-45deg); position: relative; }
 .pin-icon::after { content: ""; position: absolute; top: 28%; left: 28%; height: 36%; width: 36%; border: 1px solid currentColor; border-radius: 50%; }
-.nav-menu { position: relative; display: none; }
-.nav-menu summary { list-style: none; display: grid; place-items: center; min-width: 44px; min-height: 44px; }
-.nav-menu summary::-webkit-details-marker { display: none; }
-.menu-icon { width: 22px; height: 8px; border-block: 1.8px solid currentColor; transition: transform .18s; }
-.nav-menu[open] .menu-icon { transform: rotate(-16deg); }
-.nav-menu > div { position: absolute; right: 0; top: calc(100% + .5rem); width: min(72vw, 15rem); background: var(--paper); color: var(--ink); padding: .45rem 1.05rem; border-radius: 8px; box-shadow: 0 12px 40px #0b233944; }
-.nav-menu a { display: flex; align-items: center; min-height: 45px; border-bottom: 1px solid var(--line); }
-.nav-menu a:last-child { border: 0; }
 
 .hero { isolation: isolate; position: relative; display: flex; align-items: flex-end; width: 100%; height: 100vh; height: 100svh; min-height: 35rem; background: #243d4d; color: #fff; overflow: hidden; }
 .hero-image { position: absolute; z-index: -3; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--hero-x, 52%) var(--hero-y, 47%); }
@@ -96,7 +88,6 @@ footer { background: var(--ink); color: #fbfaf6; padding: clamp(2.4rem, 4.5vw, 4
   .masthead nav { height: 4.45rem; }
   .nav-chapters { display: none; }
   .navigation { gap: .5rem; }
-  .nav-menu { display: block; }
   .nav-map { padding: .4rem .72rem; min-height: 40px; }
   .hero { min-height: 32rem; }
   .hero-image { object-position: var(--hero-mobile-x, 46%) var(--hero-mobile-y, 49%); }
