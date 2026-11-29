@@ -15,9 +15,9 @@ const featuredViews = {
     position: '50%', mobilePosition: '13%'
   },
   bakery: {
-    image: 'hero-bakery-hd.webp', lines: ['O&H Danish', 'Bakery'], location: 'Highway 20 · Mount Pleasant',
-    alt: 'Wide view of the bakery displays and café inside O&H Danish Bakery’s Washington Avenue store',
-    position: '50%', mobilePosition: '46%'
+    image: 'hero-bakery-exterior.webp', lines: ['O&H Danish', 'Bakery'], location: 'Highway 20 · Mount Pleasant',
+    alt: 'Viking ship sign outside O&H Danish Bakery’s Washington Avenue store',
+    position: '50%', mobilePosition: '87%'
   },
   heritage: {
     image: 'hero-heritage-exterior.webp', lines: ['Racine Heritage', 'Museum'], location: 'Main Street · Downtown Racine',
