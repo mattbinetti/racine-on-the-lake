@@ -80,7 +80,7 @@ const maps = {
     ]
   },
   regionalFood: {
-    center: [-89, 394],
+    center: [-89, 375],
     height: 350,
     minWidth: 245,
     color: '#8b4828',
