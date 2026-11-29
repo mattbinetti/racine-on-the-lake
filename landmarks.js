@@ -96,6 +96,20 @@ const maps = {
       {name: 'La Esquina Cantina', address: '2005 Taylor Ave', description: 'Mexican cantina with tacos and drinks', position: [-87.810080, 42.705374]}
     ]
   },
+  coffee: {
+    center: [-63, 244],
+    height: 455,
+    minWidth: 285,
+    color: '#674837',
+    places: [
+      {name: 'Hye Ground Cafe', address: '321 Main St', description: 'Sand-brewed Armenian coffee and pastries', position: [-87.783394, 42.730348], offset: [29, -29], icon: 'coffee'},
+      {name: 'Divino Gelato Cafe', address: '245 Main St, Suite 105', description: 'Espresso and house-made gelato', position: [-87.783619, 42.731441], offset: [-27, -29], icon: 'coffee'},
+      {name: 'Arrow Smoothies & Cafe', address: '424 Main St', description: 'Specialty coffee, smoothies, and açaí bowls', position: [-87.783271, 42.728981], offset: [29, 21], icon: 'coffee'},
+      {name: 'Js On the Go', address: '312 Sixth St', description: 'Specialty coffee and grab-and-go bites', position: [-87.784106, 42.726803], offset: [-27, 21], icon: 'coffee'},
+      {name: 'Wilson’s Coffee & Tea', address: '3306 Washington Ave', description: 'Locally roasted coffee and a full espresso bar', position: [-87.818684, 42.718756], icon: 'coffee'},
+      {name: 'Starbucks', address: '4917 Douglas Ave', description: 'Espresso drinks, cold brew, and snacks', position: [-87.808258, 42.783048], icon: 'coffee'}
+    ]
+  },
   gifts: {
     center: [-23, 359],
     height: 165,
@@ -138,6 +152,7 @@ const glyphs = {
   jewel: 'M3 9l4-5h10l4 5-9 11L3 9Zm0 0h18m-13 0 4 11 4-11',
   paddle: 'M4 20 20 4M4 20l-2-2 4-4 2 2-4 4Zm16-16 2 2-4 4-2-2 4-4Z',
   skate: 'M3 11c1 3 3 4 6 4h6c3 0 5-1 6-4M8 18h.01m8 0h.01',
+  coffee: 'M4 8h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Zm13 1h2a2 2 0 0 1 0 4h-2M3 21h16M8 3v2m5-2v2',
   taco: 'M3 17a9 9 0 0 1 18 0v2H3zM7 13h.01m5-2h.01m5 2h.01M8 16h.01m7 0h.01'
 };
 
