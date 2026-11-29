@@ -61,7 +61,8 @@ const maps = {
       {name: 'Salute Italian Restaurant', address: '314 Main St', description: 'Italian classics on Main Street', position: [-87.783563, 42.730404], offset: [-24, -51], icon: 'food'},
       {name: 'Wells Brothers', address: '2148 Mead St', description: 'Thin-crust pizza since 1921', position: [-87.792589, 42.703586], icon: 'food'},
       {name: 'Meli’s Breakfast & Tacos', address: '3502 Rapids Dr', description: 'All-day breakfast and street tacos', position: [-87.819388, 42.751766], offset: [0, 30], icon: 'food'},
-      {name: 'O&H Danish Bakery', address: '1841 Douglas Ave', description: 'Danish kringle and pastries', position: [-87.796172, 42.743914], icon: 'food'}
+      {name: 'Kabab & Grill', address: '1504 Washington Ave', description: 'Grilled kebabs, rice bowls, and curries', position: [-87.797877, 42.715213], offset: [-15, 14], icon: 'food'},
+      {name: 'Joey’s Yardarm', address: '920 Erie St', description: 'Nautical pub known for seafood and fish fry', position: [-87.787145, 42.732128], offset: [46, -56], icon: 'food'}
     ]
   },
   gifts: {
