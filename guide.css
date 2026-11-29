@@ -123,12 +123,8 @@
 .stories {
   background: #e9edeb;
 }
-.video-playlist {
-  display: grid;
-  grid-template-columns: minmax(0, 360px) minmax(220px, 1fr);
-  gap: clamp(1rem, 3vw, 2.5rem);
-}
-.video-feature { width: 100%; max-width: 360px; }
+.video-playlist { max-width: 360px; }
+.video-playlist #video-picker { width: 100%; margin-bottom: .75rem; }
 .story-player {
   display: block;
   width: 100%;
@@ -137,25 +133,6 @@
   background: var(--ink);
 }
 .video-feature .arrow-link { display: inline-block; margin-top: .75rem; }
-.video-queue {
-  display: grid;
-  align-content: start;
-  gap: .5rem;
-}
-.video-queue button {
-  min-height: 48px;
-  padding: .8rem 1rem;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: transparent;
-  color: var(--ink);
-  font: 700 .95rem/1.35 var(--font);
-  text-align: left;
-  cursor: pointer;
-}
-.video-queue button:hover { border-color: var(--ink); }
-.video-queue button[aria-pressed="true"] { background: var(--ink); color: white; }
-
 /* Calendar and stays */
 .practical {
   display: grid;
@@ -223,7 +200,7 @@
   .place-rail.single-place .place-card { flex-basis: 100%; }
   .place-type { margin-top: .7rem; }
   .place-description { margin-top: .42rem; font-size: .92rem; }
-  .video-playlist, .practical { grid-template-columns: minmax(0, 1fr); }
+  .practical { grid-template-columns: minmax(0, 1fr); }
   .stories { padding-bottom: 2.1rem; }
   .practical { padding-top: 2.6rem; }
 }

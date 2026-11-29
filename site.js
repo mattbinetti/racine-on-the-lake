@@ -69,19 +69,17 @@ updateStayControls();
 
 const storyPlayer = document.getElementById('story-player');
 const storyWatch = document.getElementById('story-watch');
-const videoQueue = document.querySelector('.video-queue');
+const videoPicker = document.getElementById('video-picker');
 
-videoQueue.addEventListener('click', event => {
-  const episode = event.target.closest('button[data-video]');
-  if (!episode || episode.getAttribute('aria-pressed') === 'true') return;
-
-  videoQueue.querySelector('[aria-pressed="true"]').setAttribute('aria-pressed', 'false');
-  episode.setAttribute('aria-pressed', 'true');
-  const id = episode.dataset.video;
-  storyPlayer.title = episode.textContent;
+function updateVideo() {
+  const id = videoPicker.value;
+  storyPlayer.title = videoPicker.selectedOptions[0].textContent;
   storyPlayer.src = 'https://www.youtube-nocookie.com/embed/' + id;
   storyWatch.href = 'https://www.youtube.com/watch?v=' + id;
-});
+}
+
+videoPicker.addEventListener('change', updateVideo);
+if (!storyPlayer.src.endsWith('/' + videoPicker.value)) updateVideo();
 
 const topMenu = document.getElementById('top-menu');
 document.addEventListener('click', event => {
