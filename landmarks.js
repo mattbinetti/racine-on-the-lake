@@ -1,6 +1,7 @@
 const maps = {
   arts: {
-    center: [-78, 329],
+    center: [-78, 356],
+    height: 330,
     color: '#644575',
     places: [
       {name: 'Racine Art Museum', address: '441 Main St', description: 'Contemporary craft museum', position: [-87.7838, 42.7284], offset: [22, -13], icon: 'art'},
@@ -8,7 +9,8 @@ const maps = {
       {name: 'Racine Theatre Guild', address: '2519 Northwestern Ave', description: 'Community theater for plays and musicals', position: [-87.81334, 42.74166], offset: [-15, -16], icon: 'stage'},
       {name: 'Wustum Museum of Fine Arts', address: '2519 Northwestern Ave', description: 'Art exhibitions and hands-on classes', position: [-87.8125611, 42.7414848], offset: [15, 16], icon: 'art'},
       {name: 'Hot Shop Glass', address: '239 Wisconsin Ave', description: 'Glassblowing studio and gallery', position: [-87.784735, 42.731226], offset: [-24, -25], icon: 'art'},
-      {name: 'Stitched Quilt Shop', address: '505 Sixth St', description: 'Quilting fabrics, patterns, and classes', position: [-87.786211, 42.726451], offset: [-60, 27], icon: 'art'}
+      {name: 'Stitched Quilt Shop', address: '505 Sixth St', description: 'Quilting fabrics, patterns, and classes', position: [-87.786211, 42.726451], offset: [-60, 27], icon: 'art'},
+      {name: 'Spectrum School of the Arts', address: '2000 Wisconsin Ave', description: 'Art classes and community gallery at The DeKoven Center', position: [-87.784037, 42.706542], icon: 'art'}
     ]
   },
   landmarks: {
