@@ -110,6 +110,18 @@ const maps = {
       {name: 'Starbucks', address: '4917 Douglas Ave', description: 'Espresso drinks, cold brew, and snacks', position: [-87.808258, 42.783048], icon: 'coffee'}
     ]
   },
+  kringle: {
+    center: [-95, 292],
+    height: 535,
+    minWidth: 300,
+    color: '#97552f',
+    places: [
+      {name: 'Bendtsen’s Bakery', address: '3200 Washington Ave', description: 'Hand-formed Danish kringle since 1934', position: [-87.817448, 42.718761], icon: 'kringle'},
+      {name: 'Racine Danish Kringles', address: '2529 Golf Ave', description: 'Kringle available at the bakery', position: [-87.816649, 42.751858], icon: 'kringle'},
+      {name: 'O&H Danish Bakery · Douglas Avenue', address: '4917 Douglas Ave', description: 'North Side bakery for kringle and pastries', position: [-87.808258, 42.783048], icon: 'kringle'},
+      {name: 'O&H Danish Bakery · Durand Avenue', address: '4006 Durand Ave', description: 'South Side bakery with kringle and a café', position: [-87.827322, 42.696918], icon: 'kringle'}
+    ]
+  },
   gifts: {
     center: [-23, 359],
     height: 165,
@@ -153,6 +165,7 @@ const glyphs = {
   paddle: 'M4 20 20 4M4 20l-2-2 4-4 2 2-4 4Zm16-16 2 2-4 4-2-2 4-4Z',
   skate: 'M3 11c1 3 3 4 6 4h6c3 0 5-1 6-4M8 18h.01m8 0h.01',
   coffee: 'M4 8h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Zm13 1h2a2 2 0 0 1 0 4h-2M3 21h16M8 3v2m5-2v2',
+  kringle: 'M12 5c6 0 10 3 10 7s-4 7-10 7S2 16 2 12s4-7 10-7Zm0 4c-3 0-6 1-6 3s3 3 6 3 6-1 6-3-3-3-6-3Z',
   taco: 'M3 17a9 9 0 0 1 18 0v2H3zM7 13h.01m5-2h.01m5 2h.01M8 16h.01m7 0h.01'
 };
 
