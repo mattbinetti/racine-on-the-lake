@@ -188,6 +188,7 @@ const maps = {
     color: '#366353',
     places: [
       {name: 'Hotel Verdant', website: 'https://www.hotelverdant.com/', address: '500 Main St', description: 'Boutique hotel on Monument Square', position: [-87.782829, 42.726831], icon: 'hotel'},
+      {name: 'Spa Verdant', website: 'https://www.hotelverdant.com/spa-verdant', address: '512 Main St', description: 'Nordic-inspired spa with massage, facials, and thermal bathing', position: [-87.782818, 42.726781], offset: [23, 11], icon: 'spa'},
       {name: 'DoubleTree Racine Harbourwalk', website: 'https://www.hilton.com/en/hotels/racgldt-doubletree-racine-harbourwalk/', address: '223 Gaslight Circle', description: 'Waterfront hotel beside the marina', position: [-87.780102, 42.731573], icon: 'hotel'}
     ]
   }
@@ -205,6 +206,7 @@ const glyphs = {
   paw: 'M8 13c-2 2-4 4-3 6s4 1 7 0c3 1 6 2 7 0s-1-4-3-6c-2-2-6-2-8 0ZM4 8h.01m5-3h.01m6 0h.01m5 3h.01',
   wave: 'M2 9c3 0 3-3 5-3s3 3 5 3 3-3 5-3 3 3 5 3M2 16c3 0 3-3 5-3s3 3 5 3 3-3 5-3 3 3 5 3',
   pub: 'M5 4h14l-7 9-7-9Zm7 9v7m-4 0h8M7 7h10',
+  spa: 'M12 20c-5 0-8-3-9-7 4 0 6 1 9 5 3-4 5-5 9-5-1 4-4 7-9 7Zm0-2c-3-3-4-6 0-11 4 5 3 8 0 11Z',
   hotel: 'M3 19V6m0 9h18m0 4v-7a2 2 0 0 0-2-2h-7v5M5 10h5v5H5z',
   food: 'M5 3v5a3 3 0 0 0 6 0V3M8 3v18M18 21V3c-3 2-4 6-4 9h4',
   gift: 'M3 8h18v4H3zM5 12v9h14v-9M12 8v13m0-13H8a2.5 2.5 0 1 1 2.4-3.2L12 8Zm0 0h4a2.5 2.5 0 1 0-2.4-3.2L12 8Z',
@@ -335,6 +337,7 @@ const explorePhotos = {
   'Plumb Gold & Plumb Silver': ["explore-plumb-feature.jpg", "Blue Dream drop earrings from Plumb Gold and Plumb Silver"],
   'Hot Shop Glass': ['shop-glass.jpg', 'Hand-blown glass at Hot Shop Glass'],
   'Spectrum School of the Arts': ['deko.jpg', 'Historic buildings at The DeKoven Center'],
+  'Spa Verdant': ['explore-spa-verdant.jpg', 'Massage table featured by Spa Verdant'],
   'Hotel Verdant': ['stay-verdant.jpg', 'Lobby at Hotel Verdant'],
   'DoubleTree Racine Harbourwalk': ['stay-hilton.jpg', 'DoubleTree Racine Harbourwalk behind boats in the marina'],
   'Racine Harbor · Reefpoint Marina': ['hero-lookout-hd.webp', 'Reefpoint Marina from Harbor Park'],
