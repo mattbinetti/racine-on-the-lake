@@ -229,7 +229,11 @@ const caption = canvas.querySelector('.shore-caption');
 const selections = {};
 const scale = 520 / .093;
 const longitudeScale = scale * Math.cos(42.75 * Math.PI / 180);
-let mode = 'arts';
+function randomCategoryIndex(picker) {
+  return Math.floor(Math.random() * picker.options.length);
+}
+
+let mode = mapCategory.options[randomCategoryIndex(mapCategory)].value;
 
 function layoutChart() {
   const {center: [centerX, centerY], height: minHeight = 285, minWidth = 245} = maps[mode];
@@ -450,4 +454,5 @@ for (const option of mapCategory.options) {
     exploreRail.append(card);
   }
 }
+exploreCategory.selectedIndex = randomCategoryIndex(exploreCategory);
 exploreRail.dispatchEvent(new Event('explore-ready'));
