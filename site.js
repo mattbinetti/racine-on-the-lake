@@ -106,3 +106,39 @@ function showCalendarRange() {
 calendarPicker.addEventListener('change', showCalendarRange);
 window.addEventListener('pageshow', showCalendarRange);
 showCalendarRange();
+
+const ideaRail = document.getElementById('idea-rail');
+const ideaLists = [...document.querySelectorAll('.idea-list')];
+const [ideaBack, ideaForward] = document.querySelectorAll('[data-idea-step]');
+let ideaIndex = 0;
+
+function updateIdea() {
+  const index = Math.round(ideaRail.scrollLeft / ideaRail.clientWidth);
+  if (!Number.isFinite(index) || index === ideaIndex) return;
+  ideaIndex = index;
+  ideaBack.disabled = ideaIndex === 0;
+  ideaForward.disabled = ideaIndex === ideaLists.length - 1;
+  ideaLists.forEach((list, i) => { list.hidden = i !== ideaIndex; });
+}
+
+function scrollIdea(step) {
+  const target = Math.max(0, Math.min(ideaLists.length - 1, ideaIndex + step));
+  ideaRail.scrollTo({
+    left: ideaRail.clientWidth * target,
+    behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+  });
+}
+
+ideaBack.addEventListener('click', () => scrollIdea(-1));
+ideaForward.addEventListener('click', () => scrollIdea(1));
+ideaRail.addEventListener('scroll', updateIdea, {passive: true});
+ideaRail.addEventListener('keydown', event => {
+  if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+  event.preventDefault();
+  scrollIdea(event.key === 'ArrowLeft' ? -1 : 1);
+});
+
+const racineDate = new Intl.DateTimeFormat('sv-SE', {timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date());
+const datedIdeas = [...document.querySelectorAll('.idea-list [data-through]')];
+datedIdeas.forEach(item => { item.hidden = item.dataset.through < racineDate; });
+document.querySelector('.idea-events-fallback').hidden = datedIdeas.some(item => !item.hidden);
