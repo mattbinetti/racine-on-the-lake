@@ -405,7 +405,7 @@ const explorePhotos = {
   'Kewpee Sandwich Shop': ['explore-kewpee-dish.jpg', 'Cheeseburger, crinkle-cut fries, and root beer at Kewpee'],
   'Salute Italian Restaurant': ['explore-salute-dish.jpg', 'Pasta with red sauce and grated cheese at Salute'],
   'Joey’s Yardarm': ['explore-yardarm.jpg', 'Calamari at Joey’s Yardarm'],
-  'Kouzena 220': ['explore-kouzena.jpg', 'Dining room at Kouzena 220'],
+  'Kouzena 220': ['explore-kouzena-dish.jpg', 'Gyro plate with cucumbers and olives at Kouzena 220'],
   'Wells Brothers': ['explore-wells-dish.jpg', 'Thin-crust pizza at Wells Brothers'],
   'Meli’s Breakfast & Tacos': ['explore-meli.jpg', 'Dishes from Meli’s Breakfast & Tacos'],
   'Kabab & Grill': ['explore-kabab-dish.jpg', 'Grilled food with rice and vegetables at Kabab & Grill'],
