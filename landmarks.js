@@ -526,6 +526,11 @@ addIdea('breakfast', 'Rise and Shine', 'Make breakfast the plan, from chicken an
   regionalFood.find(place => place.name === 'Douglas Avenue Diner')
 ]);
 
+addIdea('bakeries', 'Somthin’ in the oven', 'Follow the smell of fresh bread and fill a box with conchas, Polish pastries, and Danish kringle.', 'explore-lopez-pastries.jpg', [
+  ...['Lopez Bakery', 'Busias XOXO', 'Main Street Bakery', 'Bendtsen’s Bakery']
+    .map(name => maps.kringle.places.find(place => place.name === name))
+]);
+
 for (const option of mapCategory.options) {
   const category = option.value;
   exploreCategory.add(option.cloneNode(true));
