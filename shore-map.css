@@ -104,16 +104,17 @@
   padding: 5px;
   border: 2px solid #fcfbef;
   border-radius: 50%;
-  color: white;
-  background: var(--pin);
+  color: var(--paper);
+  background: var(--ink);
   box-shadow: 0 1px 3px #1b38493b;
   transition: transform .18s;
 }
 .shore-pin[aria-pressed="true"], .shore-pin:focus-visible { z-index: 2; }
 .shore-pin[aria-pressed="true"] svg, .shore-pin:hover svg {
-  box-shadow: 0 0 0 2px var(--pin), 0 2px 5px #1b38494b;
+  box-shadow: 0 0 0 2px var(--ink), 0 2px 5px #1b38494b;
   transform: scale(1.08);
 }
+.shore-pin[aria-pressed="true"] svg { background: var(--orange); color: var(--ink); }
 .shore-selection {
   display: flex;
   flex-wrap: wrap;
@@ -140,9 +141,8 @@
   width: 31px;
   height: 31px;
   border-radius: 50%;
-  background: #edf0e8;
-  background: color-mix(in srgb, var(--pin) 11%, #fafaf3);
-  color: var(--pin);
+  background: var(--lake-tint);
+  color: var(--ink);
 }
 .shore-stop-icon svg, .shore-caption-glyph svg { width: 17px; height: 17px; }
 .map-stops { list-style: none; padding: 0; margin: 0; border-top: 1px solid #cad1cb; }
@@ -167,7 +167,7 @@
 }
 .map-stops button:hover { background: #f0f2eb; }
 .map-stops button[aria-pressed="true"] { background: var(--lake-tint); }
-.map-stops button[aria-pressed="true"] .shore-stop-icon { background: var(--pin); color: white; }
+.map-stops button[aria-pressed="true"] .shore-stop-icon { background: var(--orange); color: var(--ink); }
 .category-picker:focus-visible, .shore-pin:focus-visible, .map-stops button:focus-visible {
   outline: 2px solid #174b78;
   outline-offset: 1px;

@@ -2,7 +2,6 @@ const maps = {
   arts: {
     center: [-78, 356],
     height: 330,
-    color: '#644575',
     places: [
       {name: 'Racine Art Museum', website: 'https://www.ramart.org/', address: '441 Main St', description: 'Contemporary craft museum', position: [-87.7838, 42.7284], offset: [22, -13], icon: 'art'},
       {name: 'Sixth Street Theatre', website: 'https://overourheadplayers.org/', address: '318 Sixth St', description: 'Downtown home of Over Our Head Players', position: [-87.785, 42.7264], offset: [-17, 17], icon: 'stage'},
@@ -16,7 +15,6 @@ const maps = {
   landmarks: {
     center: [-12, 260],
     height: 460,
-    color: '#115777',
     places: [
       {name: 'Wind Point Lighthouse', website: 'https://windpointlighthouse.org/', address: '4725 Lighthouse Dr', description: 'Historic lighthouse overlooking Lake Michigan', city: 'Wind Point', position: [-87.7599, 42.781], icon: 'light'},
       {name: 'Frank Lloyd Wright · SC Johnson', website: 'https://scjohnson.com/en/community/experience-scj', address: '1525 Howe St', description: 'Wright-designed headquarters and research tower', position: [-87.79127, 42.71389], icon: 'building'},
@@ -31,7 +29,6 @@ const maps = {
     height: 570,
     minWidth: 640,
     regional: true,
-    color: '#366353',
     places: [
       {name: 'Samuel Myers Park', website: 'https://cityofracinewi.gov/parksrec/beaches/', address: '1 Eleventh St', description: 'Restored coastal wetlands, dunes, and a public beach', position: [-87.7805, 42.7183], offset: [15, 0], icon: 'park'},
       {name: 'North Beach', website: 'https://cityofracinewi.gov/parksrec/beaches/', address: '100 Kewaunee St', description: 'Sandy Lake Michigan beach with volleyball courts', position: [-87.78098, 42.74267], offset: [25, 0], icon: 'wave'},
@@ -52,7 +49,6 @@ const maps = {
     height: 1020,
     minWidth: 640,
     regional: true,
-    color: '#52643e',
     places: [
       {name: 'Sanders Campground', website: 'https://www.racinecounty.gov/departments/public-works-and-development-services/parks-department/camping/sanders-campground', address: '4809 Wood Rd', description: 'Quiet campsites for tents and small RVs', position: [-87.845524, 42.676518], icon: 'tent'},
       {name: 'Yogi Bear’s Jellystone Park', website: 'https://jellystone-caledonia.com/', address: '8425 State Road 38', city: 'Caledonia', description: 'Family camping with cabins, RV sites, and tent sites', position: [-87.9109994, 42.83599919], icon: 'tent'},
@@ -63,7 +59,6 @@ const maps = {
     center: [-23, 360],
     height: 175,
     minWidth: 155,
-    color: '#8a493e',
     places: [
       {name: 'Littleport Brewing', website: 'https://visitdowntownracine.com/explore/business-directory/littleport-brewing', address: '214 Third St', description: 'Craft brewery in a former livery stable', position: [-87.783729, 42.730675], offset: [-32, -11], icon: 'pub'},
       {name: 'Marci’s on Main', website: 'https://racinedowntown.com/venue/marcis-on-main/', address: '236 Main St', description: 'Country-western bar with moonshine cocktails', position: [-87.783875, 42.731921], offset: [5, -27], icon: 'pub'},
@@ -78,7 +73,6 @@ const maps = {
   douglasBars: {
     center: [-71, 213],
     height: 320,
-    color: '#8a493e',
     places: [
       {name: 'The Beacon Tavern and Grill', website: 'https://www.facebook.com/beaconracine/', address: '3113 Douglas Ave', description: 'Neighborhood tavern and grill', position: [-87.800411, 42.757829], offset: [34, 3], icon: 'pub'},
       {name: 'Olde MKE Pub', website: 'https://www.restaurantji.com/wi/racine/olde-mke-pub-/', address: '2328 Douglas Ave', description: 'Neighborhood pub on Douglas Avenue', position: [-87.798351, 42.750181], icon: 'pub'},
@@ -92,7 +86,6 @@ const maps = {
     height: 530,
     minWidth: 600,
     regional: true,
-    color: '#8a493e',
     places: [
       {name: 'Wildfire Social', website: 'https://www.wildfiresocialwi.com/', address: '6825 Washington Ave', city: 'Mount Pleasant', description: 'Sports bar and grill with wings, cocktails, and game-day TVs', position: [-87.8649716, 42.71923083], offset: [-28, 12], icon: 'pub'},
       {name: 'Franksville Craft Beer Garden', website: 'https://hopheadscraftbeer.com/beer-garden', address: '9614 Northwestern Ave', city: 'Franksville', description: 'Seasonal outdoor beer garden at Franksville Memorial Park', position: [-87.90489701, 42.7564401], icon: 'pub'},
@@ -107,7 +100,6 @@ const maps = {
     center: [-24, 376],
     height: 220,
     minWidth: 198,
-    color: '#8b4828',
     places: [
       {name: 'Chit Chaat', website: 'https://www.chitchaatracine.com/', address: '550 State St', description: 'Indian and Pakistani street food', position: [-87.786518, 42.731695], offset: [-35, -5], icon: 'food'},
       {name: 'Olde Madrid', website: 'https://oldemadrid.com/', address: '418 Sixth St', description: 'Spanish tapas, paella, and sangria', position: [-87.785268, 42.726672], offset: [-42, 9], icon: 'food'},
@@ -124,7 +116,6 @@ const maps = {
     center: [-89, 368],
     height: 336,
     minWidth: 245,
-    color: '#8b4828',
     places: [
       {name: 'Wells Brothers', website: 'https://wellsbrosracine.com/', address: '2148 Mead St', description: 'Thin-crust pizza since 1921', position: [-87.792589, 42.703586], offset: [32, 12], icon: 'food'},
       {name: 'Meli’s Breakfast & Tacos', website: 'https://www.restaurantji.com/wi/racine/meli-s-breakfast-and-tacos-/', address: '3502 Rapids Dr', description: 'All-day breakfast and street tacos', position: [-87.819388, 42.751766], offset: [-25, -11], icon: 'food'},
@@ -142,7 +133,6 @@ const maps = {
     center: [-63, 222],
     height: 475,
     minWidth: 285,
-    color: '#674837',
     places: [
       {name: 'Hye Ground Cafe', website: 'https://racinedowntown.com/hye-ground-cafe/', address: '321 Main St', description: 'Sand-brewed Armenian coffee and pastries', position: [-87.783394, 42.730348], offset: [29, -29], icon: 'coffee'},
       {name: 'Divino Gelato Cafe', website: 'https://divinogelatocafe.com/', address: '245 Main St, Suite 105', description: 'Espresso and house-made gelato', position: [-87.783619, 42.731441], offset: [-27, -29], icon: 'coffee'},
@@ -158,7 +148,6 @@ const maps = {
     center: [-95, 292],
     height: 535,
     minWidth: 300,
-    color: '#97552f',
     places: [
       {name: 'Bendtsen’s Bakery', website: 'https://bendtsensbakery.myshopify.com/', address: '3200 Washington Ave', description: 'Hand-formed Danish kringle since 1934', position: [-87.817448, 42.718761], icon: 'kringle'},
       {name: 'O&H Danish Bakery · Douglas Avenue', website: 'https://www.ohdanishbakery.com/locations/danish-bakery/douglas-ave', address: '4917 Douglas Ave', description: 'North Side bakery for kringle and pastries', position: [-87.808258, 42.783048], icon: 'kringle'},
@@ -171,7 +160,6 @@ const maps = {
     center: [-23, 359],
     height: 165,
     minWidth: 160,
-    color: '#795078',
     places: [
       {name: 'Busias XOXO', website: 'https://www.busiasxoxo.com/', address: '210 Third St', description: 'Polish bakery and artisan gift shop', position: [-87.783698, 42.730679], offset: [-43, -12], icon: 'gift'},
       {name: 'Von Hasle Jewelers', website: 'https://vonhasle.com/', address: '245 Main St, Suite 101', description: 'Downtown jewelry shop', position: [-87.783619, 42.731441], offset: [2, -41], icon: 'jewel'},
@@ -185,7 +173,6 @@ const maps = {
     center: [-10, 362],
     height: 155,
     minWidth: 130,
-    color: '#366353',
     places: [
       {name: 'Hotel Verdant', website: 'https://www.hotelverdant.com/', address: '500 Main St', description: 'Boutique hotel on Monument Square', position: [-87.782829, 42.726831], icon: 'hotel'},
       {name: 'Spa Verdant', website: 'https://www.hotelverdant.com/spa-verdant', address: '512 Main St', description: 'Nordic-inspired spa with massage, facials, and thermal bathing', position: [-87.782818, 42.726781], offset: [23, 11], icon: 'spa'},
@@ -252,14 +239,14 @@ function layoutChart() {
 
 function select(index) {
   selections[mode] = index;
-  const {places, color} = maps[mode];
+  const {places} = maps[mode];
   const place = places[index];
   const address = place.address + ', ' + (place.city ?? 'Racine') + ', WI';
   for (const container of [shore, list]) {
     container.querySelectorAll('button').forEach((button, i) =>
       button.setAttribute('aria-pressed', String(i === index)));
   }
-  caption.innerHTML = `<span class="shore-caption-glyph" style="--pin:${color}">${icon(place.icon || 'taco')}</span><div><strong>${place.name}</strong><span>${address}</span><p>${place.description}</p></div>`;
+  caption.innerHTML = `<span class="shore-caption-glyph">${icon(place.icon || 'taco')}</span><div><strong>${place.name}</strong><span>${address}</span><p>${place.description}</p></div>`;
   const route = new URL('https://www.google.com/maps/dir/');
   route.searchParams.set('api', '1');
   route.searchParams.set('destination', place.name + ', ' + address);
@@ -270,7 +257,7 @@ function select(index) {
 
 function showMap(next) {
   mode = next;
-  const {places, color} = maps[mode];
+  const {places} = maps[mode];
   mapCategory.value = mode;
   previousMap.disabled = mapCategory.selectedIndex === 0;
   nextMap.disabled = mapCategory.selectedIndex === mapCategory.options.length - 1;
@@ -301,7 +288,6 @@ function showMap(next) {
     pin.title = place.name;
     pin.dataset.x = px;
     pin.dataset.y = py;
-    pin.style.setProperty('--pin', color);
     pin.innerHTML = glyph;
     pin.addEventListener('click', () => select(index));
     shore.append(pin);
@@ -309,7 +295,6 @@ function showMap(next) {
     const row = document.createElement('li');
     const stop = document.createElement('button');
     stop.type = 'button';
-    stop.style.setProperty('--pin', color);
     stop.innerHTML = `<span class="shore-stop-icon">${glyph}</span><span>${place.name}</span>`;
     stop.addEventListener('click', () => select(index));
     row.append(stop);
