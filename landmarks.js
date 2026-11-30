@@ -125,13 +125,26 @@ const maps = {
       {name: 'Sebastian’s', website: 'https://www.sebastiansracine.com/', address: '6025 Douglas Ave', city: 'Caledonia', description: 'Steaks, seafood, and classic cocktails', position: [-87.823148, 42.799860], icon: 'food', photo: ['explore-sebastians.jpg', 'The dining room at Sebastian’s']},
       {name: 'Kabab & Grill', website: 'https://restaurantguru.com/Kabab-And-Grill-Racine', address: '1504 Washington Ave', description: 'Grilled kebabs, rice bowls, and curries', position: [-87.797877, 42.715213], offset: [-15, 14], icon: 'food'},
       {name: 'Infusino’s Restaurant & Pizzeria', website: 'https://onebite.app/restaurant/infusinos-restaurant-and-pizzeria-racine-wisconsin-5cca2dde', address: '3225 Rapids Dr', description: 'Pizza and Southern Italian cooking', position: [-87.817, 42.750776], offset: [21, -7], icon: 'food'},
+      {name: 'Oh Dennis! Saloon & Charcoal House', website: 'https://www.restaurantji.com/wi/racine/oh-dennis-saloon-and-charcoal-house-/', address: '4301 Douglas Ave', description: 'Slow-cooked ribs and steaks from an open charcoal grill', position: [-87.803870, 42.774390], icon: 'food'},
+      {"name": "Blueberry Hilltop Cafe", "website": "https://blueberryhilltopcafe.getsauce.com/", "address": "3429 Spring St", "description": "Pancakes, skillets, and diner breakfasts", "position": [-87.820009, 42.7312985], "offset": [-13, 4], "icon": "food", "photo": ["explore-blueberry.jpg", "Eggs and French toast at Blueberry Hilltop Cafe"]}
+    ]
+  },
+  tacos: {
+    center: [-79, 385],
+    height: 352,
+    minWidth: 235,
+    places: [
+      {name: 'Meli’s Breakfast & Tacos', website: 'https://www.restaurantji.com/wi/racine/meli-s-breakfast-and-tacos-/', address: '3502 Rapids Dr', description: 'All-day breakfast and street tacos', position: [-87.819388, 42.751766], photo: ['explore-meli.jpg', 'Dishes from Meli’s Breakfast & Tacos']},
+      {"name": "Santa Fe Taqueria", "website": "https://santaferestaurantracine.com/", "address": "516 High St", "description": "Street tacos with a choice of fillings", "position": [-87.786198, 42.742404], "offset": [0, -10], "photo": ["explore-santa-fe.jpg", "A platter of tacos at Santa Fe"]},
+      {"name": "Mi Jacalito", "website": "https://mijacalitomexicanrestaurant.com/", "address": "1318 Douglas Ave", "description": "Tacos and Mexican favorites on Douglas Avenue", "position": [-87.789817, 42.736958], "offset": [24, 12], "photo": ["explore-mi-jacalito.jpg", "A plate from Mi Jacalito"]},
+      {"name": "Josephine’s", "website": "https://www.restaurantji.com/wi/racine/josephines-home-of-the-lemon-pepper-taco-/", "address": "2051 Mead St", "description": "Lemon pepper chicken tacos on Mead Street", "position": [-87.792453, 42.705149], "offset": [28, 0], "photo": ["explore-josephines.jpg", "Tacos at Josephine’s"]},
+      {"name": "Emma’s Tacos", "website": "https://order.online/store/emma-s-tacos-23994675", "address": "918 West Blvd", "description": "Deep-fried tacos and quesabirria", "position": [-87.816295, 42.722321], "offset": [-7, 0], "photo": ["explore-emmas-tacos.jpg", "A platter of tacos at Emma’s Tacos"]},
+      {"name": "La Taquiza Guadalajara", "website": "https://www.lataquizagdl.com/", "address": "2343 Mead St", "description": "Jalisco-style birria and al pastor", "position": [-87.792223, 42.700177], "offset": [-12, 14], "photo": ["explore-la-taquiza.jpg", "Al pastor tacos from La Taquiza Guadalajara"], "city": "Mount Pleasant"},
       {name: 'La Mexicana', website: 'https://la-mexicana.goto-restaurants.com/', address: '1336 State St', description: 'Mexican grocery and restaurant serving tacos', position: [-87.796732, 42.731629], offset: [22, 22]},
       {name: 'Taqueria Arandas', website: 'https://www.restaurantji.com/wi/racine/taqueria-arandas-/', address: '1501 Prospect St', description: 'Taqueria serving pastor, asada, and more', position: [-87.798772, 42.734159], offset: [19, -10]},
       {name: 'Taqueria Gran Morelos', website: 'https://taqueriagranmorelos.com/', address: '1141 N Memorial Dr', description: 'Taqueria with soft and crunchy tacos', position: [-87.800116, 42.735052], offset: [-21, -12]},
       {name: 'La Tapatía', website: 'https://restaurantguru.com/La-Tapatia-Racine', address: '1951 Mead St', description: 'Neighborhood spot for tacos and tamales', position: [-87.792475, 42.706805], offset: [0, -21]},
-      {name: 'La Esquina Cantina', website: 'https://restaurantguru.com/La-Esquina-Cantina-Racine', address: '2005 Taylor Ave', description: 'Mexican cantina with tacos and drinks', position: [-87.810080, 42.705374]},
-      {name: 'Oh Dennis! Saloon & Charcoal House', website: 'https://www.restaurantji.com/wi/racine/oh-dennis-saloon-and-charcoal-house-/', address: '4301 Douglas Ave', description: 'Slow-cooked ribs and steaks from an open charcoal grill', position: [-87.803870, 42.774390], icon: 'food'},
-      {"name": "Blueberry Hilltop Cafe", "website": "https://blueberryhilltopcafe.getsauce.com/", "address": "3429 Spring St", "description": "Pancakes, skillets, and diner breakfasts", "position": [-87.820009, 42.7312985], "offset": [-13, 4], "icon": "food", "photo": ["explore-blueberry.jpg", "Eggs and French toast at Blueberry Hilltop Cafe"]}
+      {name: 'La Esquina Cantina', website: 'https://restaurantguru.com/La-Esquina-Cantina-Racine', address: '2005 Taylor Ave', description: 'Mexican cantina with tacos and drinks', position: [-87.810080, 42.705374]}
     ]
   },
   coffee: {
@@ -492,9 +505,8 @@ const downtownFood = maps.downtownFood.places;
 const regionalFood = maps.regionalFood.places;
 
 addIdea('tacos', 'Tacos, Tacos, Tacos', 'Pick a favorite filling or order one of each.', 'explore-la-tapatia-food.jpg', [
-  regionalFood.find(place => place.name === 'La Tapatía'),
-  regionalFood.find(place => place.name === 'Taqueria Arandas'),
-  regionalFood.find(place => place.name === 'La Mexicana')
+  ...['Emma’s Tacos', 'La Taquiza Guadalajara', 'La Tapatía', 'Santa Fe Taqueria']
+    .map(name => maps.tacos.places.find(place => place.name === name))
 ]);
 addIdea('cocktails', 'Sip & Savor', 'Make an evening of it with a rooftop drink, a spritz, or a classic Old Fashioned.', 'explore-eave-cocktails.jpg', [
   {...regionalFood.find(place => place.name === 'Sebastian’s'), description: 'Try the single-barrel Old Fashioned with a Traverse City cherry.'},
