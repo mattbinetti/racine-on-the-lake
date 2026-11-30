@@ -178,6 +178,60 @@ const maps = {
       {name: 'Spa Verdant', website: 'https://www.hotelverdant.com/spa-verdant', address: '512 Main St', description: 'Nordic-inspired spa with massage, facials, and thermal bathing', position: [-87.782818, 42.726781], offset: [23, 11], icon: 'spa'},
       {name: 'DoubleTree Racine Harbourwalk', website: 'https://www.hilton.com/en/hotels/racgldt-doubletree-racine-harbourwalk/', address: '223 Gaslight Circle', description: 'Waterfront hotel beside the marina', position: [-87.780102, 42.731573], icon: 'hotel'}
     ]
+  },
+  rochester: {
+    center: [0, 0],
+    origin: [-88.2217, 42.7411],
+    zoom: 3.2,
+    height: 205,
+    minWidth: 175,
+    illustration: "side-map-rochester.svg",
+    idea: "Coffee, vintage finds, and a tavern meal in a village on the Fox River.",
+    places: [
+      {"name": "DW Coffee", "website": "https://www.dwcoffeeshop.com/", "address": "201 W Main St", "city": "Rochester", "description": "Start with an espresso and a bite at this downtown café.", "position": [-88.2253809, 42.7412109], "offset": [-23, -23], "icon": "coffee", "photo": ["side-dw.jpg", "Coffee and a pastry from DW Coffee"]},
+      {"name": "Fox & Fork", "website": "https://foxandfork.com/", "address": "203 W Main St", "city": "Rochester", "description": "Browse antiques and candles, then see what’s pouring at the wine bar.", "position": [-88.2254075, 42.7412107], "offset": [18, -31], "icon": "gift", "photo": ["side-fox.jpg", "Antiques and home goods inside Fox & Fork"]},
+      {"name": "Chances Food & Spirits", "website": "https://www.chancesfood.com/", "address": "205 W Main St", "city": "Rochester", "description": "Settle into a historic tavern for dinner or a Friday fish fry.", "position": [-88.2254341, 42.7412104], "offset": [-20, 25], "icon": "food", "photo": ["side-chances.jpg", "Lunch at Chances Food & Spirits"]},
+      {"name": "New to You", "website": "https://localvintagestores.com/wisconsin/rochester/store/new-to-you/", "address": "200 W Main St", "city": "Rochester", "description": "Dig through the consignment racks for a one-of-a-kind find.", "position": [-88.2253831, 42.7413255], "offset": [15, 30], "icon": "gift", "photo": ["side-new.jpg", "Jewelry and accessories inside New to You"]},
+      {"name": "Millgate General Store", "website": "https://millgatestore.com/", "address": "151 Millgate Dr", "city": "Burlington", "description": "Pick up a scratch-made deli lunch and snacks for the road.", "position": [-88.2175623, 42.740719], "offset": [0, 0], "icon": "food", "photo": ["side-mill.jpg", "Deli sandwich at Millgate General Store"]}
+    ],
+    ideaPhoto: "side-fox.jpg"
+  },
+  waterford: {
+    center: [0, 0],
+    origin: [-88.2123, 42.7635],
+    zoom: 4.2,
+    height: 210,
+    minWidth: 175,
+    illustration: "side-map-waterford.svg",
+    idea: "Spend an afternoon by the Fox River, from coffee and custard to a Main Street cocktail.",
+    places: [
+      {"name": "Café 213", "website": "https://www.restaurantji.com/wi/waterford/cafe-213-/", "address": "213 E Main St", "city": "Waterford", "description": "Ease into the morning with coffee and a diner breakfast.", "position": [-88.2126365, 42.7628293], "offset": [-14, 36], "icon": "coffee", "photo": ["side-cafe.jpg", "Baked goods at Café 213"]},
+      {"name": "Waterford Stillhouse", "website": "https://waterfordstillhouse.com/", "address": "228 E Main St", "city": "Waterford", "description": "Try a bourbon cocktail in the Main Street tasting room.", "position": [-88.2124745, 42.7629451], "offset": [-6, -24], "icon": "pub", "photo": ["side-still.jpg", "Cocktails at Waterford Stillhouse"]},
+      {"name": "Doc’s on the Fox", "website": "https://waterfordwwmd.com/dock-and-eat-", "address": "232 N Milwaukee St", "city": "Waterford", "description": "Pull up a seat overlooking the Fox River for a bite and a drink.", "position": [-88.2093431, 42.7661136], "offset": [0, 0], "icon": "food", "photo": ["side-doc.jpg", "Fox River views from Doc’s patio"]},
+      {"name": "Noble Brothers Creamery", "website": "https://www.noblebrotherswi.com/waterford-creamery", "address": "309 W Main St", "city": "Waterford", "description": "Make time for a swirl of frozen custard.", "position": [-88.2151388, 42.7633817], "offset": [0, 0], "icon": "kringle", "photo": ["side-noble.jpg", "Frozen custard at Noble Brothers Creamery"]},
+      {"name": "Second Street Stuff", "website": "https://www.waterfordareachamberofcommerce.com/shopping-4/shopping", "address": "107 N Second St", "city": "Waterford", "description": "Hunt for vintage treasures and Wisconsin-made gifts across two floors.", "position": [-88.2116034, 42.762998], "offset": [28, 12], "icon": "gift", "photo": ["side-second.jpg", "Second Street Stuff’s blue-and-white antique shop"]}
+    ],
+    ideaPhoto: "side-still.jpg"
+  },
+  burlington: {
+    center: [0, 0],
+    origin: [-88.2766, 42.6803],
+    zoom: 5.2,
+    height: 220,
+    minWidth: 182,
+    illustration: "side-map-burlington.svg",
+    idea: "Work your way through downtown one bakery stop, burger, or small-batch beer at a time.",
+    places: [
+      {"name": "The Coffee House at Chestnut & Pine", "website": "https://www.burlingtoncoffeehouse.com/", "address": "492 N Pine St", "city": "Burlington", "description": "Grab a latte and a pastry at the corner of Chestnut and Pine.", "position": [-88.2763104, 42.6800292], "offset": [23, 19], "icon": "coffee", "photo": ["side-coffee.jpg", "A scone at The Coffee House at Chestnut & Pine"]},
+      {"name": "Low Daily", "website": "https://www.lowdailybeer.com/", "address": "700 N Pine St", "city": "Burlington", "description": "Pick a fresh pour from this small brewery’s rotating tap list.", "position": [-88.2769766, 42.6809131], "offset": [-16, -28], "icon": "pub", "photo": ["side-low.jpg", "A flight of beers at Low Daily"]},
+      {"name": "The Runaway Micropub & Nanobrewery", "website": "https://www.runawayburlington.com/", "address": "109 E Chestnut St", "city": "Burlington", "description": "Try a small-batch beer in a downtown micropub.", "position": [-88.2774151, 42.6800797], "offset": [-33, -6], "icon": "pub", "photo": ["side-run.jpg", "Beer in a Runaway Micropub glass"]},
+      {"name": "Fred’s World’s Best Burgers", "website": "https://www.freds-burgers.com/", "address": "596 N Pine St", "city": "Burlington", "description": "Test the name for yourself with a burger and a side of fries.", "position": [-88.2767977, 42.6808363], "offset": [19, -27], "icon": "food", "photo": ["side-fred.jpg", "Burgers from Fred’s"]},
+      {"name": "Archives Bar & Grill", "website": "https://www.archivesbarandgrill.com/", "address": "356 N Pine St", "city": "Burlington", "description": "Come for scratch-made pub food and stay for a round of shuffleboard.", "position": [-88.2760959, 42.6797047], "offset": [0, 37], "icon": "food", "photo": ["side-archive.jpg", "Burger from Archives Bar & Grill"]},
+      {"name": "Blackbird Bakery", "website": "https://blackbirdbakeryburlington.com/", "address": "256 E Chestnut St, Suite A", "city": "Burlington", "description": "Go early and pick something sweet from the bakery case.", "position": [-88.2758104, 42.6803479], "offset": [35, -14], "icon": "kringle", "photo": ["side-black.jpg", "Pastry case at Blackbird Bakery"]},
+      {"name": "Hansen’s Ice Cream Parlor", "website": "https://www.hansensicecreamparlor.com/", "address": "129 E Chestnut St", "city": "Burlington", "description": "Choose a scoop, then browse the popcorn and candy.", "position": [-88.2772339, 42.6799923], "offset": [-29, 29], "icon": "kringle", "photo": ["side-hansen.jpg", "Ice cream sundae at Hansen’s"]},
+      {"name": "Campaign Plus", "website": "https://www.campaignplus.gg/", "address": "208 E Chestnut St", "city": "Burlington", "description": "Browse trading cards and tabletop games, or ask what’s playing.", "position": [-88.2763047, 42.6801751], "offset": [48, 20], "icon": "gift", "photo": ["side-campaign.jpg", "Trading cards in play at Campaign Plus"]}
+    ],
+    ideaPhoto: "side-low.jpg"
   }
 };
 
@@ -257,26 +311,31 @@ function select(index) {
 
 function showMap(next) {
   mode = next;
-  const {places} = maps[mode];
+  const {places, origin = [-87.778, 42.794], zoom = 1, illustration} = maps[mode];
+  const [originLng, originLat] = origin;
   mapCategory.value = mode;
   previousMap.disabled = mapCategory.selectedIndex === 0;
   nextMap.disabled = mapCategory.selectedIndex === mapCategory.options.length - 1;
   const projected = places.map(({position: [lng, lat], offset: [dx, dy] = [0, 0]}) => {
-    const x = (lng + 87.778) * longitudeScale;
-    const y = (42.794 - lat) * scale;
+    const x = (lng - originLng) * longitudeScale * zoom;
+    const y = (originLat - lat) * scale * zoom;
     return {x, y, px: x + dx, py: y + dy};
   });
   const leaders = projected.map(({x, y, px, py}) => x === px && y === py ? '' :
     `<path d="M${x} ${y} L${px} ${py}"/><circle cx="${x}" cy="${y}" r="2"/>`).join('');
-  const geography = maps[mode].regional
-    ? '<image href="assets/shore-geography-regional.svg" x="-1240" y="-452.9" width="2299.3" height="1297.2"/>'
-    : '<image href="assets/shore-geography.svg" x="-747.3" y="-22.4" width="1494.5" height="564.7"/>';
-  shore.innerHTML = `<svg class="shore-geography" aria-hidden="true">
-    ${geography}
+  const geography = illustration
+    ? `<image href="assets/${illustration}" x="-430" y="-230" width="860" height="460"/>`
+    : maps[mode].regional
+      ? '<image href="assets/shore-geography-regional.svg" x="-1240" y="-452.9" width="2299.3" height="1297.2"/>'
+      : '<image href="assets/shore-geography.svg" x="-747.3" y="-22.4" width="1494.5" height="564.7"/>';
+  const labels = illustration ? '' : `
     <g class="shore-water-label"><text x="72" y="420" transform="rotate(-69 72 420)">Lake Michigan</text></g>
-    <g class="shore-place-label"><text x="-102" y="373">RACINE</text></g>
+    <g class="shore-place-label"><text x="-102" y="373">RACINE</text></g>`;
+  shore.innerHTML = `<svg class="shore-geography" aria-hidden="true">
+    ${geography}${labels}
     <g class="shore-leaders">${leaders}</g>
   </svg><div class="shore-north" aria-hidden="true"><i></i>N</div>`;
+  document.getElementById('side-map-credit').hidden = !illustration;
   list.replaceChildren();
   places.forEach((place, index) => {
     const {px, py} = projected[index];
@@ -401,16 +460,40 @@ const explorePhotos = {
 const exploreRail = document.getElementById('place-rail');
 const exploreCategory = document.getElementById('explore-category');
 
+function addSideQuestIdea(category, title, intro, image, places) {
+  const headingId = `idea-title-${category}`;
+  document.getElementById('idea-rail').insertAdjacentHTML('beforeend', `
+    <article class="idea-slide" aria-labelledby="${headingId}">
+      <img src="assets/${image}" alt="" loading="lazy">
+      <div class="idea-overlay"><h3 id="${headingId}">${title}</h3><p>${intro}</p></div>
+    </article>`);
+  const recommendations = document.createElement('ul');
+  recommendations.className = 'idea-list';
+  recommendations.hidden = true;
+  recommendations.setAttribute('aria-label', `${title} recommendations`);
+  for (const place of places) {
+    const directions = new URL('https://www.google.com/maps/dir/');
+    directions.searchParams.set('api', '1');
+    directions.searchParams.set('destination', `${place.name}, ${place.address}, ${place.city}, WI`);
+    directions.searchParams.set('dir_action', 'navigate');
+    recommendations.insertAdjacentHTML('beforeend', `
+      <li><div><h4>${place.name}</h4><p class="idea-meta">${place.address}</p><p>${place.description}</p></div>
+      <a class="arrow-link external" href="${directions.href}" aria-label="Directions for ${place.name}">Directions</a></li>`);
+  }
+  document.querySelector('.idea-recommendations').append(recommendations);
+}
+
 for (const option of mapCategory.options) {
   const category = option.value;
   exploreCategory.add(option.cloneNode(true));
 
-  const {places} = maps[category];
+  const {places, idea, ideaPhoto} = maps[category];
+  if (idea) addSideQuestIdea(category, option.text, idea, ideaPhoto, places);
   for (const place of places) {
     const card = document.createElement('article');
     card.className = 'place-card explore-map-card';
     card.dataset.category = category;
-    const photo = explorePhotos[place.name];
+    const photo = place.photo ?? explorePhotos[place.name];
     const heading = document.createElement('h3');
     heading.textContent = place.name;
     const feature = document.createElement('div');

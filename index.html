@@ -9,11 +9,11 @@
 <title>Racine on the Lake</title>
 <link rel="preload" href="assets/body.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=48a26c5ca640">
-<link rel="stylesheet" href="guide.css?v=6a2ed03f3289">
+<link rel="stylesheet" href="guide.css?v=b20ed10da4b0">
 <link rel="stylesheet" href="shore-map.css?v=eaa3c4d1bdd1">
 <script defer src="shoreline.js?v=47ff7a9a945f"></script>
-<script defer src="site.js?v=bdeb77c2fead"></script>
-<script type="module" src="landmarks.js?v=d90aca9aa8a9"></script>
+<script defer src="site.js?v=eab32f62e76e"></script>
+<script type="module" src="landmarks.js?v=da7db479b914"></script>
 </head>
 <body>
 <a class="skip" href="#explore">Skip to explore</a>
@@ -84,6 +84,9 @@
           <option value="kringle">Kringle / Bakeries</option>
           <option value="landmarks">Landmarks</option>
           <option value="outdoors">Outdoors</option>
+          <option value="rochester">Side Quest: Rochester</option>
+          <option value="waterford">Side Quest: Waterford</option>
+          <option value="burlington">Side Quest: Burlington</option>
         </select>
         <div class="rail-controls desktop-arrows" id="map-controls" role="group" aria-label="Browse map categories">
           <button type="button" aria-label="Previous map category" aria-controls="landmarks-map" disabled><span class="rail-arrow previous" aria-hidden="true"></span></button>
@@ -93,6 +96,7 @@
       <div class="map-layout">
         <div id="landmarks-map" class="map-canvas" aria-label="Illustrated maps of Racine">
           <div class="shore-viewport"><div class="shore-chart"></div></div>
+          <a id="side-map-credit" href="https://www.openstreetmap.org/copyright" hidden>© OpenStreetMap contributors</a>
           <div class="shore-selection">
             <div class="shore-caption" aria-live="polite"></div>
             <a class="arrow-link external" id="map-directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=Racine+Art+Museum%2C+441+Main+St%2C+Racine%2C+WI&amp;dir_action=navigate">Directions</a>

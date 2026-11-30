@@ -129,7 +129,7 @@ calendarMore.addEventListener('click', () => {
 showCalendarRange();
 
 const ideaRail = document.getElementById('idea-rail');
-const ideaLists = [...document.querySelectorAll('.idea-list')];
+const ideaLists = document.getElementsByClassName('idea-list');
 const [ideaBack, ideaForward] = document.querySelectorAll('[data-idea-step]');
 let ideaIndex = 0;
 
@@ -139,7 +139,7 @@ function updateIdea() {
   ideaIndex = index;
   ideaBack.disabled = ideaIndex === 0;
   ideaForward.disabled = ideaIndex === ideaLists.length - 1;
-  ideaLists.forEach((list, i) => { list.hidden = i !== ideaIndex; });
+  [...ideaLists].forEach((list, i) => { list.hidden = i !== ideaIndex; });
 }
 
 function scrollIdea(step) {
