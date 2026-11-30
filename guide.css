@@ -121,10 +121,6 @@
 }
 
 /* Stories */
-.stories {
-  background: var(--ink);
-  color: var(--paper);
-}
 .video-playlist { max-width: 360px; }
 .video-playlist #video-picker { width: 100%; margin-bottom: .75rem; }
 .story-player {
@@ -134,13 +130,8 @@
   border: 0;
   background: var(--ink);
 }
-.video-feature .arrow-link { display: inline-block; margin-top: .75rem; color: var(--paper); }
+.video-feature .arrow-link { display: inline-block; margin-top: .75rem; }
 /* Calendar and stays */
-.practical {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 3.1rem clamp(3rem, 7vw, 7.75rem);
-}
 .practical h2 {
   font-size: clamp(1.85rem, 3.7vw, 3.65rem);
   margin-bottom: clamp(1.1rem, 2.6vw, 2.5rem);
@@ -179,7 +170,6 @@
 .event-list h3, .event-list p { overflow-wrap: anywhere; }
 main h1, main h2, .event-list h3, .nav-menu-links a { text-transform: uppercase; }
 main h2 { color: var(--ink); }
-.stories h2 { color: var(--paper); }
 .stay-grid {
   display: flex;
   gap: .9rem;
@@ -197,7 +187,6 @@ main h2 { color: var(--ink); }
 @media (max-width: 760px) {
   .discovery-head { align-items: center; flex-direction: row; }
   .place-card { flex-basis: 73%; }
-  .practical { gap: 2.7rem 1.6rem; }
 }
 @media (max-width: 580px) {
   .discovery-head { margin-bottom: .45rem; gap: .45rem; }
@@ -206,7 +195,6 @@ main h2 { color: var(--ink); }
   .place-rail.single-place .place-card { flex-basis: 100%; }
   .place-type { margin-top: .7rem; }
   .place-description { margin-top: .42rem; font-size: .92rem; }
-  .practical { grid-template-columns: minmax(0, 1fr); }
   .stories { padding-bottom: 2.1rem; }
   .practical { padding-top: 2.6rem; }
 }
@@ -220,7 +208,6 @@ main h2 { color: var(--ink); }
 .explore-map-card > a { min-height: 44px; }
 
 .discovery { padding-block-end: clamp(.8rem, 1.4vw, 1.5rem); }
-.discovery + .map-section { padding-block-start: clamp(1.2rem, 2.4vw, 2.5rem); }
 
 .explore-photo-caption { display: block; margin-top: .3rem; color: var(--muted); font-size: .75rem; }
 
@@ -288,7 +275,6 @@ main h2 { color: var(--ink); }
   background: var(--orange);
   border-color: var(--orange);
 }
-#ideas .rail-controls button:enabled:hover { border-color: var(--ink); }
 .idea-overlay h3::before {
   content: "";
   display: block;
@@ -310,4 +296,41 @@ main h2 { color: var(--ink); }
     gap: 2rem;
   }
   .stories .video-playlist { justify-self: center; width: 100%; }
+}
+
+
+.lake-section {
+  --muted: color-mix(in srgb, var(--paper) 78%, var(--ink));
+  --line: color-mix(in srgb, var(--paper) 32%, var(--ink));
+  --lake-panel: color-mix(in srgb, var(--ink) 88%, var(--paper));
+  background: var(--ink);
+  color: var(--paper);
+}
+.lake-section h2, .lake-section .practical h3,
+.lake-section .rail-controls button, .lake-section .stay-controls button {
+  color: var(--paper);
+}
+#ideas .rail-controls button:enabled {
+  color: var(--ink);
+}
+#ideas .rail-controls button:enabled:hover { border-color: var(--paper); }
+.lake-section .idea-list { background: var(--lake-panel); }
+.lake-section .map-canvas, .lake-section .shore-caption,
+.lake-section .map-stops button { color: var(--paper); }
+.lake-section .shore-caption div > span { color: var(--muted); }
+.lake-section .shore-selection, .lake-section .map-stops,
+.lake-section .map-stops li { border-color: var(--line); }
+.lake-section .map-stops button:hover,
+.lake-section .map-stops button[aria-pressed="true"] { background: var(--lake-panel); }
+.lake-section .rail-controls button:enabled:hover { background: var(--lake-panel); border-color: var(--paper); }
+#ideas .rail-controls button:enabled:hover { background: var(--orange); }
+.lake-section #map-category { border-color: var(--line); }
+.lake-section :is(button, select, a, [tabindex]):focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 3px;
+}
+
+@media (min-width: 800px) {
+  .stay-grid article { flex-basis: 42%; }
+  #events .event-list, #events .events-intro { max-width: 48rem; }
 }
