@@ -156,7 +156,8 @@ const maps = {
       {name: 'O&H Danish Bakery · Douglas Avenue', website: 'https://www.ohdanishbakery.com/locations/danish-bakery/douglas-ave', address: '4917 Douglas Ave', description: 'North Side bakery for kringle and pastries', position: [-87.808258, 42.783048], icon: 'kringle'},
       {name: 'O&H Danish Bakery · Durand Avenue', website: 'https://www.ohdanishbakery.com/locations/danish-bakery/durand-ave', address: '4006 Durand Ave', description: 'South Side bakery with kringle and a café', position: [-87.827322, 42.696918], icon: 'kringle'},
       {name: 'Main Street Bakery', website: 'https://racinedowntown.com/main-street-bakery/', address: '328 Main St', description: 'Downtown bakery for pastries and sweets', position: [-87.783529, 42.730234], offset: [1, 30], icon: 'kringle'},
-      {name: 'Busias XOXO', website: 'https://www.busiasxoxo.com/', address: '210 Third St', description: 'Polish bakery for paczki and kolaczki', position: [-87.783698, 42.730679], offset: [-15, -34], icon: 'kringle'}
+      {name: 'Busias XOXO', website: 'https://www.busiasxoxo.com/', address: '210 Third St', description: 'Polish bakery for paczki and kolaczki', position: [-87.783698, 42.730679], offset: [-15, -34], icon: 'kringle'},
+      {name: 'Lopez Bakery', website: 'https://www.lopezbakeryracine.com/', address: '1667 Douglas Ave', description: 'Mexican bakery for conchas, bolillos, and other pan dulce', position: [-87.7942055, 42.741791], icon: 'kringle', photo: ['explore-lopez-pastries.jpg', 'Colorful conchas and Mexican sweet breads at Lopez Bakery']}
     ]
   },
   gifts: {
