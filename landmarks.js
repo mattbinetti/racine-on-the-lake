@@ -87,15 +87,18 @@ const maps = {
     ]
   },
   regionalBars: {
-    center: [-285, 145],
-    height: 635,
+    center: [-285, 274],
+    height: 530,
     minWidth: 600,
     regional: true,
     color: '#8a493e',
     places: [
-      {name: 'Wildfire Social', website: 'https://www.wildfiresocialwi.com/', address: '6825 Washington Ave', city: 'Mount Pleasant', description: 'Sports bar and grill with wings, cocktails, and game-day TVs', position: [-87.8649716, 42.71923083], icon: 'pub'},
+      {name: 'Wildfire Social', website: 'https://www.wildfiresocialwi.com/', address: '6825 Washington Ave', city: 'Mount Pleasant', description: 'Sports bar and grill with wings, cocktails, and game-day TVs', position: [-87.8649716, 42.71923083], offset: [-28, 12], icon: 'pub'},
       {name: 'Franksville Craft Beer Garden', website: 'https://hopheadscraftbeer.com/beer-garden', address: '9614 Northwestern Ave', city: 'Franksville', description: 'Seasonal outdoor beer garden at Franksville Memorial Park', position: [-87.90489701, 42.7564401], icon: 'pub'},
-      {name: 'Hushers Pub & Grill', website: 'https://restaurantguru.com/Husher-Pub-Racine', address: '9002 6 Mile Rd', city: 'Caledonia', description: 'Neighborhood tavern with burgers and a Friday fish fry', position: [-87.89488619, 42.81429967], icon: 'pub'}
+      {name: 'Boiler Room', website: 'https://members.tlw.org/directory/Details/boiler-room-1935207', address: '5200 Washington Ave, Suite 106', description: 'Neighborhood bar with drinks and pool', position: [-87.84205598, 42.71883688], offset: [10, 12], icon: 'pub'},
+      {name: 'Buckets Pub 2nd Round', website: 'https://bucketspub2ndround.com/', address: '2031 Lathrop Ave', description: 'Sports pub known for wings and burgers', position: [-87.82590456, 42.70556608], icon: 'pub'},
+      {name: 'Angry Brothers Pub', website: 'https://p2bars.com/bars-near-me/angry-brothers-pub/', address: '6501 Washington Ave', city: 'Mount Pleasant', description: 'Sports pub and grill at The Lanes on 20', position: [-87.86009275, 42.71917495], offset: [14, -33], icon: 'pub'},
+      {name: 'Mosquito Inn', website: 'https://members.tlw.org/directory/Details/mosquito-inn-5013855', address: '3208 4 Mile Rd', city: 'Caledonia', description: 'Neighborhood tavern with a rustic bar and pub food', position: [-87.81922785, 42.78465058], icon: 'pub'}
     ]
   },
   downtownFood: {
@@ -373,7 +376,10 @@ const explorePhotos = {
   'Evelyn’s Club Main': ['explore-evelyns.jpg', 'Evelyn’s Club Main'],
   'Wildfire Social': ['explore-wildfire.jpg', 'Fire feature and seating at Wildfire Social'],
   'Franksville Craft Beer Garden': ['explore-franksville-beer.jpg', 'Outdoor seating at Franksville Craft Beer Garden'],
-  'Hushers Pub & Grill': ['explore-hushers.jpg', 'Street view of Hushers Pub & Grill'],
+  'Boiler Room': ['explore-boiler-room.jpg', 'Beer at the Boiler Room with a pool table behind it'],
+  'Buckets Pub 2nd Round': ['explore-buckets-pub.jpg', 'Burger from Buckets Pub 2nd Round'],
+  'Angry Brothers Pub': ['explore-angry-brothers.jpg', 'Entrance to Angry Brothers Pub'],
+  'Mosquito Inn': ['explore-mosquito-inn.jpg', 'Inside Mosquito Inn'],
   'Pub on Wisconsin': ['explore-pub-on-wisconsin.jpg', 'Bloody Mary and beer chaser at Pub on Wisconsin'],
   'The Void': ['explore-void-interior.jpg', 'Bar and seating inside The Void'],
   'The Ivanhoe Pub & Eatery': ['explore-ivanhoe-interior.jpg', 'Bar and pool table inside The Ivanhoe'],
