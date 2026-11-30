@@ -115,11 +115,15 @@ const maps = {
     ]
   },
   regionalFood: {
-    center: [-185, 255],
-    height: 650,
-    minWidth: 466,
+    center: [-185, 349],
+    height: 850,
+    minWidth: 410,
     regional: true,
     places: [
+      {"name": "Douglas Avenue Diner", "website": "https://douglasavenuediner.com/", "address": "5121 Douglas Ave", "description": "Retro diner with breakfast plates and a Friday fish fry", "position": [-87.809943, 42.786631], "offset": [-26, -5], "icon": "food", "photo": ["explore-douglas-avenue-diner.jpg", "Vintage memorabilia and booths at Douglas Avenue Diner"]},
+      {"name": "Lee’s Deli", "website": "https://leesdeliracine.com/", "address": "2615 Washington Ave", "description": "A Racine deli serving stacked subs since 1971", "position": [-87.809859, 42.714596], "offset": [-15, 17], "icon": "food", "photo": ["explore-lees-deli.jpg", "A tray of deli sandwiches from Lee’s Deli"]},
+      {"name": "HobNob", "website": "https://www.thehobnob.com/", "address": "277 S Sheridan Rd", "description": "Lakeside Wisconsin supper club for steaks and seafood", "position": [-87.809568, 42.663392], "offset": [0, 0], "icon": "food", "photo": ["explore-hobnob.jpg", "The dining room at HobNob"]},
+      {"name": "Mangia Pane Market", "website": "https://www.mangiapanemarket.com/", "address": "2310 S Green Bay Rd, Suite M", "description": "Italian deli with focaccia sandwiches, baked goods, and pantry staples", "position": [-87.852331, 42.703595], "offset": [-14, 0], "icon": "food", "photo": ["explore-mangia-pane.jpg", "Shelves of Italian groceries inside Mangia Pane Market"]},
       {name: 'Wells Brothers', website: 'https://wellsbrosracine.com/', address: '2148 Mead St', description: 'Thin-crust pizza since 1921', position: [-87.792589, 42.703586], offset: [32, 12], icon: 'food'},
       {name: 'Meli Café Pancake House', website: 'https://www.melicafetogo.com/', address: '1158 Prairie Dr', city: 'Mount Pleasant', description: 'Pancakes, breakfast skillets, and chicken and waffles', position: [-87.866773, 42.720036], icon: 'food', photo: ['explore-meli-pancake-house.jpg', 'A stack of pancakes at Meli Café Pancake House']},
       {name: 'Sebastian’s', website: 'https://www.sebastiansracine.com/', address: '6025 Douglas Ave', city: 'Caledonia', description: 'Steaks, seafood, and classic cocktails', position: [-87.823148, 42.799860], icon: 'food', photo: ['explore-sebastians.jpg', 'The dining room at Sebastian’s']},
@@ -516,7 +520,8 @@ addIdea('cocktails', 'Sip & Savor', 'Make an evening of it with a rooftop drink,
 addIdea('breakfast', 'Rise and Shine', 'Make breakfast the plan, from chicken and waffles to pancakes and mimosa flights.', 'explore-maple.jpg', [
   {...regionalFood.find(place => place.name === 'Meli Café Pancake House'), description: 'Go sweet and savory with chicken and waffles.'},
   downtownFood.find(place => place.name === 'The Maple Table'),
-  regionalFood.find(place => place.name === 'Blueberry Hilltop Cafe')
+  regionalFood.find(place => place.name === 'Blueberry Hilltop Cafe'),
+  regionalFood.find(place => place.name === 'Douglas Avenue Diner')
 ]);
 
 for (const option of mapCategory.options) {
