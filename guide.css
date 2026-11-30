@@ -124,7 +124,6 @@
 .stories {
   background: var(--ink);
   color: var(--paper);
-  --link-arrow: var(--orange);
 }
 .video-playlist { max-width: 360px; }
 .video-playlist #video-picker { width: 100%; margin-bottom: .75rem; }
@@ -162,8 +161,12 @@
 }
 .event-list time {
   display: grid;
-  justify-items: start;
-  color: var(--orange-ink);
+  justify-items: center;
+  justify-self: start;
+  min-width: 2.7rem;
+  padding: .35rem .24rem;
+  background: var(--orange);
+  color: var(--ink);
   font-variant-numeric: tabular-nums;
 }
 .event-list time span { font-size: .69rem; line-height: 1.15; font-weight: 750; text-transform: uppercase; letter-spacing: .07em; }
@@ -175,6 +178,8 @@
 .practical .event-meta { font-weight: 700; }
 .event-list h3, .event-list p { overflow-wrap: anywhere; }
 main h1, main h2, .event-list h3, .nav-menu-links a { text-transform: uppercase; }
+main h2 { color: var(--ink); }
+.stories h2 { color: var(--paper); }
 .stay-grid {
   display: flex;
   gap: .9rem;
