@@ -22,6 +22,11 @@
   font-weight: 700;
   cursor: pointer;
 }
+#explore-category, #map-category {
+  color: var(--orange);
+  background-color: var(--ink);
+  border-color: var(--ink);
+}
 #map-category { max-width: 64%; }
 .shore-viewport {
   position: relative;
