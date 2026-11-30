@@ -180,7 +180,7 @@ const maps = {
     ]
   },
   rochester: {
-    center: [0, 0],
+    center: [-48, 0],
     origin: [-88.2217, 42.7411],
     zoom: 3.2,
     height: 205,
@@ -191,8 +191,7 @@ const maps = {
       {"name": "DW Coffee", "website": "https://www.dwcoffeeshop.com/", "address": "201 W Main St", "city": "Rochester", "description": "Start with an espresso and a bite at this downtown café.", "position": [-88.2253809, 42.7412109], "offset": [-23, -23], "icon": "coffee", "photo": ["side-dw.jpg", "Coffee and a pastry from DW Coffee"]},
       {"name": "Fox & Fork", "website": "https://foxandfork.com/", "address": "203 W Main St", "city": "Rochester", "description": "Browse antiques and candles, then see what’s pouring at the wine bar.", "position": [-88.2254075, 42.7412107], "offset": [18, -31], "icon": "gift", "photo": ["side-fox.jpg", "Antiques and home goods inside Fox & Fork"]},
       {"name": "Chances Food & Spirits", "website": "https://www.chancesfood.com/", "address": "205 W Main St", "city": "Rochester", "description": "Settle into a historic tavern for dinner or a Friday fish fry.", "position": [-88.2254341, 42.7412104], "offset": [-20, 25], "icon": "food", "photo": ["side-chances.jpg", "Lunch at Chances Food & Spirits"]},
-      {"name": "New to You", "website": "https://localvintagestores.com/wisconsin/rochester/store/new-to-you/", "address": "200 W Main St", "city": "Rochester", "description": "Dig through the consignment racks for a one-of-a-kind find.", "position": [-88.2253831, 42.7413255], "offset": [15, 30], "icon": "gift", "photo": ["side-new.jpg", "Jewelry and accessories inside New to You"]},
-      {"name": "Millgate General Store", "website": "https://millgatestore.com/", "address": "151 Millgate Dr", "city": "Burlington", "description": "Pick up a scratch-made deli lunch and snacks for the road.", "position": [-88.2175623, 42.740719], "offset": [0, 0], "icon": "food", "photo": ["side-mill.jpg", "Deli sandwich at Millgate General Store"]}
+      {"name": "New to You", "website": "https://localvintagestores.com/wisconsin/rochester/store/new-to-you/", "address": "200 W Main St", "city": "Rochester", "description": "Dig through the consignment racks for a one-of-a-kind find.", "position": [-88.2253831, 42.7413255], "offset": [15, 30], "icon": "gift", "photo": ["side-new.jpg", "Jewelry and accessories inside New to You"]}
     ],
     ideaPhoto: "side-fox.jpg"
   },
