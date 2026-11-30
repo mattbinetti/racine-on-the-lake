@@ -124,6 +124,7 @@
 .stories {
   background: var(--ink);
   color: var(--paper);
+  --link-arrow: var(--orange);
 }
 .video-playlist { max-width: 360px; }
 .video-playlist #video-picker { width: 100%; margin-bottom: .75rem; }
@@ -135,7 +136,6 @@
   background: var(--ink);
 }
 .video-feature .arrow-link { display: inline-block; margin-top: .75rem; color: var(--paper); }
-.video-feature .arrow-link::after { background-color: var(--orange); }
 /* Calendar and stays */
 .practical {
   display: grid;
