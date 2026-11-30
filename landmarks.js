@@ -167,11 +167,13 @@ const maps = {
     ]
   },
   kringle: {
-    center: [-95, 292],
-    height: 535,
-    minWidth: 300,
+    center: [-166, 300],
+    height: 590,
+    minWidth: 350,
+    regional: true,
     places: [
       {name: 'Bendtsen’s Bakery', website: 'https://bendtsensbakery.myshopify.com/', address: '3200 Washington Ave', description: 'Hand-formed Danish kringle since 1934', position: [-87.817448, 42.718761], icon: 'kringle'},
+      {name: 'O&H Danish Bakery · Highway 20', website: 'https://www.ohdanishbakery.com/locations/danish-bakery/racine-wi', address: '5910 Washington Ave', city: 'Mount Pleasant', description: 'Viking-inspired bakery with Danish kringle, coffee, and made-to-order sandwiches', position: [-87.851552, 42.719118], icon: 'kringle', photo: ['hero-bakery-wide.jpg', 'Inside the O&H Danish Bakery on Highway 20']},
       {name: 'O&H Danish Bakery · Douglas Avenue', website: 'https://www.ohdanishbakery.com/locations/danish-bakery/douglas-ave', address: '4917 Douglas Ave', description: 'North Side bakery for kringle and pastries', position: [-87.808258, 42.783048], icon: 'kringle'},
       {name: 'O&H Danish Bakery · Durand Avenue', website: 'https://www.ohdanishbakery.com/locations/danish-bakery/durand-ave', address: '4006 Durand Ave', description: 'South Side bakery with kringle and a café', position: [-87.827322, 42.696918], icon: 'kringle'},
       {name: 'Main Street Bakery', website: 'https://racinedowntown.com/main-street-bakery/', address: '328 Main St', description: 'Downtown bakery for pastries and sweets', position: [-87.783529, 42.730234], offset: [1, 30], icon: 'kringle'},
