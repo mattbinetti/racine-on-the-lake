@@ -215,3 +215,14 @@ main h1, main h2, .event-list h3, .nav-menu-links a { text-transform: uppercase;
 .discovery + .map-section { padding-block-start: clamp(1.2rem, 2.4vw, 2.5rem); }
 
 .explore-photo-caption { display: block; margin-top: .3rem; color: var(--muted); font-size: .75rem; }
+
+.instagram-wall { max-width: 34rem; container-type: inline-size; }
+.instagram-wall iframe {
+  display: block;
+  width: 100%;
+  height: 34rem;
+  height: calc(13rem + 67cqw);
+  border: 0;
+  background: #fff;
+}
+.instagram-wall .arrow-link { margin-top: .75rem; }
