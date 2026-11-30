@@ -98,6 +98,14 @@ const calendarPicker = document.getElementById('calendar-picker');
 const calendarRanges = document.querySelectorAll('[data-calendar-range]');
 const calendarMore = document.getElementById('calendar-more');
 
+const ongoingEvents = document.getElementById('ongoing-events').content.children;
+for (const [index, range] of calendarRanges.entries()) {
+  for (const event of ongoingEvents) {
+    if (index + 2 <= Number(event.dataset.lastRange)) range.append(event.cloneNode(true));
+  }
+}
+
+
 function showCalendarRange(expanded = false) {
   let hasMore = false;
   for (const range of calendarRanges) {
