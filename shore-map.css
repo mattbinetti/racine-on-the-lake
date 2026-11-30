@@ -161,7 +161,7 @@
   text-align: left;
 }
 .map-stops button:hover { background: #f0f2eb; }
-.map-stops button[aria-pressed="true"] { background: #eaf1ed; }
+.map-stops button[aria-pressed="true"] { background: var(--lake-tint); }
 .map-stops button[aria-pressed="true"] .shore-stop-icon { background: var(--pin); color: white; }
 .category-picker:focus-visible, .shore-pin:focus-visible, .map-stops button:focus-visible {
   outline: 2px solid #174b78;

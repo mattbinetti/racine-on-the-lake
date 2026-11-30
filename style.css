@@ -12,6 +12,9 @@
   --ink: #142f39;
   --muted: #53636a;
   --paper: #fbfaf6;
+  --lake-tint: #e7efef;
+  --orange: #f27952;
+  --orange-ink: #9e3d23;
   --line: #cdd4d2;
   --blue: #165b9a;
   --gutter: clamp(1.2rem, 5.5vw, 6rem);
@@ -125,7 +128,7 @@ footer { background: var(--ink); color: #fbfaf6; padding: clamp(2.4rem, 4.5vw, 4
   border-radius: 50%;
   color: #fbfaf6;
 }
-.footer-socials a:hover { background: #2b454f; }
+.footer-socials a:hover { background: var(--orange); border-color: var(--orange); color: var(--ink); }
 .footer-socials svg { width: 20px; height: 20px; }
 .credits { padding-block: clamp(2rem, 5vw, 5rem); max-width: 860px; }
 .credits h1 { margin: 2rem 0 1rem; letter-spacing: -.055em; font-size: clamp(2rem, 5vw, 4rem); line-height: 1; }
