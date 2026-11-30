@@ -387,7 +387,7 @@ const explorePhotos = {
   'Buckets Pub 2nd Round': ['explore-buckets-pub.jpg', 'Burger from Buckets Pub 2nd Round'],
   'Kayla’s': ['explore-kaylas-bloody-mary.jpg', 'Loaded Bloody Mary at Kayla’s'],
   'Suds & Grub': ['explore-suds-grub.jpg', 'Burger and fries at Suds & Grub'],
-  'Oh Dennis! Saloon & Charcoal House': ['explore-oh-dennis.jpg', 'Food cooking over the open grill at Oh Dennis!'],
+  'Oh Dennis! Saloon & Charcoal House': ['explore-oh-dennis-ribs.jpg', 'Barbecue ribs and grilled toast at Oh Dennis!'],
   'Angry Brothers Pub': ['explore-angry-brothers.jpg', 'Entrance to Angry Brothers Pub'],
   'Mosquito Inn': ['explore-mosquito-inn.jpg', 'Inside Mosquito Inn'],
   'Pub on Wisconsin': ['explore-pub-on-wisconsin.jpg', 'Bloody Mary and beer chaser at Pub on Wisconsin'],
