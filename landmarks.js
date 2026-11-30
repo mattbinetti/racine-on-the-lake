@@ -86,6 +86,18 @@ const maps = {
       {name: 'Buca’s Bar & Grill', website: 'https://restaurantguru.com/Bucas-Bar-and-Grill-Racine', address: '4234 Douglas Ave', description: 'Local bar and grill with pub food', position: [-87.803990, 42.773487], icon: 'pub'}
     ]
   },
+  regionalBars: {
+    center: [-285, 145],
+    height: 635,
+    minWidth: 600,
+    regional: true,
+    color: '#8a493e',
+    places: [
+      {name: 'Wildfire Social', website: 'https://www.wildfiresocialwi.com/', address: '6825 Washington Ave', city: 'Mount Pleasant', description: 'Sports bar and grill with wings, cocktails, and game-day TVs', position: [-87.8649716, 42.71923083], icon: 'pub'},
+      {name: 'Franksville Craft Beer Garden', website: 'https://hopheadscraftbeer.com/beer-garden', address: '9614 Northwestern Ave', city: 'Franksville', description: 'Seasonal outdoor beer garden at Franksville Memorial Park', position: [-87.90489701, 42.7564401], icon: 'pub'},
+      {name: 'Hushers Pub & Grill', website: 'https://restaurantguru.com/Husher-Pub-Racine', address: '9002 6 Mile Rd', city: 'Caledonia', description: 'Neighborhood tavern with burgers and a Friday fish fry', position: [-87.89488619, 42.81429967], icon: 'pub'}
+    ]
+  },
   downtownFood: {
     center: [-24, 376],
     height: 220,
@@ -359,6 +371,9 @@ const explorePhotos = {
   'Pepi’s Pub & Grill': ['explore-pepis.jpg', 'Pepi’s Pub & Grill storefront'],
   'Eave': ['explore-eave.jpg', 'Outdoor seating at Eave’s rooftop lounge'],
   'Evelyn’s Club Main': ['explore-evelyns.jpg', 'Evelyn’s Club Main'],
+  'Wildfire Social': ['explore-wildfire.jpg', 'Fire feature and seating at Wildfire Social'],
+  'Franksville Craft Beer Garden': ['explore-franksville-beer.jpg', 'Outdoor seating at Franksville Craft Beer Garden'],
+  'Hushers Pub & Grill': ['explore-hushers.jpg', 'Street view of Hushers Pub & Grill'],
   'Pub on Wisconsin': ['explore-pub-on-wisconsin.jpg', 'Bloody Mary and beer chaser at Pub on Wisconsin'],
   'The Void': ['explore-void-interior.jpg', 'Bar and seating inside The Void'],
   'The Ivanhoe Pub & Eatery': ['explore-ivanhoe-interior.jpg', 'Bar and pool table inside The Ivanhoe'],
