@@ -400,7 +400,7 @@ const explorePhotos = {
   'Chit Chaat': ['explore-chit-chaat.jpg', 'Dishes from Chit Chaat'],
   'Olde Madrid': ['explore-olde-madrid.jpg', 'Tapas and other dishes at Olde Madrid'],
   'Sticky Rice': ['explore-sticky-rice.jpg', 'Food from Sticky Rice Thai'],
-  'The New Cafe & Cantina': ['explore-new-cafe.jpg', 'The New Cafe & Cantina storefront'],
+  'The New Cafe & Cantina': ['explore-new-cafe-food.jpg', 'Carnitas bowl at The New Cafe & Cantina'],
   'Red Onion Cafe': ['explore-red-onion.jpg', 'Inside Red Onion Cafe'],
   'Kewpee Sandwich Shop': ['explore-kewpee.jpg', 'Kewpee Sandwich Shop on Wisconsin Avenue'],
   'Salute Italian Restaurant': ['explore-salute.jpg', 'Salute Italian Restaurant storefront'],
@@ -410,11 +410,11 @@ const explorePhotos = {
   'Meli’s Breakfast & Tacos': ['explore-meli.jpg', 'Dishes from Meli’s Breakfast & Tacos'],
   'Kabab & Grill': ['explore-kabab.jpg', 'Inside Kabab & Grill'],
   'Infusino’s Restaurant & Pizzeria': ['explore-infusinos.jpg', 'Pizza from Infusino’s Restaurant & Pizzeria'],
-  'La Mexicana': ['explore-la-mexicana.jpg', 'La Mexicana grocery and taqueria'],
-  'Taqueria Arandas': ['explore-arandas.jpg', 'Taqueria Arandas exterior'],
+  'La Mexicana': ['explore-la-mexicana-food.jpg', 'Tacos at La Mexicana'],
+  'Taqueria Arandas': ['explore-arandas-food.jpg', 'Tacos at Taqueria Arandas'],
   'Taqueria Gran Morelos': ['explore-gran-morelos.jpg', 'Food at Taqueria Gran Morelos'],
-  'La Tapatía': ['explore-la-tapatia.jpg', 'La Tapatía storefront on Mead Street'],
-  'La Esquina Cantina': ['explore-la-esquina.jpg', 'Inside La Esquina Cantina']
+  'La Tapatía': ['explore-la-tapatia-food.jpg', 'Tacos with avocado at La Tapatía'],
+  'La Esquina Cantina': ['explore-la-esquina-food.jpg', 'Tacos at La Esquina Cantina']
 };
 const exploreRail = document.getElementById('place-rail');
 const exploreCategory = document.getElementById('explore-category');
