@@ -231,11 +231,7 @@ const caption = canvas.querySelector('.shore-caption');
 const selections = {};
 const scale = 520 / .093;
 const longitudeScale = scale * Math.cos(42.75 * Math.PI / 180);
-function randomCategoryIndex(picker) {
-  return Math.floor(Math.random() * picker.options.length);
-}
-
-let mode = mapCategory.options[randomCategoryIndex(mapCategory)].value;
+let mode;
 
 function layoutChart() {
   const {center: [centerX, centerY], height: minHeight = 285, minWidth = 245} = maps[mode];
@@ -319,13 +315,11 @@ function showMap(next) {
   });
   layoutChart();
   select(selections[mode] ?? 0);
+  if (exploreCategory.value !== mode) {
+    exploreCategory.value = mode;
+    exploreCategory.dispatchEvent(new Event('change'));
+  }
 }
-
-mapCategory.addEventListener('change', () => showMap(mapCategory.value));
-previousMap.addEventListener('click', () => showMap(mapCategory.options[mapCategory.selectedIndex - 1].value));
-nextMap.addEventListener('click', () => showMap(mapCategory.options[mapCategory.selectedIndex + 1].value));
-showMap(mode);
-new ResizeObserver(layoutChart).observe(viewport);
 
 const explorePhotos = {
   'Hye Ground Cafe': ['explore-hye.jpg', 'Inside Hye Ground Cafe in downtown Racine'],
@@ -458,5 +452,14 @@ for (const option of mapCategory.options) {
     exploreRail.append(card);
   }
 }
-exploreCategory.selectedIndex = randomCategoryIndex(exploreCategory);
+exploreCategory.addEventListener('change', () => {
+  if (exploreCategory.value !== mode) showMap(exploreCategory.value);
+});
+mapCategory.addEventListener('change', () => showMap(mapCategory.value));
+previousMap.addEventListener('click', () => showMap(mapCategory.options[mapCategory.selectedIndex - 1].value));
+nextMap.addEventListener('click', () => showMap(mapCategory.options[mapCategory.selectedIndex + 1].value));
+
+new ResizeObserver(layoutChart).observe(viewport);
+const startingIndex = Math.floor(Math.random() * mapCategory.options.length);
+showMap(mapCategory.options[startingIndex].value);
 exploreRail.dispatchEvent(new Event('explore-ready'));
