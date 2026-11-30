@@ -67,7 +67,8 @@ const maps = {
       {name: 'Eave', website: 'https://www.hotelverdant.com/dine/eave', address: '500 Main St', description: 'Rooftop cocktails at Hotel Verdant', position: [-87.782829, 42.726831], offset: [6, 35], icon: 'pub'},
       {name: 'Evelyn’s Club Main', website: 'https://www.poolhalls.org/bar/evelyns-club-main-racine-wi/', address: '331 Main St', description: 'Historic dive bar with live music and comedy', position: [-87.783369, 42.730227], offset: [-4, 2], icon: 'pub'},
       {name: 'The Void', website: 'https://racinedowntown.com/thevoid/', address: '213 Sixth St', description: 'Retro dive bar with live music and arcade games', position: [-87.783307, 42.726776], offset: [45, 9], icon: 'pub'},
-      {name: 'The Ivanhoe Pub & Eatery', website: 'https://www.theivanhoepub.com/', address: '231 Main St', description: 'Historic Irish pub with whiskey and pub fare', position: [-87.783680, 42.731735], offset: [40, -13], icon: 'pub'}
+      {name: 'The Ivanhoe Pub & Eatery', website: 'https://www.theivanhoepub.com/', address: '231 Main St', description: 'Historic Irish pub with whiskey and pub fare', position: [-87.783680, 42.731735], offset: [40, -13], icon: 'pub'},
+      {"name": "Tulip Tavern", "website": "https://www.facebook.com/p/The-Tulip-Tavern-61569140570007/", "address": "509 Sixth St", "description": "Craft cocktails, spritzes, and free skee-ball", "position": [-87.7862471, 42.7264465], "offset": [-22, 30], "icon": "pub", "photo": ["explore-tulip.jpg", "Cocktails at Tulip Tavern"]}
     ]
   },
   douglasBars: {
@@ -109,7 +110,8 @@ const maps = {
       {name: 'Kewpee Sandwich Shop', website: 'https://www.travelwisconsin.com/food-drink/cafes-coffee-shops/kewpee-sandwich-shop', address: '520 Wisconsin Ave', description: 'Classic burger counter', position: [-87.784158, 42.727633], offset: [-11, 35], icon: 'food'},
       {name: 'Salute Italian Restaurant', website: 'https://www.saluteitalianracine.com/', address: '314 Main St', description: 'Italian classics on Main Street', position: [-87.783563, 42.730404], offset: [-15, -33], icon: 'food'},
       {name: 'Joey’s Yardarm', website: 'https://www.joeysyardarm.com/', address: '920 Erie St', description: 'Nautical pub known for seafood and fish fry', position: [-87.787145, 42.732128], offset: [29, -36], icon: 'food'},
-      {name: 'Kouzena 220', website: 'https://www.kouzena220.com/', address: '220 Sixth St', description: 'Greek gyros, souvlaki, and saganaki', position: [-87.783396, 42.726882], offset: [14, 55], icon: 'food'}
+      {name: 'Kouzena 220', website: 'https://www.kouzena220.com/', address: '220 Sixth St', description: 'Greek gyros, souvlaki, and saganaki', position: [-87.783396, 42.726882], offset: [14, 55], icon: 'food'},
+      {"name": "The Maple Table", "website": "https://www.themapletable.com/", "address": "520 Main St", "description": "Breakfast, brunch, and mimosa flights on Monument Square", "position": [-87.7828116, 42.7267482], "offset": [22, -24], "icon": "food", "photo": ["explore-maple.jpg", "Brunch at The Maple Table"]}
     ]
   },
   regionalFood: {
@@ -126,7 +128,8 @@ const maps = {
       {name: 'Taqueria Gran Morelos', website: 'https://taqueriagranmorelos.com/', address: '1141 N Memorial Dr', description: 'Taqueria with soft and crunchy tacos', position: [-87.800116, 42.735052], offset: [-21, -12]},
       {name: 'La Tapatía', website: 'https://restaurantguru.com/La-Tapatia-Racine', address: '1951 Mead St', description: 'Neighborhood spot for tacos and tamales', position: [-87.792475, 42.706805], offset: [0, -21]},
       {name: 'La Esquina Cantina', website: 'https://restaurantguru.com/La-Esquina-Cantina-Racine', address: '2005 Taylor Ave', description: 'Mexican cantina with tacos and drinks', position: [-87.810080, 42.705374]},
-      {name: 'Oh Dennis! Saloon & Charcoal House', website: 'https://www.restaurantji.com/wi/racine/oh-dennis-saloon-and-charcoal-house-/', address: '4301 Douglas Ave', description: 'Slow-cooked ribs and steaks from an open charcoal grill', position: [-87.803870, 42.774390], icon: 'food'}
+      {name: 'Oh Dennis! Saloon & Charcoal House', website: 'https://www.restaurantji.com/wi/racine/oh-dennis-saloon-and-charcoal-house-/', address: '4301 Douglas Ave', description: 'Slow-cooked ribs and steaks from an open charcoal grill', position: [-87.803870, 42.774390], icon: 'food'},
+      {"name": "Blueberry Hilltop Cafe", "website": "https://blueberryhilltopcafe.getsauce.com/", "address": "3429 Spring St", "description": "Pancakes, skillets, and diner breakfasts", "position": [-87.820009, 42.7312985], "offset": [-13, 4], "icon": "food", "photo": ["explore-blueberry.jpg", "Eggs and French toast at Blueberry Hilltop Cafe"]}
     ]
   },
   coffee: {
@@ -460,7 +463,7 @@ const explorePhotos = {
 const exploreRail = document.getElementById('place-rail');
 const exploreCategory = document.getElementById('explore-category');
 
-function addSideQuestIdea(category, title, intro, image, places) {
+function addIdea(category, title, intro, image, places) {
   const headingId = `idea-title-${category}`;
   document.getElementById('idea-rail').insertAdjacentHTML('beforeend', `
     <article class="idea-slide" aria-labelledby="${headingId}">
@@ -474,7 +477,7 @@ function addSideQuestIdea(category, title, intro, image, places) {
   for (const place of places) {
     const mapLink = new URL('https://www.google.com/maps/search/');
     mapLink.searchParams.set('api', '1');
-    mapLink.searchParams.set('query', `${place.name}, ${place.address}, ${place.city}, WI`);
+    mapLink.searchParams.set('query', `${place.name}, ${place.address}, ${place.city ?? 'Racine'}, WI`);
     recommendations.insertAdjacentHTML('beforeend', `
       <li><div><h4>${place.name}</h4><p class="idea-meta">${place.address}</p><p>${place.description}</p></div>
       <a class="arrow-link external" href="${mapLink.href}" aria-label="Map it: ${place.name}">Map it</a></li>`);
@@ -482,12 +485,32 @@ function addSideQuestIdea(category, title, intro, image, places) {
   document.querySelector('.idea-recommendations').append(recommendations);
 }
 
+const downtownBars = maps.downtownBars.places;
+const downtownFood = maps.downtownFood.places;
+const regionalFood = maps.regionalFood.places;
+
+addIdea('tacos', 'Tacos, Tacos, Tacos', 'Pick a favorite filling or order one of each.', 'explore-la-tapatia-food.jpg', [
+  regionalFood.find(place => place.name === 'La Tapatía'),
+  regionalFood.find(place => place.name === 'Taqueria Arandas'),
+  regionalFood.find(place => place.name === 'La Mexicana')
+]);
+addIdea('cocktails', 'Fine Cocktails', 'Make an evening of it with a rooftop drink, a spritz, or a classic Old Fashioned.', 'explore-eave-cocktails.jpg', [
+  {name: 'Sebastian’s', address: '6025 Douglas Ave', city: 'Caledonia', description: 'Try the single-barrel Old Fashioned with a Traverse City cherry.'},
+  downtownBars.find(place => place.name === 'Eave'),
+  downtownBars.find(place => place.name === 'Tulip Tavern')
+]);
+addIdea('breakfast', 'Rise and Shine', 'Make breakfast the plan, from chicken and waffles to pancakes and mimosa flights.', 'explore-maple.jpg', [
+  {name: 'Meli Café Pancake House', address: '1158 Prairie Dr', city: 'Racine', description: 'Go sweet and savory with chicken and waffles.'},
+  downtownFood.find(place => place.name === 'The Maple Table'),
+  regionalFood.find(place => place.name === 'Blueberry Hilltop Cafe')
+]);
+
 for (const option of mapCategory.options) {
   const category = option.value;
   exploreCategory.add(option.cloneNode(true));
 
   const {places, idea, ideaPhoto} = maps[category];
-  if (idea) addSideQuestIdea(category, option.text, idea, ideaPhoto, places);
+  if (idea) addIdea(category, option.text, idea, ideaPhoto, places);
   for (const place of places) {
     const card = document.createElement('article');
     card.className = 'place-card explore-map-card';
