@@ -83,7 +83,8 @@ const maps = {
       {name: 'The Beacon Tavern and Grill', website: 'https://www.facebook.com/beaconracine/', address: '3113 Douglas Ave', description: 'Neighborhood tavern and grill', position: [-87.800411, 42.757829], offset: [34, 3], icon: 'pub'},
       {name: 'Olde MKE Pub', website: 'https://www.restaurantji.com/wi/racine/olde-mke-pub-/', address: '2328 Douglas Ave', description: 'Neighborhood pub on Douglas Avenue', position: [-87.798351, 42.750181], icon: 'pub'},
       {name: 'Ron’s Sports Bar', website: 'https://www.discoverdouglasavenue.com/businesses/douglas-avenue-bars/', address: '3422 Douglas Ave', description: 'North Side sports bar', position: [-87.801822, 42.761613], icon: 'pub'},
-      {name: 'Buca’s Bar & Grill', website: 'https://restaurantguru.com/Bucas-Bar-and-Grill-Racine', address: '4234 Douglas Ave', description: 'Local bar and grill with pub food', position: [-87.803990, 42.773487], icon: 'pub'}
+      {name: 'Buca’s Bar & Grill', website: 'https://restaurantguru.com/Bucas-Bar-and-Grill-Racine', address: '4234 Douglas Ave', description: 'Local bar and grill with pub food', position: [-87.803990, 42.773487], icon: 'pub'},
+      {name: 'Suds & Grub', website: 'https://www.facebook.com/sudsgrubbargrill/', address: '4507 Douglas Ave', description: 'Neighborhood bar for burgers, cheese curds, and wings', position: [-87.805688, 42.777669], offset: [-15, -9], icon: 'pub'}
     ]
   },
   regionalBars: {
@@ -133,7 +134,8 @@ const maps = {
       {name: 'Taqueria Arandas', website: 'https://www.restaurantji.com/wi/racine/taqueria-arandas-/', address: '1501 Prospect St', description: 'Taqueria serving pastor, asada, and more', position: [-87.798772, 42.734159], offset: [19, -10]},
       {name: 'Taqueria Gran Morelos', website: 'https://taqueriagranmorelos.com/', address: '1141 N Memorial Dr', description: 'Taqueria with soft and crunchy tacos', position: [-87.800116, 42.735052], offset: [-21, -12]},
       {name: 'La Tapatía', website: 'https://restaurantguru.com/La-Tapatia-Racine', address: '1951 Mead St', description: 'Neighborhood spot for tacos and tamales', position: [-87.792475, 42.706805], offset: [0, -21]},
-      {name: 'La Esquina Cantina', website: 'https://restaurantguru.com/La-Esquina-Cantina-Racine', address: '2005 Taylor Ave', description: 'Mexican cantina with tacos and drinks', position: [-87.810080, 42.705374]}
+      {name: 'La Esquina Cantina', website: 'https://restaurantguru.com/La-Esquina-Cantina-Racine', address: '2005 Taylor Ave', description: 'Mexican cantina with tacos and drinks', position: [-87.810080, 42.705374]},
+      {name: 'Oh Dennis! Saloon & Charcoal House', website: 'https://www.restaurantji.com/wi/racine/oh-dennis-saloon-and-charcoal-house-/', address: '4301 Douglas Ave', description: 'Slow-cooked ribs and steaks from an open charcoal grill', position: [-87.803870, 42.774390], icon: 'food'}
     ]
   },
   coffee: {
@@ -383,7 +385,9 @@ const explorePhotos = {
   'Franksville Craft Beer Garden': ['explore-franksville-beer.jpg', 'Outdoor seating at Franksville Craft Beer Garden'],
   'Boiler Room': ['explore-boiler-room.jpg', 'Beer at the Boiler Room with a pool table behind it'],
   'Buckets Pub 2nd Round': ['explore-buckets-pub.jpg', 'Burger from Buckets Pub 2nd Round'],
-  'Kayla’s': ['explore-kaylas.jpg', 'Outdoor seating at Kayla’s on Lathrop Avenue'],
+  'Kayla’s': ['explore-kaylas-bloody-mary.jpg', 'Loaded Bloody Mary at Kayla’s'],
+  'Suds & Grub': ['explore-suds-grub.jpg', 'Burger and fries at Suds & Grub'],
+  'Oh Dennis! Saloon & Charcoal House': ['explore-oh-dennis.jpg', 'Food cooking over the open grill at Oh Dennis!'],
   'Angry Brothers Pub': ['explore-angry-brothers.jpg', 'Entrance to Angry Brothers Pub'],
   'Mosquito Inn': ['explore-mosquito-inn.jpg', 'Inside Mosquito Inn'],
   'Pub on Wisconsin': ['explore-pub-on-wisconsin.jpg', 'Bloody Mary and beer chaser at Pub on Wisconsin'],
