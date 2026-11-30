@@ -115,12 +115,14 @@ const maps = {
     ]
   },
   regionalFood: {
-    center: [-89, 368],
-    height: 336,
-    minWidth: 245,
+    center: [-185, 255],
+    height: 650,
+    minWidth: 466,
+    regional: true,
     places: [
       {name: 'Wells Brothers', website: 'https://wellsbrosracine.com/', address: '2148 Mead St', description: 'Thin-crust pizza since 1921', position: [-87.792589, 42.703586], offset: [32, 12], icon: 'food'},
-      {name: 'Meli’s Breakfast & Tacos', website: 'https://www.restaurantji.com/wi/racine/meli-s-breakfast-and-tacos-/', address: '3502 Rapids Dr', description: 'All-day breakfast and street tacos', position: [-87.819388, 42.751766], offset: [-25, -11], icon: 'food'},
+      {name: 'Meli Café Pancake House', website: 'https://www.melicafetogo.com/', address: '1158 Prairie Dr', city: 'Mount Pleasant', description: 'Pancakes, breakfast skillets, and chicken and waffles', position: [-87.866773, 42.720036], icon: 'food', photo: ['explore-meli-pancake-house.jpg', 'A stack of pancakes at Meli Café Pancake House']},
+      {name: 'Sebastian’s', website: 'https://www.sebastiansracine.com/', address: '6025 Douglas Ave', city: 'Caledonia', description: 'Steaks, seafood, and classic cocktails', position: [-87.823148, 42.799860], icon: 'food', photo: ['explore-sebastians.jpg', 'The dining room at Sebastian’s']},
       {name: 'Kabab & Grill', website: 'https://restaurantguru.com/Kabab-And-Grill-Racine', address: '1504 Washington Ave', description: 'Grilled kebabs, rice bowls, and curries', position: [-87.797877, 42.715213], offset: [-15, 14], icon: 'food'},
       {name: 'Infusino’s Restaurant & Pizzeria', website: 'https://onebite.app/restaurant/infusinos-restaurant-and-pizzeria-racine-wisconsin-5cca2dde', address: '3225 Rapids Dr', description: 'Pizza and Southern Italian cooking', position: [-87.817, 42.750776], offset: [21, -7], icon: 'food'},
       {name: 'La Mexicana', website: 'https://la-mexicana.goto-restaurants.com/', address: '1336 State St', description: 'Mexican grocery and restaurant serving tacos', position: [-87.796732, 42.731629], offset: [22, 22]},
@@ -452,7 +454,6 @@ const explorePhotos = {
   'Joey’s Yardarm': ['explore-yardarm.jpg', 'Calamari at Joey’s Yardarm'],
   'Kouzena 220': ['explore-kouzena-dish.jpg', 'Gyro plate with cucumbers and olives at Kouzena 220'],
   'Wells Brothers': ['explore-wells-dish.jpg', 'Thin-crust pizza at Wells Brothers'],
-  'Meli’s Breakfast & Tacos': ['explore-meli.jpg', 'Dishes from Meli’s Breakfast & Tacos'],
   'Kabab & Grill': ['explore-kabab-dish.jpg', 'Grilled food with rice and vegetables at Kabab & Grill'],
   'Infusino’s Restaurant & Pizzeria': ['explore-infusinos.jpg', 'Pizza from Infusino’s Restaurant & Pizzeria'],
   'La Mexicana': ['explore-la-mexicana-food.jpg', 'Tacos at La Mexicana'],
@@ -495,13 +496,13 @@ addIdea('tacos', 'Tacos, Tacos, Tacos', 'Pick a favorite filling or order one of
   regionalFood.find(place => place.name === 'Taqueria Arandas'),
   regionalFood.find(place => place.name === 'La Mexicana')
 ]);
-addIdea('cocktails', 'Fine Cocktails', 'Make an evening of it with a rooftop drink, a spritz, or a classic Old Fashioned.', 'explore-eave-cocktails.jpg', [
-  {name: 'Sebastian’s', address: '6025 Douglas Ave', city: 'Caledonia', description: 'Try the single-barrel Old Fashioned with a Traverse City cherry.'},
+addIdea('cocktails', 'Sip & Savor', 'Make an evening of it with a rooftop drink, a spritz, or a classic Old Fashioned.', 'explore-eave-cocktails.jpg', [
+  {...regionalFood.find(place => place.name === 'Sebastian’s'), description: 'Try the single-barrel Old Fashioned with a Traverse City cherry.'},
   downtownBars.find(place => place.name === 'Eave'),
   downtownBars.find(place => place.name === 'Tulip Tavern')
 ]);
 addIdea('breakfast', 'Rise and Shine', 'Make breakfast the plan, from chicken and waffles to pancakes and mimosa flights.', 'explore-maple.jpg', [
-  {name: 'Meli Café Pancake House', address: '1158 Prairie Dr', city: 'Racine', description: 'Go sweet and savory with chicken and waffles.'},
+  {...regionalFood.find(place => place.name === 'Meli Café Pancake House'), description: 'Go sweet and savory with chicken and waffles.'},
   downtownFood.find(place => place.name === 'The Maple Table'),
   regionalFood.find(place => place.name === 'Blueberry Hilltop Cafe')
 ]);
