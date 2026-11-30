@@ -553,6 +553,23 @@ mapCategory.addEventListener('change', () => showMap(mapCategory.value));
 previousMap.addEventListener('click', () => showMap(mapCategory.options[mapCategory.selectedIndex - 1].value));
 nextMap.addEventListener('click', () => showMap(mapCategory.options[mapCategory.selectedIndex + 1].value));
 
+const ideasRail = document.getElementById('idea-rail');
+const ideasLists = document.querySelector('.idea-recommendations');
+const orderedLists = [...ideasLists.children];
+const ideas = [...ideasRail.children].map((slide, index) => ({
+  slide,
+  list: orderedLists[index]
+}));
+for (let i = ideas.length - 1; i > 0; i--) {
+  const j = Math.floor(Math.random() * (i + 1));
+  [ideas[i], ideas[j]] = [ideas[j], ideas[i]];
+}
+ideas.forEach(({slide, list}, index) => {
+  list.hidden = index !== 0;
+  ideasRail.append(slide);
+  ideasLists.append(list);
+});
+
 new ResizeObserver(layoutChart).observe(viewport);
 const startingCategories = ['downtownBars', 'downtownFood', 'coffee'];
 const startingIndex = Math.floor(Math.random() * startingCategories.length);
