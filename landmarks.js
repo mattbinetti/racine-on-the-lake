@@ -448,6 +448,7 @@ previousMap.addEventListener('click', () => showMap(mapCategory.options[mapCateg
 nextMap.addEventListener('click', () => showMap(mapCategory.options[mapCategory.selectedIndex + 1].value));
 
 new ResizeObserver(layoutChart).observe(viewport);
-const startingIndex = Math.floor(Math.random() * mapCategory.options.length);
-showMap(mapCategory.options[startingIndex].value);
+const startingCategories = ['downtownBars', 'downtownFood', 'coffee'];
+const startingIndex = Math.floor(Math.random() * startingCategories.length);
+showMap(startingCategories[startingIndex]);
 exploreRail.dispatchEvent(new Event('explore-ready'));
