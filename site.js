@@ -96,15 +96,28 @@ topMenu.addEventListener('keydown', event => {
 
 const calendarPicker = document.getElementById('calendar-picker');
 const calendarRanges = document.querySelectorAll('[data-calendar-range]');
+const calendarMore = document.getElementById('calendar-more');
 
-function showCalendarRange() {
+function showCalendarRange(expanded = false) {
+  let hasMore = false;
   for (const range of calendarRanges) {
     range.hidden = range.id !== calendarPicker.value;
+    if (range.hidden) continue;
+    hasMore = range.children.length > 3;
+    [...range.children].forEach((event, index) => {
+      event.hidden = !expanded && index >= 3;
+    });
   }
+  calendarMore.hidden = !hasMore;
+  calendarMore.textContent = expanded ? 'Show less' : 'Show more';
+  calendarMore.setAttribute('aria-controls', calendarPicker.value);
+  calendarMore.setAttribute('aria-expanded', String(expanded));
 }
 
-calendarPicker.addEventListener('change', showCalendarRange);
-window.addEventListener('pageshow', showCalendarRange);
+calendarPicker.addEventListener('change', () => showCalendarRange());
+calendarMore.addEventListener('click', () => {
+  showCalendarRange(calendarMore.getAttribute('aria-expanded') !== 'true');
+});
 showCalendarRange();
 
 const ideaRail = document.getElementById('idea-rail');
