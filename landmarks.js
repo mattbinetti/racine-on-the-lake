@@ -472,13 +472,12 @@ function addSideQuestIdea(category, title, intro, image, places) {
   recommendations.hidden = true;
   recommendations.setAttribute('aria-label', `${title} recommendations`);
   for (const place of places) {
-    const directions = new URL('https://www.google.com/maps/dir/');
-    directions.searchParams.set('api', '1');
-    directions.searchParams.set('destination', `${place.name}, ${place.address}, ${place.city}, WI`);
-    directions.searchParams.set('dir_action', 'navigate');
+    const mapLink = new URL('https://www.google.com/maps/search/');
+    mapLink.searchParams.set('api', '1');
+    mapLink.searchParams.set('query', `${place.name}, ${place.address}, ${place.city}, WI`);
     recommendations.insertAdjacentHTML('beforeend', `
       <li><div><h4>${place.name}</h4><p class="idea-meta">${place.address}</p><p>${place.description}</p></div>
-      <a class="arrow-link external" href="${directions.href}" aria-label="Directions for ${place.name}">Directions</a></li>`);
+      <a class="arrow-link external" href="${mapLink.href}" aria-label="Map it: ${place.name}">Map it</a></li>`);
   }
   document.querySelector('.idea-recommendations').append(recommendations);
 }
