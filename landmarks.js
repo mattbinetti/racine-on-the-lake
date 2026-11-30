@@ -564,11 +564,10 @@ for (let i = ideas.length - 1; i > 0; i--) {
   const j = Math.floor(Math.random() * (i + 1));
   [ideas[i], ideas[j]] = [ideas[j], ideas[i]];
 }
-ideas.forEach(({slide, list}, index) => {
-  list.hidden = index !== 0;
-  ideasRail.append(slide);
-  ideasLists.append(list);
-});
+ideas.forEach(({list}, index) => { list.hidden = index !== 0; });
+ideasRail.replaceChildren(...ideas.map(({slide}) => slide));
+ideasLists.replaceChildren(...ideas.map(({list}) => list));
+ideasRail.scrollTo({left: 0, behavior: 'instant'});
 
 new ResizeObserver(layoutChart).observe(viewport);
 const startingCategories = ['downtownBars', 'downtownFood', 'coffee'];
