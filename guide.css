@@ -44,7 +44,8 @@
   #map-category { margin-left: auto; }
 }
 
-#explore-category { margin-bottom: 1rem; }
+#explore .discovery-head { align-items: center; flex-wrap: nowrap; }
+#explore-category { max-width: 60%; margin-left: auto; }
 
 .place-rail {
   --gap: clamp(1rem, 1.8vw, 1.65rem);

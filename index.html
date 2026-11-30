@@ -9,7 +9,7 @@
 <title>Racine on the Lake</title>
 <link rel="preload" href="assets/body.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=c1bc3cc5af53">
-<link rel="stylesheet" href="guide.css?v=97299beb8f83">
+<link rel="stylesheet" href="guide.css?v=e583dce68041">
 <link rel="stylesheet" href="shore-map.css?v=b4eb8107eaab">
 <script defer src="shoreline.js?v=47ff7a9a945f"></script>
 <script defer src="site.js?v=861101af8ee4"></script>
@@ -57,12 +57,12 @@
   <section class="shell section discovery" id="explore" aria-labelledby="discovery-title">
     <div class="section-head discovery-head">
       <h2 id="discovery-title">Explore</h2>
+      <select class="category-picker" id="explore-category" aria-label="Filter places" hidden></select>
       <div class="rail-controls desktop-arrows" id="rail-controls" hidden>
         <button type="button" data-step="-1" aria-label="Previous places" aria-controls="place-rail"><span class="rail-arrow previous" aria-hidden="true"></span></button>
         <button type="button" data-step="1" aria-label="Next places" aria-controls="place-rail"><span class="rail-arrow" aria-hidden="true"></span></button>
       </div>
     </div>
-    <select class="category-picker" id="explore-category" aria-label="Filter places" hidden></select>
     <div class="place-rail" id="place-rail" role="region" aria-label="Featured places" tabindex="0"></div>
   </section>
 
