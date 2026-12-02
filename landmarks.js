@@ -487,7 +487,7 @@ const exploreCategory = document.getElementById('explore-category');
 function addIdea(category, title, intro, image, places) {
   const headingId = `idea-title-${category}`;
   document.getElementById('idea-rail').insertAdjacentHTML('beforeend', `
-    <article class="idea-slide" aria-labelledby="${headingId}">
+    <article class="idea-slide" aria-labelledby="${headingId}"${maps[category]?.idea ? " data-side-quest" : ""}>
       <img src="assets/${image}" alt="" loading="lazy">
       <div class="idea-overlay"><h3 id="${headingId}">${title}</h3><p>${intro}</p></div>
     </article>`);
@@ -589,9 +589,26 @@ for (let i = ideas.length - 1; i > 0; i--) {
   const j = Math.floor(Math.random() * (i + 1));
   [ideas[i], ideas[j]] = [ideas[j], ideas[i]];
 }
-ideas.forEach(({list}, index) => { list.hidden = index !== 0; });
-ideasRail.replaceChildren(...ideas.map(({slide}) => slide));
-ideasLists.replaceChildren(...ideas.map(({list}) => list));
+
+const isSideQuest = ({slide}) => slide.hasAttribute('data-side-quest');
+const sideQuests = ideas.filter(isSideQuest);
+const otherIdeas = ideas.filter(idea => !isSideQuest(idea));
+const gaps = Array.from({length: otherIdeas.length + 1}, (_, index) => index);
+const questsByGap = new Map();
+for (const quest of sideQuests) {
+  // One quest per gap keeps them apart while letting any idea lead.
+  const gapIndex = Math.floor(Math.random() * gaps.length);
+  const [gap] = gaps.splice(gapIndex, 1);
+  questsByGap.set(gap, quest);
+}
+
+const orderedIdeas = otherIdeas.flatMap((idea, index) =>
+  questsByGap.has(index) ? [questsByGap.get(index), idea] : [idea]);
+if (questsByGap.has(otherIdeas.length)) orderedIdeas.push(questsByGap.get(otherIdeas.length));
+
+orderedIdeas.forEach(({list}, index) => { list.hidden = index !== 0; });
+ideasRail.replaceChildren(...orderedIdeas.map(({slide}) => slide));
+ideasLists.replaceChildren(...orderedIdeas.map(({list}) => list));
 ideasRail.scrollTo({left: 0, behavior: 'instant'});
 
 new ResizeObserver(layoutChart).observe(viewport);
