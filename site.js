@@ -122,6 +122,10 @@ function showCalendarRange(expanded = false) {
   calendarMore.setAttribute('aria-expanded', String(expanded));
 }
 
+const racineDate = new Intl.DateTimeFormat('sv-SE', {timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date());
+const weeks = Array.from(calendarPicker.options);
+calendarPicker.value = (weeks.find(week => week.dataset.ending >= racineDate) || weeks[weeks.length - 1]).value;
+
 calendarPicker.addEventListener('change', () => showCalendarRange());
 calendarMore.addEventListener('click', () => {
   showCalendarRange(calendarMore.getAttribute('aria-expanded') !== 'true');
@@ -159,7 +163,6 @@ ideaRail.addEventListener('keydown', event => {
   scrollIdea(event.key === 'ArrowLeft' ? -1 : 1);
 });
 
-const racineDate = new Intl.DateTimeFormat('sv-SE', {timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date());
 const datedIdeas = [...document.querySelectorAll('.idea-list [data-through]')];
 datedIdeas.forEach(item => { item.hidden = item.dataset.through < racineDate; });
 document.querySelector('.idea-events-fallback').hidden = datedIdeas.some(item => !item.hidden);
