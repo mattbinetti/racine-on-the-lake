@@ -195,13 +195,19 @@ const maps = {
     ]
   },
   hotels: {
-    center: [-10, 362],
-    height: 155,
-    minWidth: 130,
+    center: [-345, 415],
+    height: 270,
+    minWidth: 850,
+    regional: true,
     places: [
-      {name: 'Hotel Verdant', website: 'https://www.hotelverdant.com/', address: '500 Main St', description: 'Boutique hotel on Monument Square', position: [-87.782829, 42.726831], icon: 'hotel'},
-      {name: 'Spa Verdant', website: 'https://www.hotelverdant.com/spa-verdant', address: '512 Main St', description: 'Nordic-inspired spa with massage, facials, and thermal bathing', position: [-87.782818, 42.726781], offset: [23, 11], icon: 'spa'},
-      {name: 'DoubleTree Racine Harbourwalk', website: 'https://www.hilton.com/en/hotels/racgldt-doubletree-racine-harbourwalk/', address: '223 Gaslight Circle', description: 'Waterfront hotel beside the marina', position: [-87.780102, 42.731573], icon: 'hotel'}
+      {name: 'Hotel Verdant', website: 'https://www.hotelverdant.com/', address: '500 Main St', description: 'Boutique hotel on Monument Square', position: [-87.782829, 42.726831], offset: [-35, 70], icon: 'hotel'},
+      {name: 'DoubleTree Racine Harbourwalk', website: 'https://www.hilton.com/en/hotels/racgldt-doubletree-racine-harbourwalk/', address: '223 Gaslight Circle', description: 'Waterfront hotel beside the marina', position: [-87.780102, 42.731573], offset: [-35, -45], icon: 'hotel'},
+      {name: 'Home2 Suites by Hilton Racine', website: 'https://www.hilton.com/en/hotels/ztvacht-home2-suites-racine/', address: '1301 West Rd', city: 'Sturtevant', description: 'Room to settle in, with in-suite kitchens, hot breakfast, and an indoor pool', position: [-87.914682, 42.720034], icon: 'hotel', photo: ['stay-home2.jpg', 'Two-queen guest suite at Home2 Suites by Hilton Racine']},
+      {name: 'Holiday Inn Express & Suites Racine', website: 'https://www.ihg.com/holidayinnexpress/hotels/us/en/sturtevant/ztvst/hoteldetail', address: '13317 Hospitality Ct', city: 'Mount Pleasant', description: 'An easy I-94 base with hot breakfast, an indoor pool, and a fitness center', position: [-87.950854, 42.722557], icon: 'hotel', photo: ['stay-holiday-inn.jpg', 'Guest room at Holiday Inn Express & Suites Racine']},
+      {name: 'Staybridge Suites Racine Mount Pleasant', website: 'https://www.ihg.com/staybridge/hotels/us/en/racine/racwa/hoteldetail', address: '7430 Washington Ave', city: 'Mount Pleasant', description: 'Spacious suites, breakfast, an indoor pool, and a welcoming lobby for longer stays', position: [-87.8741013, 42.7206595], offset: [-70, -65], icon: 'hotel', photo: ['stay-staybridge.jpg', 'Lobby lounge at Staybridge Suites Racine Mount Pleasant']},
+      {name: 'Comfort Inn Mount Pleasant Racine', website: 'https://www.choicehotels.com/wi373', address: '1150 Oakes Rd', city: 'Mount Pleasant', description: 'A comfortable home base with hot breakfast, a fitness center, and free parking', position: [-87.870444, 42.720854], offset: [0, 65], icon: 'hotel', photo: ['stay-comfort.jpg', 'Guest room with blue feature wall at Comfort Inn Mount Pleasant Racine']},
+      {name: 'Fairfield Inn & Suites Mount Pleasant', website: 'https://www.marriott.com/en-us/hotels/mkerf-fairfield-inn-and-suites-mount-pleasant-wi/overview/', address: '7111 Washington Ave', city: 'Mount Pleasant', description: 'Renovated rooms across from Case High School, with hot breakfast and an indoor pool', position: [-87.86921, 42.71796], offset: [80, -20], icon: 'hotel', photo: ['stay-fairfield.jpg', 'Renovated king guest room at Fairfield Inn & Suites Mount Pleasant']},
+      {name: 'Spa Verdant', website: 'https://www.hotelverdant.com/spa-verdant', address: '512 Main St', description: 'Nordic-inspired spa with massage, facials, and thermal bathing', position: [-87.782818, 42.726781], offset: [55, 5], icon: 'spa'}
     ]
   },
   onTheGo: {
