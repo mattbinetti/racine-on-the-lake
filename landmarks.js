@@ -204,6 +204,33 @@ const maps = {
       {name: 'DoubleTree Racine Harbourwalk', website: 'https://www.hilton.com/en/hotels/racgldt-doubletree-racine-harbourwalk/', address: '223 Gaslight Circle', description: 'Waterfront hotel beside the marina', position: [-87.780102, 42.731573], icon: 'hotel'}
     ]
   },
+  onTheGo: {
+    center: [-475, 425],
+    height: 340,
+    minWidth: 620,
+    regional: true,
+    places: [
+      {name: 'Kwik Trip · Spring Street', website: 'https://www.kwiktrip.com/locator/store?id=134', address: '4924 Spring St', city: 'Mount Pleasant', description: 'Fuel, coffee, bakery treats, and everyday travel essentials', position: [-87.83962, 42.73764], offset: [-20, -18], icon: 'fuel', photo: ['on-the-go-kwik-coffee.jpg', 'Iced coffee from Kwik Trip']},
+      {name: 'Kwik Trip · Washington Avenue', website: 'https://www.kwiktrip.com/locator/store?id=580', address: '6801 Washington Ave', city: 'Mount Pleasant', description: 'Refuel and grab a hot bite on Highway 20', position: [-87.86418, 42.71927], offset: [15, 21], icon: 'fuel', photo: ['on-the-go-kwik-burger.jpg', 'A burger from Kwik Trip']},
+      {name: 'Kwik Trip · Durand Avenue', website: 'https://www.kwiktrip.com/locator/store?id=395', address: '7155 Durand Ave', city: 'Mount Pleasant', description: 'A handy stop for fuel, snacks, and something to sip', position: [-87.86972, 42.69667], icon: 'fuel', photo: ['on-the-go-kwik-coffee.jpg', 'Iced coffee from Kwik Trip']},
+      {name: 'Kwik Trip · Sturtevant', website: 'https://www.kwiktrip.com/locator/store?id=1041', address: '10500 Durand Ave', city: 'Sturtevant', description: 'Coffee, hot food, and fuel before the next leg of your trip', position: [-87.91564, 42.69888], icon: 'fuel', photo: ['on-the-go-kwik-burger.jpg', 'A burger from Kwik Trip']},
+      {name: 'Kwik Trip · I-94 Frontage Road', website: 'https://www.kwiktrip.com/locator/store?id=686', address: '944 SE Frontage Rd', city: 'Mount Pleasant', description: 'An easy interstate stop for fuel, food, and road-trip supplies', position: [-87.95194, 42.72389], icon: 'fuel', photo: ['on-the-go-kwik-coffee.jpg', 'Iced coffee from Kwik Trip']},
+      {name: 'Willkomm’s Mobil / Rocket Wash · Spring Street', website: 'https://www.rocketwashwi.com/locations/#racine', address: '4733 Spring St', city: 'Mount Pleasant', description: 'A Willkomm family stop for an express car wash and free vacuums', position: [-87.836626, 42.736689], offset: [22, 16], icon: 'wash', photo: ['rocket-photo.jpg', 'A car moving through a Rocket Wash tunnel']},
+      {name: 'Willkomm’s Mobil / Rocket Wash · Washington Avenue', website: 'https://www.rocketwashwi.com/locations/#mountpleasant', address: '6840 Washington Ave', city: 'Mount Pleasant', description: 'Freshen up your ride at this Willkomm family car wash on Highway 20', position: [-87.86502, 42.72022], offset: [-18, -18], icon: 'wash', photo: ['rocket-photo.jpg', 'A car moving through a Rocket Wash tunnel']}
+    ]
+  },
+  wineBeer: {
+    center: [-145, 400],
+    height: 430,
+    minWidth: 355,
+    regional: true,
+    places: [
+      {name: 'Carriage House Liquor Co.', website: 'https://carriagepub.com/', address: '220 State St', description: 'Browse craft beer, wine, and spirits, or pause at the tasting bar', position: [-87.784055, 42.731708], offset: [-22, 14], icon: 'bottle', photo: ['carriage-house-market.jpg', 'Carriage House Liquor Co. displaying local drinks and goods at a market']},
+      {name: 'Uncorkt', website: 'https://uncorkt.com/', address: '240 Main St', description: 'Find a new favorite wine or craft beer in this downtown bottle shop', position: [-87.783873, 42.731908], offset: [24, -18], icon: 'bottle', photo: ['shop-uncorkt.jpg', 'Craft beer bottles at Uncorkt']},
+      {name: 'Timer’s Beverage Center', website: 'https://timersracine.com/', address: '3800 Northwestern Ave', description: 'An independent shop for beer, wine, spirits, and party supplies', position: [-87.825531, 42.752432], icon: 'bottle', photo: ['timers-products.jpg', 'A spirits display at Timer’s Beverage Center']},
+      {name: 'Woodman’s Beverage Center', website: 'https://www.woodmans-food.com/store-locations/racine/', address: '5430 Durand Ave', description: 'Explore the dedicated liquor store for beer, wine, and spirits', position: [-87.844644, 42.697211], icon: 'bottle', photo: ['shop-woodmans.jpg', 'The entrance to Woodman’s Racine store']}
+    ]
+  },
   rochester: {
     center: [-48, 0],
     origin: [-88.2217, 42.7411],
@@ -261,6 +288,9 @@ const maps = {
 };
 
 const glyphs = {
+  fuel: 'M4 21V4h10v17M3 21h12M6 7h6v5H6zM14 10h2l3 3v5a2 2 0 0 0 4 0v-7l-4-4M20 8v4h3',
+  wash: 'M4 18h16v-6l-2-4H6l-2 4v6Zm0-6h16M6 18v3m12-3v3M7 15h1m8 0h1M4 3v2m8-4v3m8-1v2',
+  bottle: 'M9 2h6v4l3 4v11H6V10l3-4V2Zm0 4h6M6 12h12M9 15h6v3H9z',
   art: 'M3 4h18v16H3zM4 17l5-6 4 4 3-3 4 4M16.5 8.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z',
   stage: 'M3 4h18v15H3zM9 4c0 6-3 9-6 10m12-10c0 6 3 9 6 10M8 22h8',
   light: 'M7 21h10l-3-12h-4L7 21Zm3-12V5h4v4m-5-4 3-3 3 3M3 5l3 2m12 0 3-2',
