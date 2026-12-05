@@ -1,0 +1,30 @@
+.tracking-choices {
+  position: fixed;
+  z-index: 100;
+  inset: auto 1rem 1rem;
+  margin-inline: auto;
+  width: min(48rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  padding: 1.25rem;
+  border: 1px solid var(--ink);
+  border-radius: .5rem;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 .4rem 2rem #142f3926;
+}
+.tracking-choices h2 { font-size: 1.2rem; letter-spacing: 0; margin-bottom: .4rem; }
+.tracking-choices p { font-size: .9rem; }
+.tracking-choices fieldset { border: 0; padding: .8rem 0; margin: 0; display: flex; gap: .75rem 1.5rem; flex-wrap: wrap; }
+.tracking-choices label { display: flex; gap: .5rem; align-items: center; font-size: .9rem; }
+.tracking-choices input { width: 1.15rem; height: 1.15rem; accent-color: var(--ink); }
+.tracking-actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+.tracking-actions button { min-height: 44px; padding: .5rem .8rem; border: 1px solid var(--ink); border-radius: .25rem; background: var(--paper); color: var(--ink); }
+.tracking-actions [data-choice="all"] { background: var(--orange); }
+.tracking-links { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; font-size: .85rem; }
+.tracking-links button { border: 0; padding: 0; background: transparent; color: inherit; text-decoration: underline; text-underline-offset: .22em; }
+.tracking-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.privacy-copy { max-width: 52rem; margin-inline: auto; }
+.privacy-copy h1 { font-size: clamp(2rem, 5vw, 3.5rem); margin-block: 1.5rem; }
+.privacy-copy h2 { font-size: 1.4rem; letter-spacing: 0; margin-block: 2rem .7rem; }
+.privacy-copy p { margin-block: .8rem; }
