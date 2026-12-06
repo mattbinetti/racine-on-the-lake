@@ -352,3 +352,23 @@ main h2 { color: var(--ink); }
 
 #side-map-credit { display: block; margin-top: .45rem; font-size: .75rem; }
 #side-map-credit[hidden] { display: none; }
+
+#shop-rail { margin-bottom: 1rem; }
+.shop-card {
+  flex: 0 0 calc((100% - var(--gap) * 3) / 4);
+  min-width: 0;
+  scroll-snap-align: start;
+  text-decoration: none;
+}
+.shop-card img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: var(--lake-tint);
+}
+.shop-card h3 { margin: .75rem 0 .2rem; font-size: clamp(1.05rem, 1.6vw, 1.4rem); }
+.shop-card p { color: var(--muted); font-size: .9rem; }
+.shop-card:hover h3, .shop-card:focus-visible h3 { text-decoration: underline; }
+.shop-card:focus-visible { outline-offset: -3px; }
+#shop-controls button:enabled { background: var(--orange); border-color: var(--orange); }
+@media (max-width: 799px) { .shop-card { flex-basis: 62%; } }
