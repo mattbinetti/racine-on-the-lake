@@ -8,6 +8,26 @@ const dollars = new Intl.NumberFormat('en-US', {
   style: 'currency', currency: 'USD', minimumFractionDigits: 0, maximumFractionDigits: 2
 });
 
+function mixedProducts(products) {
+  const groups = new Map();
+  for (const product of shuffled(products)) {
+    const name = product.name || '';
+    let type = product.type || 'other';
+    if (/\b(?:mugs?|cups?)\b/i.test(name)) type = 'mugs';
+    else if (/\b(?:tees?|shirts?)\b/i.test(name)) type = 'shirts';
+    if (!groups.has(type)) groups.set(type, []);
+    groups.get(type).push(product);
+  }
+  // Take one from each group per round, with a fresh starting order on each load.
+  let active = shuffled(groups.values());
+  const order = [];
+  while (active.length) {
+    for (const group of active) order.push(group.pop());
+    active = active.filter(group => group.length);
+  }
+  return order;
+}
+
 function productCard(product) {
   const card = document.createElement('a');
   card.className = 'shop-card';
@@ -69,22 +89,17 @@ async function loadCatalog() {
     if (!link?.startsWith(shop + '/products/')) continue;
     const id = field('item_group_id') || link;
     if (!products.has(id)) {
-      products.set(id, {link, name: field('title'), image: field('image_link'), prices: [], available: false});
+      products.set(id, {link, name: field('title'), type: field('product_type'), image: field('image_link'), prices: [], available: false});
     }
     const product = products.get(id);
     const price = parseFloat(field('sale_price') || field('price'));
     if (Number.isFinite(price)) product.prices.push(price);
     if (field('availability') !== 'out of stock') product.available = true;
   }
-  rail.replaceChildren(...shuffled(products.values()).map(productCard));
+  rail.replaceChildren(...mixedProducts(products.values()).map(productCard));
   rail.hidden = products.size === 0;
   updateControls();
 }
 
-const observer = new IntersectionObserver(entries => {
-  if (!entries.some(entry => entry.isIntersecting)) return;
-  observer.disconnect();
-  // The direct shop link also works if Fourthwall cannot return its catalog.
-  loadCatalog().catch(() => { rail.hidden = true; });
-}, {rootMargin: '800px'});
-observer.observe(document.getElementById('shop'));
+// The direct shop link also works if Fourthwall cannot return its catalog.
+loadCatalog().catch(() => { rail.hidden = true; });
