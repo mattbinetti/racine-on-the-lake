@@ -9,8 +9,9 @@
 <title>Racine on the Lake</title>
 <link rel="preload" href="assets/body.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=48a26c5ca640">
-<link rel="stylesheet" href="guide.css?v=b20ed10da4b0">
+<link rel="stylesheet" href="guide.css?v=f74d1370539e">
 <link rel="stylesheet" href="shore-map.css?v=eaa3c4d1bdd1">
+<script type="module" src="shop.js?v=db09e960a00a"></script>
 <script type="module" src="shoreline.js?v=af2697eef084"></script>
 <script type="module" src="site.js?v=20aba202fe7d"></script>
 <script type="module" src="landmarks.js?v=76d7642929f0"></script>
@@ -31,6 +32,7 @@
           <a href="#map">Maps</a>
           <a href="#stories">Video</a>
           <a href="#events">Events</a>
+          <a class="external" href="https://shop.racineonthelake.com/">Shop</a>
         </div>
       </details>
     </div>
@@ -333,6 +335,18 @@
         <article><img src="assets/hero.jpg" alt="Racine Harbor shoreline and breakwater on Lake Michigan" loading="lazy"><p class="place-type">Vacation rentals</p><h3><a class="external" href="https://www.airbnb.com/racine-wi/stays/waterfront">Waterfront Airbnbs</a></h3><p>Homes and apartments near the water in Racine. Photo shows Racine Harbor.</p></article>
       </div>
     </div>
+  </section>
+
+  <section class="shell section" id="shop" aria-labelledby="shop-title">
+    <div class="section-head discovery-head">
+      <h2 id="shop-title">Shop</h2>
+      <div class="rail-controls" id="shop-controls" role="group" aria-label="Browse products" hidden>
+        <button type="button" aria-controls="shop-rail" aria-label="Previous product" disabled><span class="rail-arrow previous" aria-hidden="true"></span></button>
+        <button type="button" aria-controls="shop-rail" aria-label="Next product"><span class="rail-arrow" aria-hidden="true"></span></button>
+      </div>
+    </div>
+    <div class="place-rail" id="shop-rail" role="region" aria-label="Shop products" tabindex="0" hidden></div>
+    <a class="arrow-link external" href="https://shop.racineonthelake.com/">Visit the shop</a>
   </section>
 
   <section class="shell section" id="whats-up-racine" aria-labelledby="instagram-title">
