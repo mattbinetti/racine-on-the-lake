@@ -1,3 +1,5 @@
+import {shuffled} from './shuffle.js';
+
 const rail = document.getElementById('place-rail');
 const controls = document.getElementById('rail-controls');
 const previous = controls.querySelector('[data-step="-1"]');
@@ -49,6 +51,7 @@ new ResizeObserver(updateControls).observe(rail);
 updateControls();
 
 const stayRail = document.getElementById('stay-rail');
+stayRail.replaceChildren(...shuffled(stayRail.children));
 const stayControls = document.querySelector('.stay-controls');
 const [stayPrevious, stayNext] = stayControls.querySelectorAll('button');
 function updateStayControls() {

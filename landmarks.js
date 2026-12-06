@@ -1,3 +1,5 @@
+import {shuffled} from './shuffle.js';
+
 const maps = {
   arts: {
     center: [-78, 356],
@@ -571,7 +573,9 @@ for (const option of mapCategory.options) {
   const category = option.value;
   exploreCategory.add(option.cloneNode(true));
 
-  const {places, idea, ideaPhoto} = maps[category];
+  const group = maps[category];
+  group.places = shuffled(group.places);
+  const {places, idea, ideaPhoto} = group;
   if (idea) addIdea(category, option.text, idea, ideaPhoto, places);
   for (const place of places) {
     const card = document.createElement('article');
@@ -617,14 +621,13 @@ nextMap.addEventListener('click', () => showMap(mapCategory.options[mapCategory.
 const ideasRail = document.getElementById('idea-rail');
 const ideasLists = document.querySelector('.idea-recommendations');
 const orderedLists = [...ideasLists.children];
-const ideas = [...ideasRail.children].map((slide, index) => ({
+for (const list of orderedLists) {
+  list.replaceChildren(...shuffled(list.children));
+}
+const ideas = shuffled([...ideasRail.children].map((slide, index) => ({
   slide,
   list: orderedLists[index]
-}));
-for (let i = ideas.length - 1; i > 0; i--) {
-  const j = Math.floor(Math.random() * (i + 1));
-  [ideas[i], ideas[j]] = [ideas[j], ideas[i]];
-}
+})));
 
 const isSideQuest = ({slide}) => slide.hasAttribute('data-side-quest');
 const sideQuests = ideas.filter(isSideQuest);

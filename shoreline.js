@@ -1,3 +1,5 @@
+import {shuffled} from './shuffle.js';
+
 const featuredViews = {
   harbor: {
     image: 'hero-lookout-hd.webp', lines: ['Harbor Park', 'Lookout'], location: 'Racine Harbor, Wisconsin',
@@ -55,4 +57,6 @@ viewSelector.addEventListener('click', async event => {
   }
 });
 
+viewSelector.replaceChildren(...shuffled(viewSelector.children));
+viewSelector.firstElementChild.click();
 viewSelector.hidden = false;
