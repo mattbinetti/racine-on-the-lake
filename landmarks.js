@@ -702,7 +702,7 @@ ideasLists.replaceChildren(...orderedIdeas.map(({list}) => list));
 ideasRail.scrollTo({left: 0, behavior: 'instant'});
 
 new ResizeObserver(layoutChart).observe(viewport);
-const startingCategories = ['downtownBars', 'downtownFood', 'coffee'];
+const startingCategories = ['downtownBars', 'downtownFood', 'coffee', 'gifts'];
 const startingIndex = Math.floor(Math.random() * startingCategories.length);
 showMap(startingCategories[startingIndex]);
 exploreRail.dispatchEvent(new Event('explore-ready'));
