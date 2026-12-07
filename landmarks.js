@@ -154,18 +154,36 @@ const maps = {
     ]
   },
   coffee: {
-    center: [-63, 222],
-    height: 475,
-    minWidth: 285,
+    center: [-80, 370],
+    height: 230,
+    minWidth: 277,
+    regional: true,
     places: [
       {name: 'Hye Ground Cafe', website: 'https://racinedowntown.com/hye-ground-cafe/', address: '321 Main St', description: 'Sand-brewed Armenian coffee and pastries', position: [-87.783394, 42.730348], offset: [29, -29], icon: 'coffee'},
       {name: 'Divino Gelato Cafe', website: 'https://divinogelatocafe.com/', address: '245 Main St, Suite 105', description: 'Espresso and house-made gelato', position: [-87.783619, 42.731441], offset: [-27, -29], icon: 'coffee'},
       {name: 'Arrow Smoothies & Cafe', website: 'https://o.spoton.com/BL-40F9-8B26-C1B4', address: '424 Main St', description: 'Specialty coffee, smoothies, and açaí bowls', position: [-87.783271, 42.728981], offset: [29, 21], icon: 'coffee'},
       {name: 'Js On the Go', website: 'https://jsonthegowi.life/', address: '312 Sixth St', description: 'Specialty coffee and grab-and-go bites', position: [-87.784106, 42.726803], offset: [-27, 21], icon: 'coffee'},
       {name: 'Wilson’s Coffee & Tea', website: 'https://wilsonscoffee.com/', address: '3306 Washington Ave', description: 'Locally roasted coffee and a full espresso bar', position: [-87.818684, 42.718756], icon: 'coffee'},
-      {name: 'The Inclusive Bean', website: 'https://www.theinclusivebean.org/', address: '1930 Albert St', description: 'Nonprofit coffee shop offering job training for people with disabilities', position: [-87.80550388, 42.73783312], icon: 'coffee'},
-      {name: 'Mocha Lisa Coffeehouse', website: 'https://mochalisacoffeehouse.com/', address: '2825 4 1/2 Mile Rd', description: 'Farmhouse coffeehouse with espresso, pastries, and local art', position: [-87.81370028, 42.79187604], icon: 'coffee'},
-      {name: 'Starbucks', website: 'https://www.starbucks.com/store-locator?place=4917%20Douglas%20Ave%2C%20Racine%2C%20WI', address: '4917 Douglas Ave', description: 'Espresso drinks, cold brew, and snacks', position: [-87.808258, 42.783048], icon: 'coffee'}
+      {name: 'The Inclusive Bean', website: 'https://www.theinclusivebean.org/', address: '1930 Albert St', description: 'Nonprofit coffee shop offering job training for people with disabilities', position: [-87.80550388, 42.73783312], icon: 'coffee'}
+    ]
+  },
+  coffeeRegional: {
+    center: [-408, 267],
+    height: 760,
+    minWidth: 820,
+    regional: true,
+    places: [
+      {name: 'Mocha Lisa Coffeehouse', website: 'https://mochalisacoffeehouse.com/', address: '2825 4 1/2 Mile Rd', description: 'Farmhouse coffeehouse with espresso, pastries, and local art', position: [-87.81370028, 42.79187604], offset: [-34, -70], icon: 'coffee'},
+      {name: 'Starbucks · Douglas Avenue', website: 'https://www.starbucks.com/store-locator/store/1030884', address: '4917 Douglas Ave', description: 'Pick up a cold brew or a hot latte next door to O&H on Douglas.', position: [-87.80815, 42.78384], offset: [55, 11], icon: 'coffee', photo: ['coffee-snowcap.jpg', 'A selection of seasonal Starbucks beverages']},
+      {name: 'Starbucks · South Green Bay Road', website: 'https://www.starbucks.com/store-locator/store/10690', address: '2805 S Green Bay Rd', description: 'Stop for an espresso near Regency Mall at Green Bay Road and Timber Drive.', position: [-87.85315, 42.69876], offset: [53, 48], icon: 'coffee', photo: ['coffee-pastry.jpg', 'Danish and other pastries from the Starbucks menu']},
+      {name: 'Starbucks · Washington Avenue', website: 'https://www.starbucks.com/store-locator/store/14280', address: '5658 Washington Ave, Unit 3', city: 'Mount Pleasant', description: 'Lattes, cold brew, and bakery bites near Highway 20 and Green Bay Road.', position: [-87.84844, 42.71959], offset: [90, -25], icon: 'coffee', photo: ['coffee-holiday.jpg', 'Three espresso drinks from the Starbucks holiday menu']},
+      {name: 'Starbucks · Highway 20 & I-94', website: 'https://www.starbucks.com/store-locator/store/1027169', address: '13330 Washington Ave', city: 'Mount Pleasant', description: 'Grab a coffee for the road just east of the interstate.', position: [-87.94992, 42.72506], icon: 'coffee', photo: ['coffee-snowcap.jpg', 'Seasonal drinks from the Starbucks menu']},
+      {name: 'Barnes & Noble Café', website: 'https://stores.barnesandnoble.com/store/2037', address: '2710 S Green Bay Rd', description: 'Pick out your next read, then settle in with a drink at the Southland Center bookstore café.', position: [-87.855644, 42.69995], offset: [-70, 50], icon: 'coffee', photo: ['coffee-bn.jpg', 'Strawberry drinks on the Barnes & Noble Café menu']},
+      {name: 'O&H Danish Bakery · Highway 20', website: 'https://www.ohdanishbakery.com/locations/danish-bakery/racine-wi', address: '5910 Washington Ave', city: 'Mount Pleasant', description: 'Viking-inspired bakery with Danish kringle, coffee, and made-to-order sandwiches', position: [-87.851552, 42.719118], offset: [24, 47], icon: 'coffee', photo: ['hero-bakery-wide.jpg', 'Inside the O&H Danish Bakery on Highway 20']},
+      {name: 'O&H Danish Bakery · Douglas Avenue', website: 'https://www.ohdanishbakery.com/locations/danish-bakery/douglas-ave', address: '4917 Douglas Ave', description: 'North Side bakery for kringle and pastries', position: [-87.808258, 42.783048], offset: [-75, 35], icon: 'coffee'},
+      {name: 'Dunkin’ · Washington Avenue', website: 'https://www.dunkindonuts.com/locations/us/wi/racine/6026-washington-ave/store-341519/', address: '6026 Washington Ave', description: 'Pair a donut with an iced coffee on Highway 20.', position: [-87.854199, 42.71965], offset: [-78, -6], icon: 'coffee', photo: ['coffee-dd.jpg', 'Seasonal espresso drinks from Dunkin’']},
+      {name: 'Dunkin’ · North Green Bay Road', website: 'https://www.dunkindonuts.com/locations/us/wi/mount-pleasant/1215-n-greenbay-rd/store-355410/', address: '1215 N Green Bay Rd', city: 'Mount Pleasant', description: 'A coffee and breakfast stop on the north end of Green Bay Road.', position: [-87.837923, 42.736505], offset: [-20, -34], icon: 'coffee', photo: ['coffee-dd.jpg', 'Seasonal espresso drinks from Dunkin’']},
+      {name: 'Dunkin’ · Durand Avenue', website: 'https://www.dunkindonuts.com/locations/us/wi/sturtevant/9209-durand-avenue/store-353225/', address: '9209 Durand Ave, Unit 2', city: 'Sturtevant', description: 'A Sturtevant stop for hot coffee and a box of donuts to share.', position: [-87.897535, 42.697863], icon: 'coffee', photo: ['coffee-dd.jpg', 'Seasonal espresso drinks from Dunkin’']}
     ]
   },
   kringle: {
@@ -478,7 +496,6 @@ const explorePhotos = {
   "Js On the Go": ["explore-js.jpg", "Inside J’s On the Go"],
   "The Inclusive Bean": ["explore-inclusive-counter.jpg", "Pastry case and espresso counter at The Inclusive Bean"],
   "Mocha Lisa Coffeehouse": ["explore-mocha-latte.jpg", "Heart-shaped latte art at Mocha Lisa Coffeehouse"],
-  "Starbucks": ["explore-starbucks.jpg", "Starbucks and O&H Danish Bakery at 4917 Douglas Avenue"],
   "Bendtsen’s Bakery": ["explore-bendtsen-pastries.jpg", "Powdered kringles at Bendtsen’s Bakery"],
   "O&H Danish Bakery · Douglas Avenue": ["explore-oh-douglas-pastries.jpg", "Sliced pecan kringle from O&H Danish Bakery"],
   "O&H Danish Bakery · Durand Avenue": ["explore-oh-durand-pastries.jpg", "Raspberry kringle from O&H Danish Bakery"],
