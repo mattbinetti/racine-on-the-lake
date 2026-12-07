@@ -104,6 +104,7 @@ const maps = {
     height: 220,
     minWidth: 198,
     places: [
+      {"name": "Captain John’s Sammys & Such", "website": "https://captainjohnssammys.weebly.com/", "address": "1240 N Main St", "description": "Build a deli sub on French or Italian bread, or warm up with a hot sandwich.", "position": [-87.78497509, 42.73672557], "offset": [-39, -32], "icon": "food", "photo": ["explore-captain-johns.jpg", "The sandwich shop on North Main Street with its Captain’s Galley sign"]},
       {name: 'Chit Chaat', website: 'https://www.chitchaatracine.com/', address: '550 State St', description: 'Indian and Pakistani street food', position: [-87.786518, 42.731695], offset: [-35, -5], icon: 'food'},
       {name: 'Olde Madrid', website: 'https://oldemadrid.com/', address: '418 Sixth St', description: 'Spanish tapas, paella, and sangria', position: [-87.785268, 42.726672], offset: [-42, 9], icon: 'food'},
       {name: 'Sticky Rice', website: 'https://www.restaurantji.com/wi/racine/sticky-rice-thai-/', address: '203 Sixth St', description: 'Laotian and Thai cooking', position: [-87.783106, 42.726799], offset: [40, 6], icon: 'food'},
@@ -203,16 +204,19 @@ const maps = {
     ]
   },
   gifts: {
-    center: [-23, 359],
-    height: 165,
-    minWidth: 160,
+    center: [-211, 402],
+    height: 510,
+    minWidth: 730,
+    regional: true,
     places: [
-      {name: 'Busias XOXO', website: 'https://www.busiasxoxo.com/', address: '210 Third St', description: 'Polish bakery and artisan gift shop', position: [-87.783698, 42.730679], offset: [-43, -12], icon: 'gift'},
-      {name: 'Von Hasle Jewelers', website: 'https://vonhasle.com/', address: '245 Main St, Suite 101', description: 'Downtown jewelry shop', position: [-87.783619, 42.731441], offset: [2, -41], icon: 'jewel'},
-      {name: 'Plumb Gold & Plumb Silver', website: 'https://www.plumbgoldjewelry.com/', address: '322 Main St', description: 'Custom gold and silver jewelry', position: [-87.783544, 42.730307], offset: [41, -12], icon: 'jewel'},
-      {name: 'Northern Lights Gallery & Boutique', website: 'https://thenorthernlightsgallery.com/pages/unique-gifts-in-racine', address: '423 Main St', description: 'Handmade jewelry, art, and gifts', position: [-87.783121, 42.729022], offset: [38, 27], icon: 'gift'},
-      {name: 'Racine Art Museum Store', website: 'https://racineartmuseumstore.org/', address: '441 Main St', description: 'Museum shop for artist-made gifts', position: [-87.783076, 42.728804], offset: [-32, 25], icon: 'gift'},
-      {name: 'Lakeview Pharmacy', website: 'https://lakeviewpharmacy.com/', address: '516 Monument Square', description: 'Neighborhood pharmacy with Wisconsin-made gifts', position: [-87.782815, 42.726765], offset: [4, 38], icon: 'gift'}
+      {name: 'Rasmussen Diamonds', website: 'https://www.rasmussendiamonds.com/pages/racine', address: '6220 Washington Ave', city: 'Mount Pleasant', description: 'Browse diamond engagement rings and fine jewelry at a family-owned jeweler dating to 1900.', position: [-87.856573, 42.719591], icon: 'jewel', photo: ['explore-rasmussen.jpg', 'Wood-framed jewelry cases in the Rasmussen Diamonds showroom']},
+      {name: 'School Days Antique Mall', website: 'https://visitracinecounty.com/directory/school-days-antique-mall/', address: '9500 Durand Ave', city: 'Sturtevant', description: 'Hunt for vintage signs, glassware, and collectibles in the classrooms of a former elementary school.', position: [-87.901383, 42.698417], icon: 'gift', photo: ['explore-school-days.jpg', 'Vintage signs and collectibles in a booth at School Days Antique Mall']},
+      {name: 'Busias XOXO', website: 'https://www.busiasxoxo.com/', address: '210 Third St', description: 'Polish bakery and artisan gift shop', position: [-87.783698, 42.730679], offset: [-119, -49], icon: 'gift'},
+      {name: 'Von Hasle Jewelers', website: 'https://vonhasle.com/', address: '245 Main St, Suite 101', description: 'Downtown jewelry shop', position: [-87.783619, 42.731441], offset: [-5, -121], icon: 'jewel'},
+      {name: 'Plumb Gold & Plumb Silver', website: 'https://www.plumbgoldjewelry.com/', address: '322 Main St', description: 'Custom gold and silver jewelry', position: [-87.783544, 42.730307], offset: [113, -62], icon: 'jewel'},
+      {name: 'Northern Lights Gallery & Boutique', website: 'https://thenorthernlightsgallery.com/pages/unique-gifts-in-racine', address: '423 Main St', description: 'Handmade jewelry, art, and gifts', position: [-87.783121, 42.729022], offset: [113, 58], icon: 'gift'},
+      {name: 'Racine Art Museum Store', website: 'https://racineartmuseumstore.org/', address: '441 Main St', description: 'Museum shop for artist-made gifts', position: [-87.783076, 42.728804], offset: [-119, 64], icon: 'gift'},
+      {name: 'Lakeview Pharmacy', website: 'https://lakeviewpharmacy.com/', address: '516 Monument Square', description: 'Neighborhood pharmacy with Wisconsin-made gifts', position: [-87.782815, 42.726765], offset: [0, 120], icon: 'gift'}
     ]
   },
   hotels: {
@@ -259,20 +263,38 @@ const maps = {
     ]
   },
   rochester: {
-    center: [-48, 0],
-    origin: [-88.2217, 42.7411],
-    zoom: 3.2,
-    height: 205,
-    minWidth: 175,
-    illustration: "side-map-rochester.svg",
-    idea: "Coffee, vintage finds, and a tavern meal in a village on the Fox River.",
+    center: [-15, 0],
+    origin: [-88.2003, 42.7357],
+    zoom: 1.22,
+    height: 245,
+    minWidth: 355,
+    illustration: "side-map-rochester.svg?v=ab4fd0f1c62b",
+    idea: "Start with coffee by the Fox River, then take a country drive to Di Paolo Farm & Mercantile.",
     places: [
-      {"name": "DW Coffee", "website": "https://www.dwcoffeeshop.com/", "address": "201 W Main St", "city": "Rochester", "description": "Start with an espresso and a bite at this downtown café.", "position": [-88.2253809, 42.7412109], "offset": [-23, -23], "icon": "coffee", "photo": ["side-dw.jpg", "Coffee and a pastry from DW Coffee"]},
-      {"name": "Fox & Fork", "website": "https://foxandfork.com/", "address": "203 W Main St", "city": "Rochester", "description": "Browse antiques and candles, then see what’s pouring at the wine bar.", "position": [-88.2254075, 42.7412107], "offset": [18, -31], "icon": "gift", "photo": ["side-fox.jpg", "Antiques and home goods inside Fox & Fork"]},
-      {"name": "Chances Food & Spirits", "website": "https://www.chancesfood.com/", "address": "205 W Main St", "city": "Rochester", "description": "Settle into a historic tavern for dinner or a Friday fish fry.", "position": [-88.2254341, 42.7412104], "offset": [-20, 25], "icon": "food", "photo": ["side-chances.jpg", "Lunch at Chances Food & Spirits"]},
-      {"name": "New to You", "website": "https://localvintagestores.com/wisconsin/rochester/store/new-to-you/", "address": "200 W Main St", "city": "Rochester", "description": "Dig through the consignment racks for a one-of-a-kind find.", "position": [-88.2253831, 42.7413255], "offset": [15, 30], "icon": "gift", "photo": ["side-new.jpg", "Jewelry and accessories inside New to You"]}
+      {"name": "DW Coffee", "website": "https://www.dwcoffeeshop.com/", "address": "201 W Main St", "city": "Rochester", "description": "Start with an espresso and a bite at this downtown café.", "position": [-88.2253809, 42.7412109], "offset": [-25, -25], "icon": "coffee", "photo": ["side-dw.jpg", "Coffee and a pastry from DW Coffee"]},
+      {"name": "Fox & Fork", "website": "https://foxandfork.com/", "address": "203 W Main St", "city": "Rochester", "description": "Browse antiques and candles, then see what’s pouring at the wine bar.", "position": [-88.2254075, 42.7412107], "offset": [29, -25], "icon": "gift", "photo": ["side-fox.jpg", "Antiques and home goods inside Fox & Fork"]},
+      {"name": "Chances Food & Spirits", "website": "https://www.chancesfood.com/", "address": "205 W Main St", "city": "Rochester", "description": "Settle into a historic tavern for dinner or a Friday fish fry.", "position": [-88.2254341, 42.7412104], "offset": [-25, 29], "icon": "food", "photo": ["side-chances.jpg", "Lunch at Chances Food & Spirits"]},
+      {"name": "New to You", "website": "https://localvintagestores.com/wisconsin/rochester/store/new-to-you/", "address": "200 W Main St", "city": "Rochester", "description": "Dig through the consignment racks for a one-of-a-kind find.", "position": [-88.2253831, 42.7413255], "offset": [29, 29], "icon": "gift", "photo": ["side-new.jpg", "Jewelry and accessories inside New to You"]},
+      {"name": "Di Paolo Farm & Mercantile", "website": "https://www.facebook.com/people/Di-Paolo-Farm-Mercantile/61560361352816/", "address": "27229 Rowntree Rd", "city": "Burlington", "description": "Take the country road to this farm shop for candles and gifts during its seasonal open houses.", "position": [-88.17523558, 42.73078204], "icon": "gift", "photo": ["side-di-paolo.jpg", "Stone silo beside the entrance to Di Paolo Farm & Mercantile"]}
     ],
     ideaPhoto: "side-fox.jpg"
+  },
+  'union-grove': {
+    center: [0, 0],
+    origin: [-88.0519, 42.6871],
+    zoom: 20,
+    height: 200,
+    minWidth: 180,
+    illustration: "side-map-union-grove.svg",
+    idea: "One block of Main Street takes you from a scratch-made cinnamon roll to a pint at Tailwinds.",
+    ideaPhoto: "side-union-grove-taproom.jpg",
+    places: [
+      {"name": "Tailwinds Brewing Company", "website": "https://tailwindsbrewing.com/", "address": "1035 Main St", "city": "Union Grove", "description": "Pick a house ale and a specialty sandwich in this aviation-themed taproom.", "position": [-88.05165741, 42.68664055], "offset": [18, 5], "icon": "pub", "photo": ["side-union-grove-taproom.jpg", "The taproom at Tailwinds Brewing Company"]},
+      {"name": "Baking Bird", "website": "https://rcedc.org/baking-bird-soars-with-rcedc-support/", "address": "1013 Main St", "city": "Union Grove", "description": "Look for the birdhouses, then head to the counter for a cinnamon roll or a cake pop for the road.", "position": [-88.05164274, 42.68733399], "offset": [28, 15], "icon": "kringle", "photo": ["side-baking-bird.jpg", "Pastries and coffee at Baking Bird"]},
+      {"name": "Just Brew It", "website": "https://www.justbrewitcoffeehouse.org/", "address": "1007 Main St", "city": "Union Grove", "description": "Grab a latte and browse the local artwork while the baristas pull your shot.", "position": [-88.05162958, 42.68759542], "offset": [10, -12], "icon": "coffee", "photo": ["side-just-brew-it.jpg", "Iced coffee in front of local artwork at Just Brew It"]},
+      {"name": "Mulberry’s Pancakes & Café", "website": "https://mulberryscafe.com/", "address": "1036 Main St", "city": "Union Grove", "description": "Come hungry for a stack of fruit pancakes across the street from the brewery.", "position": [-88.05213744, 42.68660174], "offset": [-17, 4], "icon": "food", "photo": ["side-mulberrys.jpg", "Banana split pancakes at Mulberry’s"]},
+      {"name": "Pine Acres General Store", "website": "https://pineacrespopcorn.com/", "address": "1002 Main St", "city": "Union Grove", "description": "Browse the gifts and look for a jar of Wisconsin honey to take home.", "position": [-88.05218312, 42.68741261], "offset": [-14, 0], "icon": "gift", "photo": ["side-pine-acres.jpg", "Bags of popcorn on the shelves at Pine Acres General Store"]}
+    ]
   },
   waterford: {
     center: [0, 0],
@@ -563,7 +585,7 @@ function addIdea(category, title, intro, image, places) {
     mapLink.searchParams.set('api', '1');
     mapLink.searchParams.set('query', `${place.name}, ${place.address}, ${place.city ?? 'Racine'}, WI`);
     recommendations.insertAdjacentHTML('beforeend', `
-      <li><div><h4>${place.name}</h4><p class="idea-meta">${place.address}</p><p>${place.description}</p></div>
+      <li><div><h4>${place.name}</h4><p class="idea-meta">${place.address}${maps[category]?.idea && place.city ? ` · ${place.city}` : ''}</p><p>${place.description}</p></div>
       <a class="arrow-link external" href="${mapLink.href}" aria-label="Map it: ${place.name}">Map it</a></li>`);
   }
   document.querySelector('.idea-recommendations').append(recommendations);
