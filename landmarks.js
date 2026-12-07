@@ -117,11 +117,12 @@ const maps = {
     ]
   },
   regionalFood: {
-    center: [-185, 349],
+    center: [-275, 349],
     height: 850,
-    minWidth: 410,
+    minWidth: 600,
     regional: true,
     places: [
+      {name: 'Mrs. Rivers Bakery & Smokehouse Café', website: 'https://mrsrivers.com/', address: '9604 Durand Ave', city: 'Sturtevant', description: 'Slow-smoked pulled pork, brisket, and scratch-made pies on Durand Avenue.', position: [-87.902693, 42.698316], icon: 'food', photo: ['explore-mrs-rivers.jpg', 'Pulled pork sandwich at Mrs. Rivers Bakery & Smokehouse Café']},
       {"name": "Douglas Avenue Diner", "website": "https://douglasavenuediner.com/", "address": "5121 Douglas Ave", "description": "Retro diner with breakfast plates and a Friday fish fry", "position": [-87.809943, 42.786631], "offset": [-26, -5], "icon": "food", "photo": ["explore-douglas-avenue-diner.jpg", "Vintage memorabilia and booths at Douglas Avenue Diner"]},
       {"name": "Lee’s Deli", "website": "https://leesdeliracine.com/", "address": "2615 Washington Ave", "description": "A Racine deli serving stacked subs since 1971", "position": [-87.809859, 42.714596], "offset": [-15, 17], "icon": "food", "photo": ["explore-lees-deli.jpg", "A tray of deli sandwiches from Lee’s Deli"]},
       {"name": "HobNob", "website": "https://www.thehobnob.com/", "address": "277 S Sheridan Rd", "description": "Lakeside Wisconsin supper club for steaks and seafood", "position": [-87.809568, 42.663392], "offset": [0, 0], "icon": "food", "photo": ["explore-hobnob.jpg", "The dining room at HobNob"]},
@@ -585,7 +586,8 @@ addIdea('breakfast', 'Rise and Shine', 'Make breakfast the plan, from chicken an
   {...regionalFood.find(place => place.name === 'Meli Café Pancake House'), description: 'Go sweet and savory with chicken and waffles.'},
   downtownFood.find(place => place.name === 'The Maple Table'),
   regionalFood.find(place => place.name === 'Blueberry Hilltop Cafe'),
-  regionalFood.find(place => place.name === 'Douglas Avenue Diner')
+  regionalFood.find(place => place.name === 'Douglas Avenue Diner'),
+  {...regionalFood.find(place => place.name === 'Mrs. Rivers Bakery & Smokehouse Café'), description: 'Start your morning with smoked brisket, egg, and cheese tucked into a bagel.'}
 ]);
 
 addIdea('bakeries', 'Somthin’ in the oven', 'Follow the smell of fresh bread and fill a box with conchas, Polish pastries, and Danish kringle.', 'explore-lopez-pastries.jpg', [
