@@ -114,7 +114,8 @@ section[id], #harbor { scroll-margin-top: 1rem; }
 .map-heading p { margin-top: .8rem; color: var(--muted); max-width: 32rem; }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.6rem; flex-wrap: wrap; }
 footer { background: var(--ink); color: var(--paper); padding: clamp(2.4rem, 4.5vw, 4.6rem) 0; }
-.footer-info { font-size: .8rem; }
+.footer-info { flex-grow: 1; font-size: .8rem; }
+.footer-info .tracking-links { text-align: right; }
 .footer-info { color: #d5e1e3; }
 .footer-info p + p { margin-top: .25rem; }
 .footer-socials { display: flex; gap: .5rem; margin-top: .75rem; }
