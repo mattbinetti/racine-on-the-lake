@@ -199,7 +199,7 @@ const maps = {
   hotels: {
     center: [-345, 415],
     height: 270,
-    minWidth: 850,
+    minWidth: 890,
     regional: true,
     places: [
       {name: 'Hotel Verdant', website: 'https://www.hotelverdant.com/', address: '500 Main St', description: 'Boutique hotel on Monument Square', position: [-87.782829, 42.726831], offset: [-35, 70], icon: 'hotel'},
@@ -346,7 +346,14 @@ function layoutChart() {
   const height = Math.max(minHeight, minWidth * clientHeight / clientWidth);
   const width = height * clientWidth / clientHeight;
   const left = centerX - width / 2;
-  const top = centerY - height / 2;
+  let top = centerY - height / 2;
+  if (maps[mode].regional) {
+    const mapImage = shore.querySelector('.shore-geography image');
+    const north = mapImage.y.baseVal.value;
+    const south = north + mapImage.height.baseVal.value;
+    // Tall phone layouts can otherwise show empty space beyond the shoreline artwork.
+    top = Math.max(north, Math.min(top, south - height));
+  }
   shore.querySelector('svg').setAttribute('viewBox', `${left} ${top} ${width} ${height}`);
   shore.querySelectorAll('.shore-pin').forEach(pin => {
     pin.style.left = (Number(pin.dataset.x) - left) / width * 100 + '%';
