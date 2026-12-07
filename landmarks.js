@@ -104,6 +104,7 @@ const maps = {
     height: 220,
     minWidth: 198,
     places: [
+      {name: 'Jimmy John’s', website: 'https://locations.jimmyjohns.com/wi/racine/sandwiches-1253.html', address: '141 N Main St', description: 'Pick up a Turkey Tom or an Italian sub on fresh-baked bread for a downtown lunch.', position: [-87.7835032, 42.7320158], offset: [61, -50], icon: 'food', photo: ['explore-jimmy-johns.jpg', 'Jimmy John’s Turkey Tom sandwich']},
       {"name": "Captain John’s Sammys & Such", "website": "https://captainjohnssammys.weebly.com/", "address": "1240 N Main St", "description": "Build a deli sub on French or Italian bread, or warm up with a hot sandwich.", "position": [-87.78497509, 42.73672557], "offset": [-39, -32], "icon": "food", "photo": ["explore-captain-johns.jpg", "The sandwich shop on North Main Street with its Captain’s Galley sign"]},
       {name: 'Chit Chaat', website: 'https://www.chitchaatracine.com/', address: '550 State St', description: 'Indian and Pakistani street food', position: [-87.786518, 42.731695], offset: [-35, -5], icon: 'food'},
       {name: 'Olde Madrid', website: 'https://oldemadrid.com/', address: '418 Sixth St', description: 'Spanish tapas, paella, and sangria', position: [-87.785268, 42.726672], offset: [-42, 9], icon: 'food'},
