@@ -204,11 +204,14 @@ const maps = {
     ]
   },
   gifts: {
-    center: [-211, 402],
-    height: 510,
+    center: [-211, 310],
+    height: 570,
     minWidth: 730,
     regional: true,
     places: [
+      {name: 'Art Metals Studio', website: 'https://artmetals.studio/', address: '332 Main St', description: 'Browse handcrafted rings and pendants, or bring the goldsmiths an idea for a custom piece.', position: [-87.783661, 42.729606], icon: 'jewel', photo: ['explore-art-metals.jpg', 'A ring set with a clear center stone and two pink stones at Art Metals Studio']},
+      {name: 'Lornacopia', website: 'https://lornacopia.com/', address: '310 6th St', description: 'Look through the vintage jewelry, boots, and handbags at this Sixth Street consignment boutique.', position: [-87.784414, 42.726867], offset: [-115, 166], icon: 'gift', photo: ['explore-lornacopia.jpg', 'Black leather boots with buckled straps at Lornacopia']},
+      {name: 'Milaeger’s', website: 'https://www.milaegers.com/', address: '4838 Douglas Ave', description: 'Pick out a keepsake ornament or a gift for a gardener at the Douglas Avenue store, home to the Great Lakes Farmers Market.', position: [-87.809028, 42.780166], icon: 'gift', photo: ['explore-milaegers.jpg', 'A bakery stand at Milaeger’s Great Lakes Farmers Market']},
       {name: 'Rasmussen Diamonds', website: 'https://www.rasmussendiamonds.com/pages/racine', address: '6220 Washington Ave', city: 'Mount Pleasant', description: 'Browse diamond engagement rings and fine jewelry at a family-owned jeweler dating to 1900.', position: [-87.856573, 42.719591], icon: 'jewel', photo: ['explore-rasmussen.jpg', 'Wood-framed jewelry cases in the Rasmussen Diamonds showroom']},
       {name: 'School Days Antique Mall', website: 'https://visitracinecounty.com/directory/school-days-antique-mall/', address: '9500 Durand Ave', city: 'Sturtevant', description: 'Hunt for vintage signs, glassware, and collectibles in the classrooms of a former elementary school.', position: [-87.901383, 42.698417], icon: 'gift', photo: ['explore-school-days.jpg', 'Vintage signs and collectibles in a booth at School Days Antique Mall']},
       {name: 'Busias XOXO', website: 'https://www.busiasxoxo.com/', address: '210 Third St', description: 'Polish bakery and artisan gift shop', position: [-87.783698, 42.730679], offset: [-119, -49], icon: 'gift'},
