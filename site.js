@@ -102,9 +102,10 @@ const calendarRanges = document.querySelectorAll('[data-calendar-range]');
 const calendarMore = document.getElementById('calendar-more');
 
 const ongoingEvents = document.getElementById('ongoing-events').content.children;
-for (const [index, range] of calendarRanges.entries()) {
+for (const range of calendarRanges) {
+  const rangeNumber = Number(range.id.replace('calendar-range-', ''));
   for (const event of ongoingEvents) {
-    if (index + 2 <= Number(event.dataset.lastRange)) range.append(event.cloneNode(true));
+    if (rangeNumber <= Number(event.dataset.lastRange)) range.append(event.cloneNode(true));
   }
 }
 
