@@ -82,7 +82,8 @@ function updateVideo() {
 }
 
 videoPicker.addEventListener('change', updateVideo);
-if (!storyPlayer.src.endsWith('/' + videoPicker.value)) updateVideo();
+videoPicker.selectedIndex = Math.floor(Math.random() * videoPicker.options.length);
+updateVideo();
 
 const topMenu = document.getElementById('top-menu');
 document.addEventListener('click', event => {
